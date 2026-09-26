@@ -1,0 +1,2269 @@
+{
+  "programm": "NewColossus_x64vk.exe",
+  "image_base": "140000000",
+  "funktionen_erkannt": 78325,
+  "symbole_gesamt": 81488,
+  "klassen_anzahl": 0,
+  "klassen_mit_basis": 0,
+  "klassen_mit_vtable": 0,
+  "type_descriptors": 0,
+  "klassen": [],
+  "imports": [
+    {
+      "name": "timeBeginPeriod",
+      "lib": "WINMM.DLL"
+    },
+    {
+      "name": "timeEndPeriod",
+      "lib": "WINMM.DLL"
+    },
+    {
+      "name": "timeGetTime",
+      "lib": "WINMM.DLL"
+    },
+    {
+      "name": "connect",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "listen",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "ntohl",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "recv",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "send",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "WSAStartup",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "sendto",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "recvfrom",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "select",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "getsockname",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "bind",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "setsockopt",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "closesocket",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "ioctlsocket",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "socket",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "gethostbyname",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "inet_addr",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "ntohs",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "htons",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "htonl",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "accept",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "WSAGetLastError",
+      "lib": "WSOCK32.DLL"
+    },
+    {
+      "name": "GetModuleFileNameExA",
+      "lib": "PSAPI.DLL"
+    },
+    {
+      "name": "GetModuleBaseNameA",
+      "lib": "PSAPI.DLL"
+    },
+    {
+      "name": "EnumProcesses",
+      "lib": "PSAPI.DLL"
+    },
+    {
+      "name": "EnumProcessModules",
+      "lib": "PSAPI.DLL"
+    },
+    {
+      "name": "GetModuleInformation",
+      "lib": "PSAPI.DLL"
+    },
+    {
+      "name": "GetAdaptersInfo",
+      "lib": "IPHLPAPI.DLL"
+    },
+    {
+      "name": "FindNextFileA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FindFirstFileExA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetOEMCP",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "WaitForMultipleObjectsEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LocalAlloc",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetSystemDirectoryW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileAttributesW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateFileW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCommandLineW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetEnvironmentStringsW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "TlsGetValue",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetThreadPriorityBoost",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCurrentThread",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCurrentProcessId",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetEnvironmentVariableA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "MultiByteToWideChar",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetModuleHandleW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetProcAddress",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetLastError",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "VerSetConditionMask",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "VerifyVersionInfoA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateFileA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "WriteFile",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CloseHandle",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "AddVectoredExceptionHandler",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RemoveVectoredExceptionHandler",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetUnhandledExceptionFilter",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "OutputDebugStringA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RaiseException",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCurrentThreadId",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCurrentProcess",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ExitProcess",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetErrorMode",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "IsDebuggerPresent",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCommandLineA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetModuleHandleA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "WaitForSingleObject",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateWaitableTimerA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetWaitableTimer",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "TerminateProcess",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FormatMessageA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateProcessA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "OpenProcess",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetProcessId",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapSetInformation",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetProcessHeap",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateMutexA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ConvertThreadToFiber",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LocalFree",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LoadLibraryA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetModuleFileNameA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FreeLibrary",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetShortPathNameW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GlobalLock",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GlobalSize",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GlobalUnlock",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GlobalAlloc",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "lstrcpyA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GlobalFree",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GlobalMemoryStatusEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetDiskFreeSpaceExA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateThread",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetHandleInformation",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "PeekNamedPipe",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReadFile",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LoadLibraryW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateEventA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileAttributesExA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SystemTimeToFileTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "MulDiv",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "AllocConsole",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetConsoleScreenBufferInfo",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetStdHandle",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetConsoleScreenBufferSize",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetPriorityClass",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "WideCharToMultiByte",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "VirtualAlloc",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "VirtualFree",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetSystemTimeAsFileTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FileTimeToLocalFileTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FileTimeToDosDateTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "QueryPerformanceFrequency",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "QueryPerformanceCounter",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "EnterCriticalSection",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LeaveCriticalSection",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "InitializeCriticalSection",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "DeleteCriticalSection",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapDestroy",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapCreate",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetTimeZoneInformation",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetThreadPriority",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SwitchToThread",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateSemaphoreA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReleaseSemaphore",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetEvent",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ResetEvent",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "TryEnterCriticalSection",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "InitializeSRWLock",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "AcquireSRWLockExclusive",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReleaseSRWLockExclusive",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "AcquireSRWLockShared",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReleaseSRWLockShared",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SuspendThread",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RtlCaptureContext",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FreeEnvironmentStringsW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetTempPathA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CopyFileA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCurrentDirectoryA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetOverlappedResult",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "Sleep",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReadFileScatter",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LockFileEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "UnlockFileEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FlushFileBuffers",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileSizeEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetFilePointerEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetEndOfFile",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetDiskFreeSpaceA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetDriveTypeA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "MoveFileExA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapAlloc",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapSize",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapFree",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetSystemInfo",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapWalk",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetComputerNameA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetComputerNameExA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetLastError",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LoadLibraryExW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFullPathNameW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "TlsAlloc",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "TlsSetValue",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "TlsFree",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetExitCodeThread",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateSemaphoreW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateDirectoryW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "DeleteFileW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FindClose",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FindFirstFileW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FindNextFileW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RemoveDirectoryW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetFileAttributesW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CancelIo",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "QueueUserAPC",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CopyFileW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReadDirectoryChangesW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetFilePointer",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "DuplicateHandle",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RtlLookupFunctionEntry",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RtlVirtualUnwind",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "UnhandledExceptionFilter",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "IsProcessorFeaturePresent",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetStartupInfoW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "InitializeSListHead",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "EncodePointer",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetThreadTimes",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RtlPcToFileHeader",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "RtlUnwindEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetDriveTypeW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFullPathNameA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetStdHandle",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileType",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileInformationByHandle",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SystemTimeToTzSpecificLocalTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FileTimeToSystemTime",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "FindFirstFileExW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetModuleHandleExW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCPInfo",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetStringTypeW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "WriteConsoleW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetACP",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetDateFormatW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetTimeFormatW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CompareStringW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "LCMapStringW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetLocaleInfoW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "IsValidLocale",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetUserDefaultLCID",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "EnumSystemLocalesW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetConsoleCP",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetConsoleMode",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SleepEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "VerifyVersionInfoW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetModuleHandleExA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "WaitForSingleObjectEx",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CreateEventW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetEnvironmentVariableA",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "SetThreadAffinityMask",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "DecodePointer",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "InitializeCriticalSectionAndSpinCount",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ResumeThread",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetCurrentDirectoryW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "ReadConsoleW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "IsValidCodePage",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "HeapReAlloc",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "GetFileAttributesExW",
+      "lib": "KERNEL32.DLL"
+    },
+    {
+      "name": "CallWindowProcA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "RegisterClassA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CreateWindowExA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetWindowLongPtrA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CloseWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "DestroyWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "MessageBeep",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CallNextHookEx",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetWindowLongPtrW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetWindowTextA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetWindowTextA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "DefWindowProcA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "MoveWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "UpdateWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "PostQuitMessage",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetFocus",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetAsyncKeyState",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetClipboardData",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EmptyClipboard",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CloseClipboard",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetClipboardData",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "OpenClipboard",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetWindowLongPtrW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "IsClipboardFormatAvailable",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetWindowsHookExA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "ClientToScreen",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetClientRect",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetFocus",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EnumThreadWindows",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetAncestor",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "DispatchMessageA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "TranslateMessage",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetMessageA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "PeekMessageA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetCursor",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetSystemMetrics",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetCursorPos",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetWindowRect",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EndDialog",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EnableWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetDlgItem",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetDlgItemTextA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "DialogBoxParamA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "ShowCursor",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "MessageBoxA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetWindowPlacement",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "MessageBoxW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "RegisterClassW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "LoadCursorA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "LoadIconA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "InvalidateRect",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SendMessageA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "IsWindowVisible",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetForegroundWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "AttachThreadInput",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetForegroundWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetWindowThreadProcessId",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "AdjustWindowRect",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetWindowPos",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "ShowWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "RedrawWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "SetWindowLongA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetWindowLongA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "ChangeDisplaySettingsExA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EnumDisplaySettingsA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EnumDisplaySettingsExA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "EnumDisplayMonitors",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetMonitorInfoA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CreateWindowExW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "ReleaseDC",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetDesktopWindow",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetDC",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "DefWindowProcW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "MapVirtualKeyA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "ToUnicode",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "DisableProcessWindowsGhosting",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "RegisterDeviceNotificationW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "UnregisterDeviceNotification",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CallWindowProcW",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "GetDlgItemTextA",
+      "lib": "USER32.DLL"
+    },
+    {
+      "name": "CreateFontA",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "CreateSolidBrush",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "SetTextColor",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "SetBkColor",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "GetStockObject",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "SetPixelFormat",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "GetDeviceCaps",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "SetDeviceGammaRamp",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "GetDeviceGammaRamp",
+      "lib": "GDI32.DLL"
+    },
+    {
+      "name": "RegQueryValueExA",
+      "lib": "ADVAPI32.DLL"
+    },
+    {
+      "name": "GetUserNameA",
+      "lib": "ADVAPI32.DLL"
+    },
+    {
+      "name": "RegCloseKey",
+      "lib": "ADVAPI32.DLL"
+    },
+    {
+      "name": "RegOpenKeyExA",
+      "lib": "ADVAPI32.DLL"
+    },
+    {
+      "name": "ShellExecuteA",
+      "lib": "SHELL32.DLL"
+    },
+    {
+      "name": "SHGetFolderPathA",
+      "lib": "SHELL32.DLL"
+    },
+    {
+      "name": "CoCreateInstance",
+      "lib": "OLE32.DLL"
+    },
+    {
+      "name": "CoInitializeEx",
+      "lib": "OLE32.DLL"
+    },
+    {
+      "name": "CoUninitialize",
+      "lib": "OLE32.DLL"
+    },
+    {
+      "name": "PropVariantClear",
+      "lib": "OLE32.DLL"
+    },
+    {
+      "name": "CoTaskMemFree",
+      "lib": "OLE32.DLL"
+    },
+    {
+      "name": "CoTaskMemAlloc",
+      "lib": "OLE32.DLL"
+    },
+    {
+      "name": "VariantClear",
+      "lib": "OLEAUT32.DLL"
+    },
+    {
+      "name": "SymCleanup",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "MiniDumpWriteDump",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymGetModuleInfo64",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymLoadModuleEx",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymInitialize",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymSetOptions",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymGetOptions",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymFunctionTableAccess64",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymGetModuleBase64",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "StackWalk64",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymGetLineFromAddr64",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "UnDecorateSymbolName",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "SymFromAddr",
+      "lib": "DBGHELP.DLL"
+    },
+    {
+      "name": "WinHttpSetTimeouts",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpSetStatusCallback",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpOpen",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpCheckPlatform",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpReadData",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpQueryDataAvailable",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpConnect",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpOpenRequest",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpQueryHeaders",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpReceiveResponse",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpWriteData",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpSendRequest",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpCloseHandle",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpSetOption",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "WinHttpAddRequestHeaders",
+      "lib": "WINHTTP.DLL"
+    },
+    {
+      "name": "BCryptEncrypt",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptSetProperty",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptDecrypt",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptFinishHash",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptHashData",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptGenRandom",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptDestroyKey",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptGenerateSymmetricKey",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptDuplicateKey",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptDestroyHash",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptCreateHash",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptGetProperty",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptDuplicateHash",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptCloseAlgorithmProvider",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BCryptOpenAlgorithmProvider",
+      "lib": "BCRYPT.DLL"
+    },
+    {
+      "name": "BinkControlBackgroundIO",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkGetSummary",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkGetRealtime",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkOpenWithOptions",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkSetSpeakerVolumes",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkClose",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkGetKeyFrame",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkNextFrame",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkShouldSkip",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkWait",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkPause",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkGoto",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkGetFrameBuffersInfo",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkSetWillLoop",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkSetVolume",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkGetError",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkOpen",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkSetSoundTrack",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkWaitStopAsyncThread",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkRequestStopAsyncThread",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkStartAsyncThread",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkSetMemory",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkOpenXAudio2",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkSetSoundSystem2",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkDoFrameAsyncWait",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "BinkDoFrameAsync",
+      "lib": "BINK2W64.DLL"
+    },
+    {
+      "name": "Oodle_SetConfigValues",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodlePlugins_SetAllocators",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZ_GetCompressedBufferSizeNeeded",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZ_Compress",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZDecoder_MemorySizeNeeded",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZ_Decompress",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZDecoder_Create",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZDecoder_DecodeSome",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZDecoder_Destroy",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "OodleLZ_GetCompressedStepForRawStep",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "Oodle_GetConfigValues",
+      "lib": "OO2CORE_5_WIN64.DLL"
+    },
+    {
+      "name": "SteamAPI_RegisterCallResult",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_UnregisterCallResult",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_Init",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_RunCallbacks",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_Shutdown",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_RegisterCallback",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamInternal_ContextInit",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_GetHSteamUser",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_GetHSteamPipe",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamInternal_CreateInterface",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "SteamAPI_UnregisterCallback",
+      "lib": "STEAM_API64.DLL"
+    },
+    {
+      "name": "vkCreateCommandPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkAllocateCommandBuffers",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateFence",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateSemaphore",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkFreeCommandBuffers",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkWaitForFences",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkEndCommandBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetBufferMemoryRequirements",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDeviceWaitIdle",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkBindBufferMemory",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdCopyBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyShaderModule",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyDevice",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateShaderModule",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateDescriptorPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyCommandPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateWin32SurfaceKHR",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceSurfaceSupportKHR",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceSurfaceCapabilitiesKHR",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceSurfaceFormatsKHR",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceSurfacePresentModesKHR",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroySemaphore",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroySurfaceKHR",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyQueryPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyFence",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetDeviceProcAddr",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkEnumerateInstanceExtensionProperties",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateInstance",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceFormatProperties",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkEnumerateDeviceExtensionProperties",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkEnumeratePhysicalDevices",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetInstanceProcAddr",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkAllocateDescriptorSets",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkUpdateDescriptorSets",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkFreeDescriptorSets",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyDescriptorPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkQueueWaitIdle",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateImageView",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdCopyImage",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdCopyBufferToImage",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyImageView",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetFenceStatus",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkBindImageMemory",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyImage",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetImageMemoryRequirements",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateImage",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdDrawIndexed",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdDrawIndexedIndirect",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBindIndexBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBindVertexBuffers",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdSetStencilReference",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdSetStencilCompareMask",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdSetDepthBias",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdSetScissor",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateDescriptorSetLayout",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyDescriptorSetLayout",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkResetDescriptorPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateQueryPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetQueryPoolResults",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceProperties",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceMemoryProperties",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceFeatures",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdResetQueryPool",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdWriteTimestamp",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetPhysicalDeviceQueueFamilyProperties",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateDevice",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkGetDeviceQueue",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkFlushMappedMemoryRanges",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkFreeMemory",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkUnmapMemory",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkMapMemory",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkAllocateMemory",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateSampler",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdSetViewport",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdPushConstants",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdDispatch",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdDispatchIndirect",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBindDescriptorSets",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBindPipeline",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateGraphicsPipelines",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateComputePipelines",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreatePipelineLayout",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdEndQuery",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBeginQuery",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdClearAttachments",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBlitImage",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkResetFences",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdCopyImageToBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyInstance",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkQueueSubmit",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdPipelineBarrier",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyRenderPass",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyFramebuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyPipelineLayout",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkDestroyPipeline",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdBeginRenderPass",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCmdEndRenderPass",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateFramebuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkBeginCommandBuffer",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "vkCreateRenderPass",
+      "lib": "VULKAN-1.DLL"
+    },
+    {
+      "name": "agsDeInit",
+      "lib": "AMD_AGS_X64.DLL"
+    },
+    {
+      "name": "agsInit",
+      "lib": "AMD_AGS_X64.DLL"
+    },
+    {
+      "name": "DirectInput8Create",
+      "lib": "DINPUT8.DLL"
+    },
+    {
+      "name": "XInputSetState",
+      "lib": "XINPUT1_3.DLL"
+    },
+    {
+      "name": "XInputGetState",
+      "lib": "XINPUT1_3.DLL"
+    },
+    {
+      "name": "SetupDiEnumDeviceInfo",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "SetupDiEnumDeviceInterfaces",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "SetupDiDestroyDeviceInfoList",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "SetupDiGetClassDevsW",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "SetupDiGetClassDevsA",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "SetupDiGetDeviceInterfaceDetailW",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "CM_Get_Device_IDA",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "SetupDiGetDeviceInstanceIdW",
+      "lib": "SETUPAPI.DLL"
+    },
+    {
+      "name": "freeaddrinfo",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "__WSAFDIsSet",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "gethostname",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "WSASocketW",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "getaddrinfo",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "inet_ntop",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "inet_pton",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "inet_ntoa",
+      "lib": "WS2_32.DLL"
+    },
+    {
+      "name": "EXT_FUN_191b77383",
+      "lib": "<EXTERNAL>"
+    }
+  ],
+  "sektionen": [
+    {
+      "name": "Headers",
+      "start": "140000000",
+      "size": 1536,
+      "init": true
+    },
+    {
+      "name": ".text",
+      "start": "140001000",
+      "size": 31857664,
+      "init": true
+    },
+    {
+      "name": ".rdata",
+      "start": "141e63000",
+      "size": 16594944,
+      "init": true
+    },
+    {
+      "name": ".data",
+      "start": "142e37000",
+      "size": 36382948,
+      "init": true
+    },
+    {
+      "name": ".pdata",
+      "start": "1450ea000",
+      "size": 1460224,
+      "init": true
+    },
+    {
+      "name": ".gfids",
+      "start": "14524f000",
+      "size": 512,
+      "init": true
+    },
+    {
+      "name": ".tls",
+      "start": "145250000",
+      "size": 512,
+      "init": true
+    },
+    {
+      "name": "_RDATA",
+      "start": "145251000",
+      "size": 7680,
+      "init": true
+    },
+    {
+      "name": ".mydata",
+      "start": "145253000",
+      "size": 512,
+      "init": true
+    },
+    {
+      "name": ".rsrc",
+      "start": "145254000",
+      "size": 4327424,
+      "init": true
+    },
+    {
+      "name": ".reloc",
+      "start": "145675000",
+      "size": 1350656,
+      "init": true
+    },
+    {
+      "name": ".bind",
+      "start": "1457bf000",
+      "size": 178896,
+      "init": true
+    }
+  ],
+  "analyse_sekunden": 24.4,
+  "typnamen_roh": 7167
+}

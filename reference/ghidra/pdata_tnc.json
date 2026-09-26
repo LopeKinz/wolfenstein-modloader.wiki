@@ -1,0 +1,107 @@
+{
+  "exe": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus\\NewColossus_x64vk.exe",
+  "image_base": "0x140000000",
+  "funktionen": 121682,
+  "verworfen": 0,
+  "groesse_min": 1,
+  "groesse_median": 101,
+  "groesse_max": 51617,
+  "bytes_gesamt": 29274718,
+  "pro_sektion": {
+    ".text": {
+      "funktionen": 121682,
+      "bytes": 29274718,
+      "anteil": 91.9
+    }
+  },
+  "sektionen": [
+    {
+      "name": ".text",
+      "vaddr": "0x1000",
+      "vsize": 31857486,
+      "raddr": 1536,
+      "rsize": 31857664,
+      "entropie": 8.0
+    },
+    {
+      "name": ".rdata",
+      "vaddr": "0x1E63000",
+      "vsize": 16594500,
+      "raddr": 31859200,
+      "rsize": 16594944,
+      "entropie": 4.659
+    },
+    {
+      "name": ".data",
+      "vaddr": "0x2E37000",
+      "vsize": 36382948,
+      "raddr": 48454144,
+      "rsize": 2281472,
+      "entropie": 3.179
+    },
+    {
+      "name": ".pdata",
+      "vaddr": "0x50EA000",
+      "vsize": 1460184,
+      "raddr": 50735616,
+      "rsize": 1460224,
+      "entropie": 6.995
+    },
+    {
+      "name": ".gfids",
+      "vaddr": "0x524F000",
+      "vsize": 392,
+      "raddr": 52195840,
+      "rsize": 512,
+      "entropie": 3.65
+    },
+    {
+      "name": ".tls",
+      "vaddr": "0x5250000",
+      "vsize": 57,
+      "raddr": 52196352,
+      "rsize": 512,
+      "entropie": 0.118
+    },
+    {
+      "name": "_RDATA",
+      "vaddr": "0x5251000",
+      "vsize": 7200,
+      "raddr": 52196864,
+      "rsize": 7680,
+      "entropie": 6.103
+    },
+    {
+      "name": ".mydata",
+      "vaddr": "0x5253000",
+      "vsize": 12,
+      "raddr": 52204544,
+      "rsize": 512,
+      "entropie": -0.0
+    },
+    {
+      "name": ".rsrc",
+      "vaddr": "0x5254000",
+      "vsize": 4327032,
+      "raddr": 52205056,
+      "rsize": 4327424,
+      "entropie": 3.761
+    },
+    {
+      "name": ".reloc",
+      "vaddr": "0x5675000",
+      "vsize": 1350152,
+      "raddr": 56532480,
+      "rsize": 1350656,
+      "entropie": 5.457
+    },
+    {
+      "name": ".bind",
+      "vaddr": "0x57BF000",
+      "vsize": 178896,
+      "raddr": 57883136,
+      "rsize": 178896,
+      "entropie": 7.945
+    }
+  ]
+}

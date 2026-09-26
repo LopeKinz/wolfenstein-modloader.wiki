@@ -1,0 +1,2411 @@
+{
+ "spiel": "Wolfenstein II: The New Colossus",
+ "quelle": "Engine-Ausgabe: listCvars / listCvars - help / writeConfig",
+ "dump_ordner": "C:\\Users\\Marc\\Saved Games\\MachineGames\\Wolfenstein II The New Colossus\\base",
+ "erzeugt": "2026-09-21",
+ "engine_gesamt": 304,
+ "anzahl": 304,
+ "hinweis": "wert ist der in dieser Sitzung beobachtete Wert, kein Standardwert; die Engine gibt ueber listCvars keine Standardwerte aus",
+ "fehlende_suchtexte": [
+  "r_"
+ ],
+ "fehlende_buchstaben": [
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "u",
+  "v",
+  "w",
+  "x",
+  "y",
+  "z"
+ ],
+ "dumps": [
+  {
+   "datei": "d01.txt",
+   "modus": "help",
+   "suchtext": "g_",
+   "gefunden": 11,
+   "gemeldet": 11
+  },
+  {
+   "datei": "d01_0.txt",
+   "modus": "help",
+   "suchtext": "a",
+   "gefunden": 225,
+   "gemeldet": 225
+  },
+  {
+   "datei": "d02.txt",
+   "modus": "help",
+   "suchtext": "pm_",
+   "gefunden": 2,
+   "gemeldet": 2
+  },
+  {
+   "datei": "d02_0.txt",
+   "modus": "help",
+   "suchtext": "b",
+   "gefunden": 65,
+   "gemeldet": 65
+  },
+  {
+   "datei": "d03.txt",
+   "modus": "help",
+   "suchtext": "ai_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d03_0.txt",
+   "modus": "help",
+   "suchtext": "c",
+   "gefunden": 145,
+   "gemeldet": 145
+  },
+  {
+   "datei": "d04.txt",
+   "modus": "help",
+   "suchtext": "com_",
+   "gefunden": 35,
+   "gemeldet": 35
+  },
+  {
+   "datei": "d04_0.txt",
+   "modus": "help",
+   "suchtext": "d",
+   "gefunden": 172,
+   "gemeldet": 172
+  },
+  {
+   "datei": "d05.txt",
+   "modus": "help",
+   "suchtext": "sys_",
+   "gefunden": 14,
+   "gemeldet": 14
+  },
+  {
+   "datei": "d05_0.txt",
+   "modus": "help",
+   "suchtext": "e",
+   "gefunden": 262,
+   "gemeldet": 262
+  },
+  {
+   "datei": "d06.txt",
+   "modus": "help",
+   "suchtext": "vt_",
+   "gefunden": 28,
+   "gemeldet": 28
+  },
+  {
+   "datei": "d06_0.txt",
+   "modus": "help",
+   "suchtext": "f",
+   "gefunden": 86,
+   "gemeldet": 86
+  },
+  {
+   "datei": "d07.txt",
+   "modus": "help",
+   "suchtext": "in_",
+   "gefunden": 11,
+   "gemeldet": 11
+  },
+  {
+   "datei": "d07_0.txt",
+   "modus": "help",
+   "suchtext": "g",
+   "gefunden": 145,
+   "gemeldet": 145
+  },
+  {
+   "datei": "d08.txt",
+   "modus": "help",
+   "suchtext": "menu_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d08_0.txt",
+   "modus": "help",
+   "suchtext": "h",
+   "gefunden": 120,
+   "gemeldet": 120
+  },
+  {
+   "datei": "d09.txt",
+   "modus": "help",
+   "suchtext": "si_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d09_0.txt",
+   "modus": "help",
+   "suchtext": "i",
+   "gefunden": 206,
+   "gemeldet": 206
+  },
+  {
+   "datei": "d10.txt",
+   "modus": "help",
+   "suchtext": "anim_",
+   "gefunden": 1,
+   "gemeldet": 1
+  },
+  {
+   "datei": "d10_0.txt",
+   "modus": "help",
+   "suchtext": "j",
+   "gefunden": 29,
+   "gemeldet": 29
+  },
+  {
+   "datei": "d11.txt",
+   "modus": "help",
+   "suchtext": "rs_",
+   "gefunden": 4,
+   "gemeldet": 4
+  },
+  {
+   "datei": "d11_0.txt",
+   "modus": "help",
+   "suchtext": "k",
+   "gefunden": 33,
+   "gemeldet": 33
+  },
+  {
+   "datei": "d12.txt",
+   "modus": "help",
+   "suchtext": "af_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d12_0.txt",
+   "modus": "help",
+   "suchtext": "l",
+   "gefunden": 184,
+   "gemeldet": 184
+  },
+  {
+   "datei": "d13.txt",
+   "modus": "help",
+   "suchtext": "decl_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d13_0.txt",
+   "modus": "help",
+   "suchtext": "m",
+   "gefunden": 167,
+   "gemeldet": 167
+  },
+  {
+   "datei": "d14.txt",
+   "modus": "help",
+   "suchtext": "fx_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d15.txt",
+   "modus": "help",
+   "suchtext": "bot_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d16.txt",
+   "modus": "help",
+   "suchtext": "aic_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d17.txt",
+   "modus": "help",
+   "suchtext": "dp_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d18.txt",
+   "modus": "help",
+   "suchtext": "gp_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d19.txt",
+   "modus": "help",
+   "suchtext": "vk_",
+   "gefunden": 0,
+   "gemeldet": 0
+  },
+  {
+   "datei": "d20.txt",
+   "modus": "help",
+   "suchtext": "image_",
+   "gefunden": 4,
+   "gemeldet": 4
+  },
+  {
+   "datei": "d21.txt",
+   "modus": "help",
+   "suchtext": "net_",
+   "gefunden": 9,
+   "gemeldet": 9
+  },
+  {
+   "datei": "gdump.txt",
+   "modus": "help",
+   "suchtext": "g",
+   "gefunden": 145,
+   "gemeldet": 145
+  },
+  {
+   "datei": "wolfdump.txt",
+   "modus": "value",
+   "suchtext": "",
+   "gefunden": 304,
+   "gemeldet": 304
+  }
+ ],
+ "cvars": [
+  {
+   "name": "anim_fxDeclName",
+   "beschreibung": "fxDecl to use when testing in the model editor",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "animsysGui_alpha",
+   "beschreibung": "Gui alpha",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.85",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "animsysGui_scale",
+   "beschreibung": "Gui scale",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bindset",
+   "beschreibung": "value of current bind set",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_enable_bdk_log",
+   "beschreibung": "enable internal bdk logging",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_env",
+   "beschreibung": "bethnet environment",
+   "beschreibung_quelle": "d21.txt:listCvars - help net_",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_gamecode",
+   "beschreibung": "bethnet gamecode passed on the commandline",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_language",
+   "beschreibung": "bethnet language passed on the commandline",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_useGlobalAroundUser",
+   "beschreibung": "use global around user instead of friends leaderboard",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_username",
+   "beschreibung": "bethnet username passed on the commandline",
+   "beschreibung_quelle": "d21.txt:listCvars - help net_",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "bnet_verbose",
+   "beschreibung": "enable bnet debug output",
+   "beschreibung_quelle": "d21.txt:listCvars - help net_",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "build_candidateDiscNumber",
+   "beschreibung": "forge candidate disc number",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "build_candidateName",
+   "beschreibung": "forge candidate build name",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "build_discLayoutName",
+   "beschreibung": "forge disc layout build name",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_adaptiveTickMaxHz",
+   "beschreibung": "max game hz",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1000",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_allowRefreshOnPrint",
+   "beschreibung": "0 = never force a render frame during a console print",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_assertNoDialog",
+   "beschreibung": "bypass the popup assert dialog",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_breakableDialogBoxOnPCFatalError",
+   "beschreibung": "Whether to pop up a dialog box that allows breaking into the debugger for fatal errors - PC only.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_captureFilename",
+   "beschreibung": "optional filename for screenshots, this is only used if no filename is given in the screenshot function call",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_capturePath",
+   "beschreibung": "optional outpath for screenshots, this path is appended to screeenshots/",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_capturePrimes",
+   "beschreibung": "number of prime screens to use during capturing",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_captureSamples",
+   "beschreibung": "set to number of samples for screenshots",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_captureTGA",
+   "beschreibung": "format for capture screenshots, 0 = JPG, 1 = TGA",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_consoleTransparency",
+   "beschreibung": "transparency of the console background 0-1",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_CrashOnFatal",
+   "beschreibung": "if enabled we will crash on a fatal rather than throwing an exception",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_drawThreadSpeeds",
+   "beschreibung": "1 = dynamic draw, 2 = static draw, 3 = dynamic draw until stall",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_enableCmdSystemTypoSuggestions",
+   "beschreibung": "If enabled, the command system will suggest possible commands and/or cvars if the input text is unrecognized.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_enableCrashHandler",
+   "beschreibung": "enable the crash exception handler",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_exitProcessOnError",
+   "beschreibung": "Exits the process on a com_error.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_frameStampPrints",
+   "beschreibung": "print frame number on each console print",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_gameMode",
+   "beschreibung": "determines asset load pattern and runtime behaviour for production builds only, 0 - ALL, 1 - SP, 2 - MP, 3 - SNAP, 4 - SHELL, 5 - MOD",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_hidePrintWarnings",
+   "beschreibung": "Disables showing Warnings from calls to PrintWarnings() (called during initialization)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_hitchThresholdMS",
+   "beschreibung": "sets com_drawThreadSpeeds to 2 if a frame takes longer than this time in milliseconds",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "33",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_printFilter",
+   "beschreibung": "print only if the filter is present in the print message.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_printWarning",
+   "beschreibung": "whether to show development warning",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_restarted",
+   "beschreibung": "let us know the command line was a relaunch.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_safemode",
+   "beschreibung": "deletes the video.cfg & rageConfig.cfg and reverts video settings to game default",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_showConsumerPerfMetrics",
+   "beschreibung": "shows consumer friendly performance metrics",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_showReminders",
+   "beschreibung": "whether to show development reminders",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_skipBootSequence",
+   "beschreibung": "skips the intro video",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_skipGameRenderView",
+   "beschreibung": "skip generating the GUIs",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_skipInputRouting",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_skipKeyPressOnLoadScreens",
+   "beschreibung": "skips keypress on load screens",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_skipSignInManager",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_structuredLogFileName",
+   "beschreibung": "File name relative to the save path for the human readable structured log",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "wolfsdk_probe.log",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_threadSpeedScale",
+   "beschreibung": "Time to screen scale",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "10.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_timer",
+   "beschreibung": "replaces FPS with a seconds counter, set to -1 to start, set to 0 to turn off",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_timeStampPrints",
+   "beschreibung": "print time with each console print, 1 = sec, 2 = msec, 3 = actual time",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "com_warningSeverityFilter",
+   "beschreibung": "print only if the severity of a warning is greater than threshold",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "4",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "con_cpuUtilizationFrequency",
+   "beschreibung": "The number of times per second to query CPU utilization.  Higher frequencies make the numbers less accurate.",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "5",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "con_fontSize",
+   "beschreibung": "Use con_fontName at this many pixels wide per char",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "10",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "con_noPrint",
+   "beschreibung": "print on the console but not onscreen when console is pulled up",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "con_notifyTime",
+   "beschreibung": "time messages are displayed onscreen when console is pulled up",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "con_speed",
+   "beschreibung": "speed at which the console moves up and down",
+   "beschreibung_quelle": "d05_0.txt:listCvars - help e",
+   "wert": "3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "devMode_enable",
+   "beschreibung": "Enable entering developer mode",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "devMode_fatalErrorOnEnter",
+   "beschreibung": "FatalError rather than enter Dev Mode",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "fs_basepath",
+   "beschreibung": "(Read Only) Location for game files",
+   "beschreibung_quelle": "d08_0.txt:listCvars - help h",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "fs_cachepath",
+   "beschreibung": "(Read/Write) Location for temporary files",
+   "beschreibung_quelle": "d08_0.txt:listCvars - help h",
+   "wert": "C:\\Users\\Marc\\AppData\\Local\\id Software\\Wolfenstein II The New Colossus",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "fs_debug",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "fs_savepath",
+   "beschreibung": "(Read/Write) Location for development storage files, overwrites the default savegame path as well for the PC",
+   "beschreibung_quelle": "d08_0.txt:listCvars - help h",
+   "wert": "C:\\Users\\Marc\\SAVEDG~1\\MachineGames\\Wolfenstein II The New Colossus",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_bloodEffects",
+   "beschreibung": "show blood splats, sprays and gibs",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_editEntityCloneDist",
+   "beschreibung": "how far from the camera the newly cloned entity is placed, default = 128",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "128",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_editEntityGridSize",
+   "beschreibung": "snap to grid for entity dragging, default = 0",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_editEntityMouseDrag",
+   "beschreibung": "0 = use bound keys + LMB to drag entity around, 1 = use LMB + drag to move entities",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_fov",
+   "beschreibung": "camera field of view",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "90",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_showGuis",
+   "beschreibung": "enables drawing of GUI elements other then HUD",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_showHud",
+   "beschreibung": "enables drawing of HUD elements",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.cfg:writeConfig"
+  },
+  {
+   "name": "g_showPlayerShadow",
+   "beschreibung": "enables shadow of player model",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_showPoiInfo",
+   "beschreibung": "enables drawing of Poi Information elements in the HUD (e.g. leader, base, flag).",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "g_wpnSelectThreshold",
+   "beschreibung": "How much need to be set for the wpn wheel actually starts selecting. val * (maxstick)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.6",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "hud_disableAll",
+   "beschreibung": "disables hud-rendering",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "image_anisotropy",
+   "beschreibung": "set the maximum texture anisotropy if available",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "16.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "image_dropMips",
+   "beschreibung": "drop mips on images marked as dropMip",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "image_materialEncoding",
+   "beschreibung": "0 = BC+Oodle, 1 = WBP",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "image_useLooseStreaming",
+   "beschreibung": "0 = Use virtual texture atlas streaming, 1 = Use loose texture streaming",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_anglespeedkey",
+   "beschreibung": "angle change scale when holding down _speed button",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.5",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_controlInactiveWindow",
+   "beschreibung": "allow joystick input to control game instances that don't have win focus",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_invertLook",
+   "beschreibung": "inverts the look controls so the forward looks up (flight controls)",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_joystick",
+   "beschreibung": "enables joystick input",
+   "beschreibung_quelle": "d11_0.txt:listCvars - help k",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_joystickRumble",
+   "beschreibung": "enables joystick rumble",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_lockMouse",
+   "beschreibung": "Enable mouse locking",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_mouse",
+   "beschreibung": "enable mouse input",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_pitchspeed",
+   "beschreibung": "pitch change speed when holding down look _lookUp or _lookDown button",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "140",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_requireGameWindowActive",
+   "beschreibung": "true - input will be cleared when game window loses focus, false - input present when window lost focus will repeat",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_unlockMouseInMenus",
+   "beschreibung": "If true, the mouse cursor can move outside the game window while in menus.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "in_yawspeed",
+   "beschreibung": "yaw change speed when holding down _left or _right button",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "140",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "is_materialAniso",
+   "beschreibung": "Floating point aniso for material textures.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "16.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "is_maxUploadsPerFrame",
+   "beschreibung": "Maximum number of uploads per frame",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "24",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "is_poolSize",
+   "beschreibung": "Image streaming pool size in MiB. is_restart after changing this.",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2048",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "jobs_drawDebugGUI",
+   "beschreibung": "0 = off, 1 = dynamic stats, 2 = umbra only",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "jobs_numThreads",
+   "beschreibung": "The number of threads used to crunch through jobs.  if -1, use the maximum number of hyperthreads, minus one for main.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "19",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_circleToSquare",
+   "beschreibung": "Convert view input from circle to square to prevent diag slowdown.",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_circleToSquarePower",
+   "beschreibung": "Power exponent for the circle to square lerp",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_dampenLook",
+   "beschreibung": "Do not allow full acceleration on look",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_deadZone",
+   "beschreibung": "specifies how large the dead-zone is on the joystick",
+   "beschreibung_quelle": "d10_0.txt:listCvars - help j",
+   "wert": "0.15",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_deltaPerMSLook",
+   "beschreibung": "Max amount to be added on look per MS",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0.003",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_edgeAccelerationAcceleration",
+   "beschreibung": "Max turn acceleration when edge acceleration is active",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "520.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_edgeAccelerationScalar",
+   "beschreibung": "Percentage of max turn rate to add when edge acceleration is active (0.0 does nothing; 1.0 doubles turn speed)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.4",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_edgeAccelerationThreshold",
+   "beschreibung": "Percentage of joystick deflection needed before edge acceleration kicks in",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.9",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_gammaLook",
+   "beschreibung": "use a log curve instead of a power curve for movement",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_mergedDeadZoneAngle",
+   "beschreibung": "If joy_mergedThreshold is enabled, this value is used as an angular dead zone",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "10.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_mergedThreshold",
+   "beschreibung": "If the thresholds aren't merged, you drift more off center",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_pitchSpeed",
+   "beschreibung": "pitch speed when pressing left or right on the joystick",
+   "beschreibung_quelle": "d10_0.txt:listCvars - help j",
+   "wert": "120",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_powerScale",
+   "beschreibung": "Raise joystick values to this power",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_range",
+   "beschreibung": "allow full range to be mapped to a smaller offset",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_smoothingAcceleration",
+   "beschreibung": "Max turn acceleration",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1300.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_smoothingEnabled",
+   "beschreibung": "Enable look smoothing",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_smoothingSensitivityScalar",
+   "beschreibung": "Additional joystick sensitivity scalar when smoothing is enabled",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_triggerThreshold",
+   "beschreibung": "how far the joystick triggers have to be pressed before they register as down",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_useGameDeltaTime",
+   "beschreibung": "Use game delta time instead of immediate system queried delta time",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "joy_yawSpeed",
+   "beschreibung": "yaw speed when pressing left or right on the joystick",
+   "beschreibung_quelle": "d10_0.txt:listCvars - help j",
+   "wert": "240",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "kiscule_logNodeTextColor",
+   "beschreibung": "set Kiscule Log node text default color (use color escape strings: ^ followed by 0-9)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "logFile",
+   "beschreibung": "1 = buffer log, 2 = flush after each print",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "logFileName",
+   "beschreibung": "name of log file, if empty, qconsole.log will be used",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "qconsole.log",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "logFilePathType",
+   "beschreibung": "0 = FSPATH_SAVE, 1 = FSPATH_BASE",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "logFilePersistent",
+   "beschreibung": "If the qconsole log should persist between launches",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "m_pitch",
+   "beschreibung": "mouse pitch scale",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0.022",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "m_sensitivity",
+   "beschreibung": "mouse view sensitivity",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "m_showMouseRate",
+   "beschreibung": "shows mouse movement",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "m_smooth",
+   "beschreibung": "number of samples blended for mouse viewing",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "m_smoothing",
+   "beschreibung": "enable mouse smoothing",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "m_yaw",
+   "beschreibung": "mouse yaw scale",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0.022",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "mm_savedDevMenuDecl",
+   "beschreibung": "saved dev menu decl",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "mm_savedDevMenuIndex",
+   "beschreibung": "saved index into the dev menu decl.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "mm_savedDevMenuLaunchType",
+   "beschreibung": "saved type of launch 0 is slow combo map, 1 is devmap",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "modelEditor_entityDef",
+   "beschreibung": "Default entity def to use for footstep sounds and other defaults",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "player",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "net_useCMap",
+   "beschreibung": "Use cmap for multiplayer maps",
+   "beschreibung_quelle": "d21.txt:listCvars - help net_",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "net_voiceDevice",
+   "beschreibung": "Which audio device to use for voice output (listVoiceDevices to list, -1 for default)",
+   "beschreibung_quelle": "d21.txt:listCvars - help net_",
+   "wert": "-1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudBackgroundA",
+   "beschreibung": "player debug hud background A component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.00",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudBackgroundB",
+   "beschreibung": "player debug hud background B component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.25",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudBackgroundG",
+   "beschreibung": "player debug hud background G component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.25",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudBackgroundR",
+   "beschreibung": "player debug hud background R component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.25",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudForegroundA",
+   "beschreibung": "player debug hud foreground A component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.00",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudForegroundB",
+   "beschreibung": "player debug hud foreground B component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.00",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudForegroundG",
+   "beschreibung": "player debug hud foreground G component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.00",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "p_debugHudForegroundR",
+   "beschreibung": "player debug hud foreground R component",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.00",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "pm_enableQuickTurn",
+   "beschreibung": "enables quickturn system (saves this setting)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "pm_togglesprint",
+   "beschreibung": "if true will use the toggle sprint on PC",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "popupDialog_debug",
+   "beschreibung": "display debug spam",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_allowAsyncCompute",
+   "beschreibung": "Enables async computing. No effect until game is restarted",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_allowComputePresent",
+   "beschreibung": "Allow gpu present if gpu supports it (-1 autodetect, 0 force off, 1 force on if available)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "-1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_allowNVIDIAShadingRate",
+   "beschreibung": "Allow nVidia Turing shading rate extension if available",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_antialiasing",
+   "beschreibung": "0 = Disabled, 1 = FXAA, 2 = SMAA, 3 = TAA (1TX), 4 = FXAA (1TX), 5 = SMAA (1TX), 6 = TSSAA (8TX), 7 = TSSAA (2X_8TX), 8 = TSSAA (4X_8TX), 9 = TSSAA (8X_8TX) 10 = MSAA (2X), 11 = MSAA (4X), 12 = MSAA (8X). Enables Anti-Aliasing modes",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "6",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_antialiasingEditorFXAA",
+   "beschreibung": "0 = Disabled, 1 = enable override to use FXAA_1TX for editor",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_chromaticAberration",
+   "beschreibung": "enable chromatic aberration",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_clusteredDeferredRendering",
+   "beschreibung": "Use clustered deferred rendering path, else uses forward. CVar can be changed at runtime to verify visual, but for performance check, please enable from cmdline.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_colorBlindMode",
+   "beschreibung": "Enable color blind modes. 1: Protanopia, 2: Deuteranopia, 3: Tritanopia. ( tbd: Protanomaly, Deuteranomaly, Tritanomaly ). Disabled by default = 0",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_decalDistanceFadeMultiplier",
+   "beschreibung": "Decal fade distance multiplier.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_decalFadeCulling",
+   "beschreibung": "1. Starts culling decals based on area of visibility on screen after the distance specified on r_decalDistanceFadeStart. Culling starts once decal has r_decalPixelThresholdFadeStart on screen and ends when it reaches r_decalPixelThresholdFadeEnd pixels. 2 - Also cull decals that face normals facing away from player.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_decalFilteringQuality",
+   "beschreibung": "0 - Low (trilinear). 1 - Medium (aniso 2x). 2 - High (aniso 4x). 3 - Ultra (aniso 8x). 4 - Nightmare (aniso 16x)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "4",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_decalLifetimeMultiplier",
+   "beschreibung": "Global lifetime multiplier for timed decals.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1.3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_disableDriverVersionCheck",
+   "beschreibung": "Disable driver version safeguard",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_disableSteamOverlay",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_displayRefresh",
+   "beschreibung": "optional display refresh rate option for vid mode",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_dof",
+   "beschreibung": "0 = Disabled, 1 = Enabled, 2 == Enable DOF near field",
+   "beschreibung_quelle": "d06_0.txt:listCvars - help f",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_dofTAA",
+   "beschreibung": "0 = Disabled, 1 = Enabled",
+   "beschreibung_quelle": "d06_0.txt:listCvars - help f",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_drawFCATBar",
+   "beschreibung": "Enable drawing of FCAT bar",
+   "beschreibung_quelle": "d06_0.txt:listCvars - help f",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_enableAsyncCompute",
+   "beschreibung": "Enables async computing. No effect until game is restarted",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_enableNVIDIAShadingRate",
+   "beschreibung": "Enable nVidia Turing shading rate extension if available",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_enableTransferQueue",
+   "beschreibung": "Enabled gpu transfer queue. No effect until game is restarted",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_enforceAsyncComputeBlacklist",
+   "beschreibung": "If true then enforce encoded async compute blacklist, cvar is here to allow IHV to test",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_explosivesDebug",
+   "beschreibung": "draws debug geometry for idProp_Exposive based entities",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_filmGrainRatio",
+   "beschreibung": "Film grain - allow overriding art settings",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_fullscreen",
+   "beschreibung": "0 = windowed, 1 = full screen, 2 = borderless window",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_gamma",
+   "beschreibung": "changes the user defined gamma value of the display device - the default value 1.0 has no effect on the brightness of the image",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_hdrBloom",
+   "beschreibung": "0 = disabled, 1 = enabled (default)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_hdrShutterSpeed",
+   "beschreibung": "Set camera shutter speed. Default = 10 (1/10 th of a second)",
+   "beschreibung_quelle": "d08_0.txt:listCvars - help h",
+   "wert": "10.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasDecalHeight",
+   "beschreibung": "Hight of decal image atlas (in k, must be pot)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "8",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasDecalWidth",
+   "beschreibung": "Width of decal image atlas (in k, must be pot)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "8",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasForceDropMip",
+   "beschreibung": "force dropmip for image atlas resources > 128px",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasLightHeight",
+   "beschreibung": "Hight of light image atlas (in k, must be pot)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasLightWidth",
+   "beschreibung": "Width of light image atlas (in k, must be pot)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasMaxAniso",
+   "beschreibung": "Max aniso for atlas textures.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "4",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasTranSortHeight",
+   "beschreibung": "Hight trans sort of image atlas (in k, must be pot)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "8",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_imageAtlasTranSortWidth",
+   "beschreibung": "Width of trans sort image atlas (in k, must be pot)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "8",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_initialModeHeight",
+   "beschreibung": "Default Vertical Resolution on first start ever - Only gets used if r_mode = -2",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1080",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_initialModeWidth",
+   "beschreibung": "Default Horizontal Resolution on first start ever - Only gets used if r_mode = -2",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1920",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_initialMonitor",
+   "beschreibung": "-1 = auto detect default monitor,  >= 0 specific monitor index used to initialize the render system",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "-1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_lightClassThreshold",
+   "beschreibung": "Set which light classes are rendered: <= 1 - only key lights, 2 - key + some additional lights, >= 3 - all lights",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_lightDistanceFadeMultiplier",
+   "beschreibung": "Light fade distance multiplier.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2.5",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_lightScatteringQuality",
+   "beschreibung": "Light scattering volume width: 3: screenres 8  x 128 depth (high) 2: screenres / 16  x 128 depth (high UDH) 1: screenres / 8 x 64 (medium), 0: screenres / 16 x 64 (low). >=1440p uses 0 by default",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_lodScaleDeviation",
+   "beschreibung": "Scale LOD deviation override",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_lodScaleDeviationNeo",
+   "beschreibung": "Scale LOD deviation override for Neo",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_lodScaleDeviationScorpio",
+   "beschreibung": "Scale LOD deviation override for Scorpio",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_mode",
+   "beschreibung": "Select the resolution and monitor to use in fullscreen mode (hit TAB to view available modes)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "16",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_motionblur",
+   "beschreibung": "0 = Disabled, 1 = Enabled",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_motionBlurQuality",
+   "beschreibung": "Set motion blur quality. 2: high, 1; medium, 0: low",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_multiSamples",
+   "beschreibung": "number of anti-aliasing samples (0 = no multi-sampled FBO)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particleFadeQualityMultiplier",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "1.5",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particleFadeQualityMultiplierDurango",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "0.8",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particlesLightAtlasHeight",
+   "beschreibung": "Particles light atlas height",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2048",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particlesLightAtlasQuality",
+   "beschreibung": "Particles light atlas quality. 0 - low, 1 - medium, 2 - high, 3 - ultra.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particlesLightAtlasWidth",
+   "beschreibung": "Particles light atlas width",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "4096",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particlesMinAlpha",
+   "beschreibung": "Particles min alpha threshold for discarding (0-255 sRGB range )",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "16",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_particlesMinAlphaDurango",
+   "beschreibung": "Particles min alpha threshold for discarding (0-255 sRGB range )",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "32",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_physicalPagesAspectRatio",
+   "beschreibung": "Set to change the aspect ratio of physical pages for the uniquemap.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRate",
+   "beschreibung": "Use NVIDIA Variable Shading Rate (VSR)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateAntiFlickerMotionNorm",
+   "beschreibung": "Normalization in pixels",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "5.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateAntiFlickerRoughMaterial",
+   "beschreibung": "1/x factor to increase luma sensitivity under slow motion and avoid shimmering",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.8",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateAntiFlickerSmoothMaterial",
+   "beschreibung": "1/x factor to increase luma sensitivity under slow motion and avoid shimmering",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.33",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateDebug",
+   "beschreibung": "Visualize shading rate in colors: blue - 1x2 2x1; green - 2x2; yellow - 2x4/4x2; red - 4x4; white dot = transposed",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateFinalDither",
+   "beschreibung": "Dithering of shading rates",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateLevelMax",
+   "beschreibung": "Maximum allowed shading rate (0 - 4x4; 1 - 4x2; 2 - 2x2; 3 - 2x1; 4 - 1x1)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "4",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateLevelMin",
+   "beschreibung": "Minimum allowed shading rate (0 - 4x4; 1 - 4x2; 2 - 2x2; 3 - 2x1; 4 - 1x1)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateMotionInfluence",
+   "beschreibung": "Motion influence to shading rate in %",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "40",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateMotionSensitivityToLuma",
+   "beschreibung": "Reduce motion influence in areas with divergent colors",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "5.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateNormalInfluence",
+   "beschreibung": "Sensitivity to divergent normals",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRatePrevAmount",
+   "beschreibung": "Amount of previous shading rate",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.001",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateQualityDistribution",
+   "beschreibung": "Quality distribution in % (-100 = super coarse, 0 = balanced, 100 = super fine)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "10",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateQualityOverride",
+   "beschreibung": "0 - 4x4; 1 - 4x2; 2 - 2x2; 3 - 2x1; 4 - 1x1; 5 - adaptive",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "5",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateSensitivityBrightness",
+   "beschreibung": "Sensitivity to the screen brightness in %",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "60",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateSensitivityLuminance",
+   "beschreibung": "Sensitivity to per-pixel luminance changes in %",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "63",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadingRateSmooth",
+   "beschreibung": "Smoothing of shading rates",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowAtlasHeight",
+   "beschreibung": "Shadow map atlas height",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "16384",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowAtlasTileSize",
+   "beschreibung": "Shadow map atlas tile size",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2048",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowAtlasWidth",
+   "beschreibung": "Shadow map atlas width",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "8192",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowHardLimitPixels",
+   "beschreibung": "Shadow per-frame pixels hard cap in kilo-pixels.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "262144",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowHardLimitTriangles",
+   "beschreibung": "Shadow per-frame triangles soft cap in kilo-triangles.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "65536",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowMaxStaleFrames",
+   "beschreibung": "Max stale frames for spots/point lights per mip level. (0=60hz, 1=30hz, 2=20hz, etc..)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0,0,1,2,2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowsDistanceFadeMultiplier",
+   "beschreibung": "Shadows fade distance multiplier.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "2.5",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowSoftLimitPixels",
+   "beschreibung": "Shadow per-frame pixels soft cap in kilo-pixels.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "262144",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_shadowSoftLimitTriangles",
+   "beschreibung": "Shadow per-frame triangles soft cap in kilo-triangles.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "6144",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_sharpening",
+   "beschreibung": "Sharpening filter, applied after all rendering",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_showPIDInTitle",
+   "beschreibung": "1 = show process ID in window title. 0 = don't.",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_skipSwapChainRecreateWhenMinimized",
+   "beschreibung": "Skips recreation of the swapchain and buffer swaps if the window is minimized.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_SSDO",
+   "beschreibung": "0 - off, 1 - enables screen space directional occlusion",
+   "beschreibung_quelle": "d04_0.txt:listCvars - help d",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_SSDOQuality",
+   "beschreibung": "0 - low, 1 - medium, 2 - high",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_SSR",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_SSRQuality",
+   "beschreibung": "0 - low, 1 - medium, 2 - high",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_swapInterval",
+   "beschreibung": "Changes vsync settings. 0 = off, 1 = vsync 60Hz, -1 = swap-tear 60Hz",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "-1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_userOptionSkipGPUCulling",
+   "beschreibung": "Can be modified from Video Options. If it's positive, r_skipGPUTriangleCulling is set to this value when the game starts",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_vmtrPhysicalPagesAspectRatio",
+   "beschreibung": "Set to change the aspect ratio of physical pages for the vmtr.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "2.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterCaustics",
+   "beschreibung": "0 = disabled, 1 = enabled (default)",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterGridResolution",
+   "beschreibung": "256x256 default ( pc ), 224 x 224 for xb1 / low",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "256",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterHitsSim",
+   "beschreibung": "0 = disabled, 1 = enabled (default)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterInterleaveUpdates",
+   "beschreibung": "0 = disabled, 1 = enabled ( interleaves updates for techniques with similar costs )",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterLodViewDistance",
+   "beschreibung": "Disable/enable water related phenomena (for now caustics / hits simulation ) after threshold distance",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "32",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterPostProcess",
+   "beschreibung": "Enable inside/outside water post process transitions",
+   "beschreibung_quelle": "d05_0.txt:listCvars - help e",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_waterReflections",
+   "beschreibung": "0 = disabled, 1 = enabled (default)",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_windowHeight",
+   "beschreibung": "window height when running in a window",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1080",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_windowPosX",
+   "beschreibung": "window X position when running in a window",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_windowPosY",
+   "beschreibung": "window Y position when running in a window",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "r_windowWidth",
+   "beschreibung": "window width when running in a window",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "1920",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "resource_usePersistHeap",
+   "beschreibung": "set to use the play heap",
+   "beschreibung_quelle": "d09_0.txt:listCvars - help i",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "rs_enable",
+   "beschreibung": "Enable dynamic resolution scaling, 0 - off, 1 - horz only, 2 - vert only, 3 - both (horz first, then vert)",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "rs_forceFractionX",
+   "beschreibung": "Force a specific 0.0 to 1.0 horizontal resolution scale",
+   "beschreibung_quelle": "d11.txt:listCvars - help rs_",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "rs_forceFractionY",
+   "beschreibung": "Force a specific 0.0 to 1.0 vertical resolution scale",
+   "beschreibung_quelle": "d11.txt:listCvars - help rs_",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "rs_headRoomMode",
+   "beschreibung": "-1: rs off 0: small headroom (higher res, higher risk of dropped frames) 1: large headroom (lower res, lower risk of drops)",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_headphone",
+   "beschreibung": "Headphone panning rule",
+   "beschreibung_quelle": "d08_0.txt:listCvars - help h",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_loudness_profile",
+   "beschreibung": "Loudness profile",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_overridevolume",
+   "beschreibung": "Override (no profile etc) Master volume, active if >= 0",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "-1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_verbose",
+   "beschreibung": "Enable extra verbose prints",
+   "beschreibung_quelle": "d05_0.txt:listCvars - help e",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_volume",
+   "beschreibung": "Master volume in 0 - 1",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_volume_music",
+   "beschreibung": "Music volume in 0 - 1",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0.182778",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "s_volume_vo",
+   "beschreibung": "VO volume in 0 - 1",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "saveGame_verbose",
+   "beschreibung": "debug spam",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "shell_showMigrationDialog",
+   "beschreibung": "Should show the migration dialogue when migrating.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "swf_tooltipBoxMarginExtraSpace",
+   "beschreibung": "extra space past the margins for the tooltip boxes, calculated as a fraction of the box height",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.15",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "swf_tooltipBoxMarginWidth",
+   "beschreibung": "left and right extra margins width for the tooltip boxes, calculated as a fraction of the box height",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0.2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "swf_tooltipBoxScaling",
+   "beschreibung": "scaling for the PC tooltip box relative to surrounding text size",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1.1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "swf_tooltipBoxVerticalAdjust",
+   "beschreibung": "extra vertical adjust for the PC tooltip box post-scaling; higher values will position the box lower relative to the text",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0.2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_enableFontMods",
+   "beschreibung": "used to enable font modifications for Chinese and Japanese fonts.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModAddedLineSpacing",
+   "beschreibung": "added line spacing.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "6",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModAscenderExtend",
+   "beschreibung": "extend ascender, extend bounding box from base.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "10",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModBoundExtend",
+   "beschreibung": "extend bounds, unclear effect please document.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "6",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModPointSizeOffset",
+   "beschreibung": "increase point size has the effect of shrinking font.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModTooltipIconOffsetX",
+   "beschreibung": "tooltip X offset.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "0.3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModTooltipIconOffsetY",
+   "beschreibung": "tooltip Y offset.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "-0.13",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModTooltipIconScale",
+   "beschreibung": "tooltip scale.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_fontModTopOffset",
+   "beschreibung": "top offset, unclear effect please document.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "3",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_lang",
+   "beschreibung": null,
+   "beschreibung_quelle": null,
+   "wert": "english",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_langPlatform",
+   "beschreibung": "the actual language code supplied by the system at load time. Useful in a few platform-specific cases.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "en",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_languages",
+   "beschreibung": "comma separated list of available languages",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "english,french,italian,spanish,latin_spanish,russian,polish,brazilian_portuguese,t_chinese,s_chinese",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_localization",
+   "beschreibung": "if 1, strings and vo can live outside a retail package",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "sys_ratingversion",
+   "beschreibung": "specify which rating version: 0=row, 1=usk or 2=cero",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "tm_onGround",
+   "beschreibung": "0 = place model directly in front of view point, 1 = place model in front of view point, but on the ground.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_filePath",
+   "beschreibung": "Path for the virtual texture",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_filePathVmtrOverride",
+   "beschreibung": "Optionally get vmtr files from a different source than vt_filePath",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_filter",
+   "beschreibung": "filter physical images, 0 = off, 1 = bilinear, 2 = trilinear",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_maxAniso",
+   "beschreibung": "Floating point max ansio for physical textures.",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "4.0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_maxLockedPagesPercent",
+   "beschreibung": "Amount of physical page pool to lock in percent;  -1 = use default,  [0..50] = use that percentage",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "20",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_maxPPF",
+   "beschreibung": "maximum number of transcoded pages per frame",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "32",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_minLockedVmtrLOD",
+   "beschreibung": "Lock from coarsest LOD down to this LOD level in the vmtr physical page pool; [0..10] = lock from coarsest(11) down to this mip LOD",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "6",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_numAnalyzeJobs",
+   "beschreibung": "Number of analyze jobs to run if vt_useAnalyzeJobs = 2",
+   "beschreibung_quelle": "d13_0.txt:listCvars - help m",
+   "wert": "4",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_packPageFiles",
+   "beschreibung": "Use the virtual texture file name without any suffixes",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_pageImageSizeUnique",
+   "beschreibung": "Dimensions of the physical page images. vt_restart after changing this.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "8192",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_pageImageSizeVmtr",
+   "beschreibung": "Dimensions of the physical page images. vt_restart after changing this.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "8192",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_pageImageSizeVmtrUnique",
+   "beschreibung": "Dimensions of the physical page images.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "128",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_productionFilePath",
+   "beschreibung": "path appended for virtual textures in production builds",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "virtualtextures",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageBorders",
+   "beschreibung": "Shows the page borders",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageColors",
+   "beschreibung": "use a random color for each page",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageInfo",
+   "beschreibung": "Shows page info: source #, layout #, compression, mono/color specular",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageLoads",
+   "beschreibung": "Print each page that is loaded",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageMips",
+   "beschreibung": "Colorize pages by virtual mip level, if > 1, only color pages beyond that level-1",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageNumbers",
+   "beschreibung": "Draw page numbers",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageSizes",
+   "beschreibung": "Draw page sizes (1 = show size in bytes, 2 = color green to red from small to large)",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageSources",
+   "beschreibung": "Shades vmtr and unique pages differently",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showPageUsage",
+   "beschreibung": "color each page from red to green based on the percentage of the page texels that are actually visible",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_showStats",
+   "beschreibung": "show virtual texture system statistics",
+   "beschreibung_quelle": "d08_0.txt:listCvars - help h",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_uncompressedPhysicalImages",
+   "beschreibung": "Use uncompressed physical page images. vt_restart after changing this.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "0",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_useAnalyzeJobs",
+   "beschreibung": "0 = off, 1 = threaded, 2 = threaded, multiple sequential jobs",
+   "beschreibung_quelle": "d12_0.txt:listCvars - help l",
+   "wert": "2",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_useDLCVmtrPageFiles",
+   "beschreibung": "Loads the dlc vmtr list for storing pages in the dlc quadrant.",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_usePageSortJobs",
+   "beschreibung": "0 = off, 1 = threaded",
+   "beschreibung_quelle": "gdump.txt:listCvars - help g",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  },
+  {
+   "name": "vt_useTranscodeJobs",
+   "beschreibung": "0 = off, 1 = threaded",
+   "beschreibung_quelle": "d10_0.txt:listCvars - help j",
+   "wert": "1",
+   "wert_quelle": "wolfdump.txt:listCvars"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "exe": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.The.New.Order\\WolfNewOrder_x64.exe",
+  "image_base": "0x140000000",
+  "funktionen": 50884,
+  "verworfen": 0,
+  "groesse_min": 1,
+  "groesse_median": 90,
+  "groesse_max": 27952,
+  "bytes_gesamt": 11438970,
+  "pro_sektion": {
+    ".text": {
+      "funktionen": 50873,
+      "bytes": 11426941,
+      "anteil": 91.9
+    },
+    "text": {
+      "funktionen": 11,
+      "bytes": 12029,
+      "anteil": 99.5
+    }
+  },
+  "sektionen": [
+    {
+      "name": ".text",
+      "vaddr": "0x1000",
+      "vsize": 12436956,
+      "raddr": 1024,
+      "rsize": 12436992,
+      "entropie": 8.0
+    },
+    {
+      "name": ".rdata",
+      "vaddr": "0xBDE000",
+      "vsize": 6551856,
+      "raddr": 12438016,
+      "rsize": 6552064,
+      "entropie": 5.473
+    },
+    {
+      "name": ".data",
+      "vaddr": "0x121E000",
+      "vsize": 13636036,
+      "raddr": 18990080,
+      "rsize": 3836928,
+      "entropie": 3.055
+    },
+    {
+      "name": ".pdata",
+      "vaddr": "0x1F20000",
+      "vsize": 610608,
+      "raddr": 22827008,
+      "rsize": 610816,
+      "entropie": 6.756
+    },
+    {
+      "name": ".mydata",
+      "vaddr": "0x1FB6000",
+      "vsize": 12,
+      "raddr": 23437824,
+      "rsize": 512,
+      "entropie": -0.0
+    },
+    {
+      "name": ".nvFatBi",
+      "vaddr": "0x1FB7000",
+      "vsize": 120,
+      "raddr": 23438336,
+      "rsize": 512,
+      "entropie": 0.812
+    },
+    {
+      "name": "text",
+      "vaddr": "0x1FB8000",
+      "vsize": 12088,
+      "raddr": 23438848,
+      "rsize": 12288,
+      "entropie": 5.822
+    },
+    {
+      "name": "data",
+      "vaddr": "0x1FBB000",
+      "vsize": 26464,
+      "raddr": 23451136,
+      "rsize": 26624,
+      "entropie": 6.396
+    },
+    {
+      "name": ".rsrc",
+      "vaddr": "0x1FC2000",
+      "vsize": 1626812,
+      "raddr": 23477760,
+      "rsize": 1627136,
+      "entropie": 5.55
+    },
+    {
+      "name": ".reloc",
+      "vaddr": "0x2150000",
+      "vsize": 776812,
+      "raddr": 25104896,
+      "rsize": 777216,
+      "entropie": 5.299
+    },
+    {
+      "name": ".bind",
+      "vaddr": "0x220E000",
+      "vsize": 462928,
+      "raddr": 25882112,
+      "rsize": 462928,
+      "entropie": 7.998
+    }
+  ]
+}
