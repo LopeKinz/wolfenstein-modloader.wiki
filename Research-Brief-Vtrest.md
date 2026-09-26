@@ -10,7 +10,7 @@ Finish the virtual-texture page decoder for Wolfenstein: The New Order. Two thin
 Solving these turns the megatexture into readable pixels, which is what stands between this project and real surface-texture modding for part 1.
 
 # Sources / starting points
-READ `docs/vt-planes.md` FIRST, in particular section 8 ("Was offen bleibt, und der naechste sinnvolle Schritt") and section 9 (9.4 "Die Naht", 9.5 "Die Form").
+READ `Virtual-Texture-Planes.md` FIRST, in particular section 8 ("What Remains Open, and the Next Meaningful Step") and section 9 (9.4 "The Seam", 9.5 "The Shape").
 It is a careful document: it records which hypotheses died and on what numbers, so you do not repeat them. Section 7 narrows the remaining search space; section 6 lists the hypotheses already killed arithmetically (alpha plane - no room; tiling - 0 hits over 80 pages; wrong colour format - no reading above noise for block 0). Do not resurrect those without new evidence.
 Per 9.1 a compiled `jxrlib` is already available locally and per 9.2 it is calibrated against WIC - use it as the oracle instead of reimplementing.
 Existing tools, yours to use: `tools/vtplanes.py` (has a `seam` mode - the seam statistic is the honest quality measure here, not eyeballing), `tools/vtdecode.py`, `tools/vtpixel.py` (yours to edit), `docs/virtualtextures.md`.

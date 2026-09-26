@@ -54,7 +54,7 @@ python -m wolfsdk maps [id] [--no-browser]               -> same, blocks until C
   * `python -m wolfsdk maps` opens the map selection.
   * `maps <id>` opens `/?map=<id>`, the URL parameter of the frontend.
   * `--no-browser` outputs only the address.
-  * An unknown ID terminates with "Unbekannte Karte: …" and rc=1.
+  * An unknown ID terminates with "Unknown map: …" and rc=1.
 
 ## Numbers per Map (Verifier Run, warm cache)
 

@@ -1,4 +1,4 @@
-# dlc_4-Karte plus `cfile:wolfsdk_test.cfg`
+# `dlc_4` Map plus `cfile:wolfsdk_test.cfg`
 
 Route `cfileindlc4`, 2026-09-23. New: `tools/build_dlc4_with_cfile.py`, `re_probes/dlc4_cfile/chunk_22.resources`. Nothing installed, the game was not started, nothing written under `D:/SteamLibrary` or `Saved Games` (only read there).
 

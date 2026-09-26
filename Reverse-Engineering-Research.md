@@ -41,7 +41,7 @@ This index contains every Markdown research note from `re_probes`. The pages pre
 - [TNC custom-save registration investigation](Research-Report-Custom-Save-Registration) — source: `re_probes/agent_reports/custom_save_registration.md`
 - [TNC Cvar Catalog – Runtime Image Analysis](Research-Report-Cvartable) — source: `re_probes/agent_reports/cvartable.md`
 - [`entry+0x50` (data_hash) and `entry+0x60` (hash_0x60) — from the code](Research-Report-Datahash) — source: `re_probes/agent_reports/datahash.md`
-- [dlc_4-Karte plus `cfile:wolfsdk_test.cfg`](Research-Report-Dlc4-Cfile) — source: `re_probes/agent_reports/dlc4_cfile.md`
+- [`dlc_4` Map plus `cfile:wolfsdk_test.cfg`](Research-Report-Dlc4-Cfile) — source: `re_probes/agent_reports/dlc4_cfile.md`
 - [Override-Chunk: Custom edits under the Retail card name `c2v1`](Research-Report-Dlc4-Override) — source: `re_probes/agent_reports/dlc4_override.md`
 - [DLC-/Patch Container as Primary Source — Static Finding](Research-Report-Dlc-Primary) — source: `re_probes/agent_reports/dlc_primary.md`
 - [Entity-Pipeline: Custom map on Retail geometry via `.entities`](Research-Report-Entitypipe) — source: `re_probes/agent_reports/entitypipe.md`
@@ -70,24 +70,24 @@ This index contains every Markdown research note from `re_probes`. The pages pre
 
 ## Kit-Based Map Research
 
-- [Kitmap c2v1: Level Design "Atriumhall"](Kitmap-Design-BERICHT) — source: `re_probes/kitmap/design/BERICHT.md`
-- [Kit-Survey c2v1: Components for a New Map](Kitmap-Kit-Bericht) — source: `re_probes/kitmap/kit/bericht.md`
-- [Skeleton for a new map in c2v1](Kitmap-Skeleton-BERICHT) — source: `re_probes/kitmap/skeleton/BERICHT.md`
+- [Kitmap c2v1: Level Design "Atriumhall"](Kitmap-Design-Report) — source: `re_probes/kitmap/design/BERICHT.md`
+- [Kit-Survey c2v1: Components for a New Map](Kitmap-Kit-Survey) — source: `re_probes/kitmap/kit/bericht.md`
+- [Skeleton for a new map in c2v1](Kitmap-Map-Skeleton) — source: `re_probes/kitmap/skeleton/BERICHT.md`
 
 ## Mission Research
 
-- [Mission Anatomy: How Wolfenstein II Builds a Mission (c2v1 "Gestapo Office")](Mission-Research-Anatomy-Anatomy) — source: `re_probes/missions/anatomy/anatomy.md`
-- [Writing Kiscule – Scripts for Custom Missions](Mission-Research-Kiscule-BERICHT) — source: `re_probes/missions/kiscule/BERICHT.md`
-- [Mission Text Sources: Where Goal and HUD Text Comes From and What a DLC Folder Can Change](Mission-Research-Text-Text) — source: `re_probes/missions/text/text.md`
+- [Mission Anatomy: How Wolfenstein II Builds a Mission (c2v1 "Gestapo Office")](Mission-Anatomy) — source: `re_probes/missions/anatomy/anatomy.md`
+- [Writing Kiscule – Scripts for Custom Missions](Mission-Kiscule-Scripting) — source: `re_probes/missions/kiscule/BERICHT.md`
+- [Mission Text Sources: Where Goal and HUD Text Comes From and What a DLC Folder Can Change](Mission-Text) — source: `re_probes/missions/text/text.md`
 
 ## Custom-Map Prototypes
 
-- [TNC c3v1_custom – Alias Prototype](Research-Tnc-Custom-Map-C3v1-Custom-README) — source: `re_probes/tnc_custom_map_c3v1_custom/README.md`
+- [TNC c3v1_custom – Alias Prototype](TNC-C3V1-Custom-Map-Prototype) — source: `re_probes/tnc_custom_map_c3v1_custom/README.md`
 
 ## DLC Runtime Tests
 
-- [Primary DLC Test c02p0](Research-Tnc-Dlc-Test-Runtime-Primary-C02-RESULT) — source: `re_probes/tnc_dlc_test/runtime_primary_c02/RESULT.md`
+- [Primary DLC Test c02p0](TNC-DLC-C02-Runtime-Test) — source: `re_probes/tnc_dlc_test/runtime_primary_c02/RESULT.md`
 
 ## Weapon Research
 
-- [Pistol: Decl Chain and Explosive Pistol](Weapon-Research-Pistole-Explosiv) — source: `re_probes/weapons/pistole_explosiv.md`
+- [Pistol: Decl Chain and Explosive Pistol](Explosive-Pistol-Research) — source: `re_probes/weapons/pistole_explosiv.md`

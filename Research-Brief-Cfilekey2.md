@@ -8,7 +8,7 @@ Recover the `cfile` key derivation for Wolfenstein II. This is now the single it
 
 `docs/cfile.md` states the reason the earlier attempt failed, and it is the one thing that changed today:
 
-  "Der Schluessel wird ... steht ausschliesslich im SteamStub-verschluesselten .text. Es gibt keinen fertigen Schluessel in einem lesbaren Abschnitt."
+  "The key is derived ... exclusively inside the SteamStub-encrypted `.text`. No ready-to-use key exists in a readable section."
 
 The previous worker only ever had the PACKED executable. `re_probes/runtime_87400/module.bin` is a read-only capture of the RUNNING, SteamStub-unpacked process - the `.text` that was unreadable is now plain. Five other format problems fell to exactly this today.
 
