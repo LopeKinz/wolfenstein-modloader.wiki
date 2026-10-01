@@ -1,7 +1,7 @@
 {
  "spiel": "Wolfenstein II: The New Colossus",
  "quelle": "Engine-Ausgabe: listCvars / listCvars - help / writeConfig",
- "dump_ordner": "C:\\Users\\Marc\\Saved Games\\MachineGames\\Wolfenstein II The New Colossus\\base",
+ "dump_ordner": "%USERPROFILE%\\Saved Games\\MachineGames\\Wolfenstein II The New Colossus\\base",
  "erzeugt": "2026-09-21",
  "engine_gesamt": 304,
  "anzahl": 304,
@@ -682,7 +682,7 @@
    "name": "fs_cachepath",
    "beschreibung": "(Read/Write) Location for temporary files",
    "beschreibung_quelle": "d08_0.txt:listCvars - help h",
-   "wert": "C:\\Users\\Marc\\AppData\\Local\\id Software\\Wolfenstein II The New Colossus",
+   "wert": "%USERPROFILE%\\AppData\\Local\\id Software\\Wolfenstein II The New Colossus",
    "wert_quelle": "wolfdump.txt:listCvars"
   },
   {
@@ -696,7 +696,7 @@
    "name": "fs_savepath",
    "beschreibung": "(Read/Write) Location for development storage files, overwrites the default savegame path as well for the PC",
    "beschreibung_quelle": "d08_0.txt:listCvars - help h",
-   "wert": "C:\\Users\\Marc\\SAVEDG~1\\MachineGames\\Wolfenstein II The New Colossus",
+   "wert": "%USERPROFILE%\\SAVEDG~1\\MachineGames\\Wolfenstein II The New Colossus",
    "wert_quelle": "wolfdump.txt:listCvars"
   },
   {
@@ -2215,14 +2215,14 @@
    "name": "vt_filePath",
    "beschreibung": "Path for the virtual texture",
    "beschreibung_quelle": "d12_0.txt:listCvars - help l",
-   "wert": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
+   "wert": "<Steam library>\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
    "wert_quelle": "wolfdump.txt:listCvars"
   },
   {
    "name": "vt_filePathVmtrOverride",
    "beschreibung": "Optionally get vmtr files from a different source than vt_filePath",
    "beschreibung_quelle": "d13_0.txt:listCvars - help m",
-   "wert": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
+   "wert": "<Steam library>\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
    "wert_quelle": "wolfdump.txt:listCvars"
   },
   {

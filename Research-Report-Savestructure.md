@@ -175,6 +175,6 @@ Of the 476,231 bytes parsed by the tool, 317 are consumed and 475,914 remain unp
 
 ## 6. Open
 
-* **Runtime Proof.** Whether the game `FC2-WOLF0-c2v1_custom_struct` (= v3) accepts is undecidable offline. To determine this, one would need to save the state in `C:\Users\Marc\Saved Games` and launch the game — both of which are excluded here. Before attempting such a test: the backups under `re_probes/save_backups/` are the only copies of the real states.
+* **Runtime Proof.** Whether the game `FC2-WOLF0-c2v1_custom_struct` (= v3) accepts is undecidable offline. To determine this, one would need to save the state in `%USERPROFILE%\Saved Games` and launch the game — both of which are excluded here. Before attempting such a test: the backups under `re_probes/save_backups/` are the only copies of the real states.
 * **Sub-entries in the Card Storage.** The branch with `Anzahl > 0` (elements at 0x30 bytes) does not exist in the entire inventory; the parser explicitly rejects it rather than guessing.
 * **Component Stream from Byte ~0x2142.** `idQuickSaveStream` with Magic `0x3832E21A` before each day, non-fatal tag comparison (`idQuickSaveStream::SerializeCheck: tag mismatch: is: %s, should be %s`, `0x66aa60`) and compressed heap sections. Excessive — whoever intends to modify munitions or upgrades there must start here.

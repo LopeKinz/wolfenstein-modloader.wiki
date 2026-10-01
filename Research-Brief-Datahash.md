@@ -1,6 +1,6 @@
 # Identity
 Worker w-datahash-a1; task datahash; research (read-only RE).
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: astra-map-v3 (map bundle, other host), astra-save-v3, w-cmdtable-a1,
 w-saveverify-a1, w-vtrest-a3. Stay in your lane.
 
@@ -44,7 +44,7 @@ Answer with code evidence:
 - wolfsdk/idcl.py (our parser, read-only), tools/probe_tnc_hash.py (read-only),
   docs/texdb.md, re_probes/agent_reports/texdb_rewrite.md, docs/moddingflaeche-tnc.md.
 - Retail corpus, READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus
 
 # Ownership
 tools/probe_datahash.py (new), re_probes/datahash/ (new dir),
@@ -52,7 +52,7 @@ re_probes/agent_reports/datahash.md (new).
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not touch files owned by others:
+"%USERPROFILE%/Saved Games". Do not touch files owned by others:
 tools/probe_idclhash.py, tools/probe_cmdtable.py, tools/probe_saveverify.py,
 tools/tnc_container_hash.py, tools/tnc_runtime*.py, tools/build_tnc_map_alias_v3.py,
 tools/verify_tnc_map_alias_v3.py, tools/build_custom_save_candidate.py,

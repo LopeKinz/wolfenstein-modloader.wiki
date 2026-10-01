@@ -16,7 +16,7 @@
 
 The save candidate now resides in the actual used Freedom Chronicles subfolder (UI Progression Slot 1):
 
-`%USERPROFILE%/Saved Games/MachineGames/Wolfenstein II The New Colossus/base/savegame.user/76561198797530505/SLOT0/FC2-WOLF0`
+`%USERPROFILE%/Saved Games/MachineGames/Wolfenstein II The New Colossus/base/savegame.user/<SteamID>/SLOT0/FC2-WOLF0`
 
 Only the map/layer strings in `checkpoint_mapstart.dat` and `game.details` have been changed; the previous SLOT2 structure is preserved under:
 

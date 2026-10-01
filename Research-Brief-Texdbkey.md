@@ -1,6 +1,6 @@
 # Identity
 Worker w-texdbkey-a1; task texdbkey; research (read-only RE).
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-cvartable-a1 reads the same image read-only. Astra workers on another
 host are idle pending a runtime test. Stay in your lane.
 
@@ -49,7 +49,7 @@ Answer with code evidence:
   survey code. Reuse rather than rewrite.
 - capstone 5.0.7 vendored: PYTHONPATH=re_probes/python_deps python ...
 - Corpus, READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus
 
 # Ownership
 tools/probe_texdbkey.py (new), re_probes/texdbkey/ (new dir),
@@ -57,7 +57,7 @@ re_probes/agent_reports/texdbkey.md (new).
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not touch other workers' files:
+"%USERPROFILE%/Saved Games". Do not touch other workers' files:
 tools/probe_idclhash.py, tools/probe_datahash.py, tools/probe_cmdtable.py,
 tools/probe_saveverify.py, tools/probe_cvartable.py, tools/probe_texdb.py,
 tools/tnc_*.py, tools/vtpixel.py, re_probes/{idclhash,datahash,cmdtable,saveverify,cvartable,vtrest,map_alias_v3}/,

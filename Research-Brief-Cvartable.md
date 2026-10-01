@@ -1,6 +1,6 @@
 # Identity
 Worker w-cvartable-a1; task cvartable2; research (read-only RE).
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-texdbkey-a1 reads the same image read-only. Stay in your lane.
 
 # Objective
@@ -62,7 +62,7 @@ replacement in your own directory and let a master merge it.
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not touch other workers' files:
+"%USERPROFILE%/Saved Games". Do not touch other workers' files:
 tools/probe_cmdtable.py, tools/probe_idclhash.py, tools/probe_datahash.py,
 tools/probe_saveverify.py, tools/probe_texdbkey.py, tools/tnc_*.py,
 tools/vtpixel.py, re_probes/{cmdtable,idclhash,datahash,saveverify,texdbkey,vtrest}/,

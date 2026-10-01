@@ -4,6 +4,17 @@ The Wiki includes every prose research note from `re_probes` as an English page.
 
 Inventory at generation time: **1,918 files**, **7.4 GiB** total.
 
+## Newest Research (added 2026-10-01)
+
+Four more rounds of read-only research landed since this inventory was generated — their reports live in `re_probes/agent_reports/` (`r2_*.md` through `r5_kisculecmd.md`) and are being published as their own `Research-Report-R<round>-<Topic>` pages:
+
+- **Round 2:** [Missionhud](Research-Report-R2-Missionhud), [Mapnodlc](Research-Report-R2-Mapnodlc), [Ainav](Research-Report-R2-Ainav), [Tilechain](Research-Report-R2-Tilechain), [Md6anim](Research-Report-R2-Md6anim), [Tnomodels](Research-Report-R2-Tnomodels), [Wwisereplace](Research-Report-R2-Wwisereplace), [Videoreplace](Research-Report-R2-Videoreplace), [Newassets](Research-Report-R2-Newassets), [Maplightstairs](Research-Report-R2-Maplightstairs)
+- **Round 3:** [Animdecode](Research-Report-R3-Animdecode), [Tileinner](Research-Report-R3-Tileinner), [Tnoskinned](Research-Report-R3-Tnoskinned), [Newassetsv](Research-Report-R3-Newassetsv), [Mapselfcontained](Research-Report-R3-Mapselfcontained), [Missionsetter](Research-Report-R3-Missionsetter), [Newweapon](Research-Report-R3-Newweapon), [Npcswap](Research-Report-R3-Npcswap), [Swfui](Research-Report-R3-Swfui), [Kisculeref](Research-Report-R3-Kisculeref), [Navdata](Research-Report-R3-Navdata)
+- **Round 4:** [Console-Commands](Research-Report-R4-Console-Commands), [Model-Import](Research-Report-R4-Model-Import), [Strings](Research-Report-R4-Strings), [Pickups](Research-Report-R4-Pickups), [Ai-Decls](Research-Report-R4-Ai-Decls), [Savegame](Research-Report-R4-Savegame), [Materials](Research-Report-R4-Materials), [Tno-Custom-Maps](Research-Report-R4-Tno-Custom-Maps), [Sound-Events](Research-Report-R4-Sound-Events), [Ai-Spawn-Waves](Research-Report-R4-Ai-Spawn-Waves), [Integrity](Research-Report-R4-Integrity)
+- **Round 5:** [Kiscule-Command](Research-Report-R5-Kiscule-Command)
+
+All of it is **static** (disassembly/container reading over a snapshot or the files on disk), except where a page explicitly says a change was confirmed by starting the real game. Two topics from this batch — the console/Cvar restriction (round 4, [Console-Commands](Research-Report-R4-Console-Commands)) and the Kiscule `Command` node that reaches it from inside a map script (round 5, [Kiscule-Command](Research-Report-R5-Kiscule-Command)) — are written up together with their in-game confirmation on [TNC Console Unlock](TNC-Console-Unlock); the full round-3 Kiscule node catalogue (`Kisculeref`, `re_probes/kisculeref/catalogue.json`, see the new `kisculeref` row below) is written up on [Kiscule Node Reference](Kiscule-Node-Reference). Both pages keep the PROVEN/INFERRED split explicit rather than flattening it.
+
 ## Top-Level Areas
 
 | Area | Files | Size | Repository path |
@@ -35,6 +46,7 @@ Inventory at generation time: **1,918 files**, **7.4 GiB** total.
 | `hash08_scratch` | 2 | 13.4 KiB | `re_probes/hash08_scratch` |
 | `idclhash` | 4 | 19.8 KiB | `re_probes/idclhash` |
 | `idclwriter` | 1 | 144.7 MiB | `re_probes/idclwriter` |
+| `kisculeref` | 2 | 1.0 MiB | `re_probes/kisculeref` |
 | `kitmap` | 72 | 1.6 GiB | `re_probes/kitmap` |
 | `live_test_backup` | 1 | 316.0 B | `re_probes/live_test_backup` |
 | `loader_english` | 9 | 475.4 KiB | `re_probes/loader_english` |

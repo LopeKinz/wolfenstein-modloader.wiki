@@ -1,6 +1,6 @@
 # Identity
 Worker w-cmfmt-a1; task cmfmt; research/implement.
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-meshfmt-a1 (geometry), w-entitypipe-a1 (placement), w-matpipe-a1
 (surfaces), w-mapmanifest-a1 (streaming). You own collision.
 
@@ -40,7 +40,7 @@ read the field offsets out of it.
   assume `cm` is Havok, but check for its signatures before inventing a theory.
 - capstone 5.0.7 vendored: PYTHONPATH=re_probes/python_deps
 - Game data READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus
 
 # Ownership
 tools/probe_cmfmt.py (new), re_probes/cmfmt/ (new dir),
@@ -49,7 +49,7 @@ re_probes/agent_reports/cmfmt.md (new).
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not touch other workers' files or dirs
+"%USERPROFILE%/Saved Games". Do not touch other workers' files or dirs
 (probe_meshfmt.py, probe_entitypipe.py, probe_matpipe.py, probe_mapmanifest.py,
 re_probes/{meshfmt,entitypipe,matpipe,mapmanifest,execcarrier,cfilekey,
 idclwriter,save_structure,map_alias_v3}/), docs/*, config.json. No pip install.

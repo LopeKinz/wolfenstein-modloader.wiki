@@ -26,8 +26,8 @@ Save comparison showed that the available retail save still carries `game/dlc/c0
 
 ```powershell
 python tools/check_tnc_map_identity.py `
-  --game D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus `
-  --candidate D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_4
+  --game <Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus `
+  --candidate <Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_4
 ```
 
 The check is read-only and confirms the mapspec/IDCL/save hypotheses before a new runtime attempt.

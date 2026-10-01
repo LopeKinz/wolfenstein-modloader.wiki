@@ -1,7 +1,7 @@
 # Identity
 Worker w-cmdtable-a1; task cmdtable; research (read-only RE).
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
-(identical copy at C:/Users/Marc/.agents/skills/... ; use one consistently).
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+(identical copy at %USERPROFILE%/.agents/skills/... ; use one consistently).
 Two other workers run in parallel on other hosts (astra-map-v3 = map bundle,
 astra-save-v3 = save serialization). Stay inside your ownership.
 
@@ -51,7 +51,7 @@ re_probes/agent_reports/cmdtable.md (new).
 
 # Forbidden / do not touch
 No launching the game, no writing to the Steam install, no writing to
-"C:/Users/Marc/Saved Games", no process attach or memory writes. Read module.bin
+"%USERPROFILE%/Saved Games", no process attach or memory writes. Read module.bin
 read-only. Do not edit anything owned by others: tools/build_tnc_map_alias_v3.py,
 tools/verify_tnc_map_alias_v3.py, re_probes/map_alias_v3/,
 tools/build_custom_save_candidate.py, tools/probe_details_checksum.py,

@@ -1,6 +1,6 @@
 # Explosive Pistol Does Not Explode: Diagnosis
 
-Status as of 2026-09-26. All information is read-only: Live archives under `D:/.../Wolfenstein.II.The.New.Colossus`, runtime snapshot `re_probes/runtime_87400/module.bin` (disassembled with `tools/tnc_runtime_code.py`). Nothing written under `D:/SteamLibrary` or `Saved Games`, no project file other than this report.
+Status as of 2026-09-26. All information is read-only: Live archives under `D:/.../Wolfenstein.II.The.New.Colossus`, runtime snapshot `re_probes/runtime_87400/module.bin` (disassembled with `tools/tnc_runtime_code.py`). Nothing written under `<Steam library>` or `Saved Games`, no project file other than this report.
 
 **User Finding:** The magazine shows 30 rounds. Therefore, the Decl route from tncpatch reaches the game (ammo `clipSize` or Upgrade `valueInt`, both set to 30). The pistol still does not explode. Tested on the Kit map (dlc_0, c2v1).
 

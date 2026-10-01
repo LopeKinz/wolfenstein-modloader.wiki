@@ -7,10 +7,10 @@ The viable Retail load path is the standard menu sequence: initialize the game t
 The exact savegame path is occupied by the existing file:
 
 ```
-savegame.user/76561198797530505/SLOT2/GAME-AUTOSAVE0
+savegame.user/<SteamID>/SLOT2/GAME-AUTOSAVE0
 ```
 
-`re_probes/tnc_dlc_test/runtime_primary_c02/load_save.cfg` and `load_save.after.cfg` contain exactly the engine syntax `loadGame savegame.user/76561198797530505/SLOT2/GAME-AUTOSAVE0` (without the leading drive letter or `base/` part). This syntax is thus occupied as a Console/Config command, but not as a pre-menu start option.
+`re_probes/tnc_dlc_test/runtime_primary_c02/load_save.cfg` and `load_save.after.cfg` contain exactly the engine syntax `loadGame savegame.user/<SteamID>/SLOT2/GAME-AUTOSAVE0` (without the leading drive letter or `base/` part). This syntax is thus occupied as a Console/Config command, but not as a pre-menu start option.
 
 ## Runtime Evidence
 

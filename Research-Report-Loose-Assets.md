@@ -1,12 +1,12 @@
 # TNC Retail: lose/external load paths (read-only findings only)
 
-Investigated: `D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\NewColossus_x64vk.exe` (58,062,032 B), existing Saved Game Logs, and the delivered DLC directories. No process started, no Steam file modified.
+Investigated: `<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\NewColossus_x64vk.exe` (58,062,032 B), existing Saved Game Logs, and the delivered DLC directories. No process started, no Steam file modified.
 
 ## Confirmed
 
 ### Own DLC is recognized from a separate DLC container — high confidence
 
-The existing runtime log `C:\Users\Marc\Saved Games\MachineGames\Wolfenstein II The New Colossus\base\qconsole.log` proves:
+The existing runtime log `%USERPROFILE%\Saved Games\MachineGames\Wolfenstein II The New Colossus\base\qconsole.log` proves:
 
 ```
 found dlc id 4 at ../dlc//dlc_4

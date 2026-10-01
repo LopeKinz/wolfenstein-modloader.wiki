@@ -1,6 +1,6 @@
 # Identity
 Worker `w-vtrest-a2`; task `vtrest` (retry, attempt 3 of 3 - the previous two attempts ended when their host session died, not on technical grounds).
-Read `.agent-cache/WORKER.md`. Bus: python `"C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
+Read `.agent-cache/WORKER.md`. Bus: python `"%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
 Four other workers run on the TNC custom-map front. Your lane is Virtual Textures and touches none of theirs.
 
 # Objective
@@ -15,7 +15,7 @@ It is a careful document: it records which hypotheses died and on what numbers, 
 Per 9.1 a compiled `jxrlib` is already available locally and per 9.2 it is calibrated against WIC - use it as the oracle instead of reimplementing.
 Existing tools, yours to use: `tools/vtplanes.py` (has a `seam` mode - the seam statistic is the honest quality measure here, not eyeballing), `tools/vtdecode.py`, `tools/vtpixel.py` (yours to edit), `docs/virtualtextures.md`.
 Game data, READ ONLY:
-`D:/SteamLibrary/steamapps/common/Wolfenstein.The.New.Order`
+`<Steam library>/steamapps/common/Wolfenstein.The.New.Order`
 
 # Ownership
 `tools/vtpixel.py` and `docs/vt-planes.md` (both pre-existing - extend them, keep what is already established, do not rewrite the document's history of failed hypotheses away). Scratch artifacts under `re_probes/vtrest/` if you need them.

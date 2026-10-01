@@ -20,7 +20,7 @@ Ghidra's own RTTI analyzer delivered **zero** of these — why, see below under 
 Ghidra and a JDK as ZIP files only; no installer, no privilege escalation, nothing added to PATH or Registry:
 
 ```powershell
-$root = "C:\Users\Marc\tools"; mkdir -Force $root\_download | Out-Null
+$root = "%USERPROFILE%\tools"; mkdir -Force $root\_download | Out-Null
 # curl.exe has been part of Windows since Win10 and can resume interrupted downloads.
 curl.exe -L -C - --fail -o $root\_download\ghidra.zip `
   https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.1.4_build/ghidra_12.1.4_PUBLIC_20260921.zip
@@ -39,7 +39,7 @@ python -m venv $root\pyghidra-venv
   --find-links "$root\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\pypkg\dist" pyghidra
 ```
 
-`ghidra_map.py` reads `C:\Users\Marc\tools\pfade.json`, sets `JAVA_HOME` and `GHIDRA_INSTALL_DIR` per invocation, and restarts itself for the Ghidra mode within the PyGhidra venv. Nothing is changed globally.
+`ghidra_map.py` reads `%USERPROFILE%\tools\pfade.json`, sets `JAVA_HOME` and `GHIDRA_INSTALL_DIR` per invocation, and restarts itself for the Ghidra mode within the PyGhidra venv. Nothing is changed globally.
 
 ### Pitfalls this Setup Has Hit
 

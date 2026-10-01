@@ -32,8 +32,10 @@ Why this matters: this project sells itself on the distinction between *measured
 | [W18](#w18) | Decl counting: 60,233 vs. 25,559 | **fixed** |
 | [W19](#w19) | README describes only Part 1 | **fixed** |
 | [W20](#w20) | Backup content described incorrectly | **fixed**, one remainder open |
+| [W21](#w21) | `SpawnAI`: an earlier draft misread the command table (added 2026-10-01) | **fixed** |
+| [W22](#w22) | `cfile` "proven not possible" → solved, narrower scope (added 2026-10-01) | **fixed in text** |
 
-**17 fixed, 3 with remainder or exclusively in code.** At the end, exactly three questions remain open, and all three require something this session was not allowed to do: a game start with inspection (W1, W5) and a Steam file check (W20).
+**17 fixed, 3 with remainder or exclusively in code** (2026-09-21 batch); **W21/W22 added 2026-10-01, see below.** At the end, exactly three questions remain open, and all three require something this session was not allowed to do: a game start with inspection (W1, W5) and a Steam file check (W20).
 
 Not touched because it is out of hand: `wolfsdk/` and `tools/` code (multiple workers are working on them), `docs/ghidra/`, `docs/moddingflaeche-tnc.md`, `docs/stand.md`.
 
@@ -294,6 +296,24 @@ Unchanged compared to the first report, so no one pulls the same threads twice:
 
 ---
 
+## New Since 2026-09-21 (added 2026-10-01)
+
+Two more points, surfaced by the runtime-proven console-unlock work and the second-pass Kiscule catalogue. Neither invalidates anything above; both are logged the same way the rest of this document is — stating plainly what was wrong and what fixed it.
+
+<a id="w21"></a>
+### W21 — `SpawnAI`: an earlier draft of the command-table scan misread the table
+
+**Fixed — a data correction, not an in-game test result.** An earlier pass of the Round-4 static command-table scan ([Research-Report-R4-Console-Commands](Research-Report-R4-Console-Commands)) misread `SpawnAI <entity-def-path>` as a registered, non-exposed command (flags `0x0`, the same table-entry shape as `killAI`/`killAllAI`), and named it as the compiled-in "place a fighting enemy" command behind the DevGUI debug menu's `SpawnAI ai/testing/test_elite` button.
+
+A later static re-check of the same registered-command table found this wrong: `SpawnAI` does not appear among the 234 registered commands, the same as `give`, `spawn`, `noclip`, and lowercase `god` — none of these five names are compiled into this retail build as callable commands, under any capitalization. This is a correction to a static table reading, re-counted from the same disassembly; **no one has typed `SpawnAI` into a running game**, and no such test is logged anywhere in this project. The corrected line now stands consistently in [Research-Report-R4-Console-Commands](Research-Report-R4-Console-Commands), [Research-Report-R5-Kiscule-Command](Research-Report-R5-Kiscule-Command), [TNC Console Unlock](TNC-Console-Unlock), and [TNC Modding Surface](TNC-Modding-Surface).
+
+<a id="w22"></a>
+### W22 — `cfile` was "proven not possible", then solved — scope of the fix
+
+`TNC-Modding-Surface.md` §0/§6 (surveyed before the key derivation existed) rated `cfile` as "proven not possible (yet)", reading the type as a closed door onto `strings/*.lang` and the `.cfg` configs together. The key is now derived and round-trip proven ([Research-Report-Cfilekey2](Research-Report-Cfilekey2)), and the loader uses it in a running game — but **only to replace small, unused configs for the console-unlock recipe**, not to edit the localization files. `TNC-Modding-Surface.md` §6 has been updated in place with a correction box rather than rewriting the original (still largely accurate) analysis; `Home.md`'s capability table now lists `cfile` and the console/Cvar restriction as separate, both **works, measured** rows. Not a contradiction between documents — a capability that moved from "proven not possible" to "possible, with a narrower scope than the original question asked about" between surveys, worth stating explicitly so no one re-reads the old verdict as still current.
+
+---
+
 ## Method
 
 All files in `docs/` (excluding the two JSON data files), `Home.md`, and the header comments of all modules in `wolfsdk/` were read and compared against the code. To resolve issues, three purely reading measurements were added:
@@ -304,6 +324,6 @@ All files in `docs/` (excluding the two JSON data files), `Home.md`, and the hea
 | Backup content, `rebuilt`/`slots`, original lengths | `base_wolfsdk_backup\journal.json` + `manifest.json` |
 | Megatexture size | `virtualtextures\*.pages`, 39 files |
 
-Not done: no game start, no write access under `D:\SteamLibrary`, no `apply`, no `revert`, no changes to code or tools. Where a contradiction exists in the code, it is reported above with file and line instead of being fixed.
+Not done: no game start, no write access under `<Steam library>`, no `apply`, no `revert`, no changes to code or tools. Where a contradiction exists in the code, it is reported above with file and line instead of being fixed.
 
 Changed: `Home.md`, `docs/README.md`, `docs/limits.md`, `docs/formats.md`, `docs/ui-assets.md`, `docs/audio.md`, `docs/engine-surface.md`, `docs/cvars-tnc.md`, `docs/texdb.md`, `docs/virtualtextures.md`, `docs/moddingflaeche-tno.md`, and this file.

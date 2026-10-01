@@ -33,7 +33,7 @@ No `.verify` files, no `progression.bin`. TNO does not protect save games crypto
 ### The New Colossus
 
 ```
-base\savegame.user\76561198797530505\
+base\savegame.user\<SteamID>\
   profile.bin        3976 B    encrypted      + no .verify
   profile2.bin         72 B    encrypted      + profile2.bin.verify
   migrated.bin         72 B    encrypted

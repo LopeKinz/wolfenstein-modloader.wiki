@@ -1,6 +1,6 @@
 # Identity
 Worker w-idclwriter-a1; task idclwriter; implement.
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-texdbkey-a1, w-cvartable-a1, w-savestructure-a1. The other master
 (codex/Astra) is at its host session limit and is not running.
 
@@ -57,7 +57,7 @@ with it.
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not touch tools/probe_idclhash.py,
+"%USERPROFILE%/Saved Games". Do not touch tools/probe_idclhash.py,
 tools/probe_datahash.py, tools/probe_cmdtable.py, tools/probe_saveverify.py,
 tools/probe_texdbkey.py, tools/probe_cvartable.py, tools/tnc_*.py,
 tools/build_tnc_map_alias_v3.py, tools/verify_tnc_map_alias_v3.py,

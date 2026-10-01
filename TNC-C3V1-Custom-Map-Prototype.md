@@ -5,7 +5,7 @@ Generated from the authentic DLC-3 archive without modifying the Steam installat
 - Alias: `game/dlc/c03/c3v1_custom`
 - Mapspec: `base/packagemapspec.json` (Chunk 26)
 - Inventory: `243` name-based assets, of which `210` are map-critical assets
-- Source: `D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_2\base\chunk_22.resources` (read-only)
+- Source: `<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_2\base\chunk_22.resources` (read-only)
 
 ## Conscious Limitation
 

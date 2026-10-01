@@ -226,7 +226,39 @@ init {
 
 ---
 
-## 4. Conflicts and Load-Order
+## 4. Console Commands and Debug Access (The New Colossus)
+
+Part 2's console only shows 34 of 234 commands and 304 of 3,256 Cvars from the normal, restricted console. That restriction is one process-wide integer, not an encryption — and one of those 34 commands, `resourceExec`, is a complete, no-patch way through it. Full mechanism and in-game proof: [TNC Console Unlock](TNC-Console-Unlock).
+
+Workflow, reusing the same `cfile` patch route the loader already uses:
+
+1. Pick an **unused retail `cfile`** to carry your lines — `snapdemo.cfg`/`snapedit.cfg` (unused SnapMap configs in `gameresources`) are the ones already proven. Write plain text, one command per line:
+   ```
+   God 1
+   Notarget 1
+   g_infiniteAmmo 1
+   ```
+2. Ship it as a loader mod asset keyed `"cfile:snapdemo.cfg"` — the loader's `wolfsdk/tnccrypt.py` handles the AES/HMAC encryption the archive expects, so you never write the encrypted bytes yourself.
+3. In the normal, restricted in-game console, type:
+   ```
+   resourceExec snapdemo.cfg -s
+   ```
+   Every line in the file runs with the restriction dropped for that one call — `God`, `Notarget`, `g_infiniteAmmo`, and any other registered-but-non-exposed command or Cvar, confirmed executing in a real save game.
+4. Bind it to a key so it survives beyond one console session (binds persist across launches):
+   ```
+   bind F6 "resourceExec snapdemo.cfg -s"
+   ```
+5. For a whole debug menu instead of one-off lines, put just `devgui 4` in the file. It needs the `resourceExec` call only **once per session** — after that, the engine's own ImGui debug pages draw and their buttons/toggles (`g_infiniteAmmo`, `ai_drawBounds`, `killAI`, dozens of others) work with no further `resourceExec`.
+
+**Never** ship a cheat/debug toggle as a startup `+arg` on the launch command line — that path is bracketed at the *restricted* level and every non-exposed name comes back `Unknown command`, confirmed in game.
+
+A map's own Kiscule script can reach the same unrestricted path with no console interaction at all, via the `Command` node (`idKisculeNodeCommand`) — see [Kiscule Node Reference](Kiscule-Node-Reference) §8. That route is proven by code, not yet by a loaded custom map.
+
+`give`, `give all`, `spawn`, `noclip`, and lowercase `god` are not shortcuts away from this recipe — they are absent from the 234-command table entirely, under any route, and would need a binary patch to add.
+
+---
+
+## 5. Conflicts and Load-Order
 
 Mods are layered by `priority`, **low first**. Each mod works on the result of the previous one.
 
@@ -238,7 +270,7 @@ Conflicts do not block; they are reported — in the GUI in the message field, o
 
 ---
 
-## 5. Pitfalls
+## 6. Pitfalls
 
 **Numbers do not automatically preserve their original formatting.** `25` and `25.0` are different text in Decl. Write floating-point numbers as floating-point numbers if the original is one — `"maxDamage": 30.0`, not `30`.
 

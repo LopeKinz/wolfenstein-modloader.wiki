@@ -3,7 +3,7 @@
 This directory describes two games and a tool:
 
 - **Wolfenstein: The New Order** (id Tech 5, `WolfNewOrder_x64.exe`) — the SDK reads, patches, and launches this game.
-- **Wolfenstein II: The New Colossus** (id Tech 6, `NewColossus_x64vk.exe`) — the SDK locates and launches it, passing Cvars; **Archives are not written there** (`wolfsdk/game.py`, `TITLES["tnc"].mods = False`).
+- **Wolfenstein II: The New Colossus** (id Tech 6, `NewColossus_x64vk.exe`) — the SDK locates and launches it, passing Cvars, and **now writes its archives too**: `wolfsdk/tncpatch.py` patches its IDCL containers directly (`wolfsdk/game.py`, `TITLES["tnc"].mods = True` for both titles). Decl value edits, a BC1 weapon skin, and a full `dlc_0`-precedence custom map have all been confirmed working in a real, running game — see the table below and [TNC Modding Surface](TNC-Modding-Surface).
 
 The tool itself is described in `../README.md`. This section contains what has been discovered about the games.
 
@@ -44,6 +44,8 @@ For the game launched so far, almost nothing has been done. By far the largest p
 | Which Cvars does Part 2 have? | [`TNC-CVar-Validation.md`](TNC-CVar-Validation) — **first**, then [`TNC-CVar-Catalog.md`](TNC-CVar-Catalog) |
 | Where do the documents contradict each other? | [`Known-Contradictions.md`](Known-Contradictions) |
 | What has happened since the last session, what is open? | [`Research-Status-2026-09-21.md`](Research-Status-2026-09-21) |
+| How does Part 2's console/Cvar restriction work, and which commands reach the game without a patch? | [`TNC-Console-Unlock.md`](TNC-Console-Unlock) |
+| What do Kiscule's 205 script node types do, grouped by purpose? | [`Kiscule-Node-Reference.md`](Kiscule-Node-Reference) |
 
 Raw data without prose: `cvars_tnc.json` (harvested candidates), `cvars_tnc_echt.json` (output of the running engine), `samples/` (Before/After images of Gore Mods).
 
@@ -91,13 +93,16 @@ Raw data without prose: `cvars_tnc.json` (harvested candidates), `cvars_tnc_echt
 | Cvar catalog from the engine (304 Cvars with descriptions) | **works, measured** | `TNC-CVar-Validation.md` |
 | Read `.texdb`, unpack Oodle | **works, measured** — 24 files, 437,706 entries, gap 0 | `TNC-Texture-Database.md` |
 | Read `IDCL` archives (`.resources`, v12) | **works** — layout verified against all 24 files; unpacker not yet connected | `wolfsdk/idcl.py`, `Known-Contradictions.md` W8 |
-| Apply mods / write archives | **does not work** — `mods=False`, no write path | `wolfsdk/game.py` |
+| Apply mods / write archives | **works, measured** — `wolfsdk/tncpatch.py` writes IDCL containers directly; decl value edits (pistol magazine 10→30) confirmed in game | `wolfsdk/game.py` (`mods=True`), `tnc-decl-edits` session notes |
 | Change audio | **does not work** — Wwise banks, no bank parser | `Audio.md` §7 |
-| Replace textures | **does not work** — Key-to-asset name mapping missing, tile content undeciphered, every size change rewrites the entire (up to 8 GB) file | `TNC-Texture-Database.md` §6 |
+| Replace textures (weapon skin, single material) | **works, measured** — a custom BC1 pistol skin (`.bimage`+`.texdb` blocks re-encoded and appended, all 40 `textures.cache` copies patched) shows on the first-person model in a running game | session notes, 2026-09-25 |
+| Replace textures (Virtual-Texture/Megatexture pixel plane) | **does not work** — Key-to-asset name mapping missing, tile content undeciphered, every size change rewrites the entire (up to 8 GB) file; unaffected by the weapon-skin finding above, which is a different, smaller container | `TNC-Texture-Database.md` §6 |
 | Change save games | **partial** — `.verify` is not a lock (save game loaded as "corrupted" in dev mode), profile/progress are AES encrypted | `Save-Games-and-Profiles.md` §5 |
 | Loose files (`resource_loadLooseAssets`) | **unverified** — Cvar description matches verbatim, runtime evidence missing | `Asset-Loading-Paths.md`, E5/E6 |
-| Custom DLC (`dlc/dlc_4/dlcinfo.json`) | **unverified** — no visible possession check, this is the most promising path | `Asset-Loading-Paths.md`, E8 |
-| `+devMode_` prefix, `devMode_enable` | **unverified** — present in binary, effect not observed | `Save-Games-and-Profiles.md` §5 |
+| Custom DLC / custom map (`dlc/<name>/…`, `dlc_0` precedence) | **works, measured** — the engine mounts the first `dlc/*` folder (alphabetical) whose `packagemapspec.json` lists the map; a `dlc_0` folder beats retail `dlc_2` for map `c2v1`, confirmed in game with a relit custom light layout and a normal mission start | [`TNC-Custom-Map-Status.md`](TNC-Custom-Map-Status), [Research-Report-Tnc-Custom-Maps](Research-Report-Tnc-Custom-Maps) |
+| `cfile` entries (encrypted configs/localization under `.resources`) | **works, measured** — the AES-128-CBC/HMAC-SHA256 key is derived (`"swapTeam\n\x00"` + salt + resource name), round-trip byte-exact on 67/67 retail payloads; the loader builds new, game-accepted payloads under existing names (`wolfsdk/tnccrypt.py`), used to unlock the restricted console below | [Research-Report-Cfilekey2](Research-Report-Cfilekey2) |
+| Console/Cvar restriction (34/304 exposed vs. 234/3,256 total) | **works, measured** — `resourceExec <loader-replaced cfile> -s` drops the restriction for the file; `God`, `Notarget`, `g_infiniteAmmo 1` confirmed executing in a real save game | [`TNC-Console-Unlock.md`](TNC-Console-Unlock) |
+| `+devMode_` prefix, `devMode_enable` | **partially confirmed** — `devMode_enable` is a real, exposed, retail-settable Cvar (observed live at value `1` on a running process), but it gates only one dispatcher branch that no proven entry point reaches — not load-bearing for the console unlock above | [`TNC-Console-Unlock.md`](TNC-Console-Unlock) §1, `Save-Games-and-Profiles.md` §5 |
 
 ---
 

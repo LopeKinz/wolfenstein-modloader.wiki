@@ -31,7 +31,7 @@ Verified working commands:
 | `listCvars - help <search>` | **real descriptions from the engine** |
 
 Both files land in
-`C:\Users\Marc\Saved Games\MachineGames\Wolfenstein II The New Colossus\base\`.
+`%USERPROFILE%\Saved Games\MachineGames\Wolfenstein II The New Colossus\base\`.
 
 Additional commands found in the EXE: `listCmds`, `listDecls`, `reloadDecls`, `god`, `noclip`, `notarget`, `spawn`, `teleport`, `devmap`, `killMonsters`, `kill`, `r_showTris`, `exec`, `bind`, `toggle`, `screenshot`.
 
@@ -133,7 +133,7 @@ Today not critical: of the 373 active assets, exactly one has variants, and that
 
 The attempt at a retail lock in Part 2 failed: `g_infiniteAmmo` and `g_freeCamSpeed` do not exist there (`Unknown command`); they came from the harvested name list. For a valid attempt, take names from `docs/cvars_tnc_echt.json`. The game crashed with an Access Violation (21:11:04); save files are intact.
 
-And a find from our own log, not yet pursued: Part 2 searches `C:\Users\Marc\Saved Games\...\base\` **before** the Steam folder. Experiments on this are ready in `tools/experiment_loadpaths.py`.
+And a find from our own log, not yet pursued: Part 2 searches `%USERPROFILE%\Saved Games\...\base\` **before** the Steam folder. Experiments on this are ready in `tools/experiment_loadpaths.py`.
 
 ---
 
@@ -158,7 +158,7 @@ Last status of the auditor before the abort: **275 names lose their grouping due
 
 ## Ghidra — Installation started, aborted
 
-Script: `<scratchpad>\setup_ghidra.ps1`, callable again, skips already loaded files. Target `C:\Users\Marc\tools`, partial download resides in `C:\Users\Marc\tools\_download`.
+Script: `<scratchpad>\setup_ghidra.ps1`, callable again, skips already loaded files. Target `%USERPROFILE%\tools`, partial download resides in `%USERPROFILE%\tools\_download`.
 
 - Ghidra 12.1.4 (543 MB), JDK 21 Temurin (196 MB), both as ZIP without installer and without elevation.
 - URLs are stored in `%TEMP%\ghidra_url.txt`, `ghidra_name.txt`, `jdk_url.txt`.

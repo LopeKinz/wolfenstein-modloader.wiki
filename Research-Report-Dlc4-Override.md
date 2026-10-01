@@ -68,7 +68,7 @@ Plus `base/chunk_22.texdb` (existing), `base/packagemapspec.json`, and `dlcinfo.
 Delete first, then copy -- never write via a hardlink in dlc_2:
 
 ```
-$G="D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus"
+$G="<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus"
 Remove-Item "$G\dlc\dlc_0\base\chunk_22.resources"
 Copy-Item re_probes\dlc4_override\chunk_22.resources "$G\dlc\dlc_0\base\"
 ```

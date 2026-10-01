@@ -1,6 +1,6 @@
 # Identity
 Worker w-saveverify-a1; task saveverify; research (read-only RE).
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel workers: astra-save-v3 works the STRUCTURAL side of the same problem
 (save serialization, length prefixes, dictionary checksum) on another host. You
 work the CRYPTO/CODE side only. Do not touch its files. Its findings and yours
@@ -43,7 +43,7 @@ Answer, from the code in the runtime image:
 - Corpus, READ ONLY: re_probes/save_backups/SLOT0_before_c2custom and
   SLOT2_before_c2custom (14 files each, originals), the quarantined set
   re_probes/verify_quarantine_SLOT0_FC2, and the live tree under
-  "C:/Users/Marc/Saved Games/MachineGames/Wolfenstein II The New Colossus" -
+  "%USERPROFILE%/Saved Games/MachineGames/Wolfenstein II The New Colossus" -
   READ ONLY, never write there.
 - Prior work, read-only: re_probes/agent_reports/custom_save_registration.md,
   docs/spielstaende.md, tools/savehash.py (the DAT MD5-fold header).
@@ -53,7 +53,7 @@ tools/probe_saveverify.py (new), re_probes/saveverify/ (new dir),
 re_probes/agent_reports/saveverify.md (new).
 
 # Forbidden / do not touch
-Never write to "C:/Users/Marc/Saved Games" or the Steam install. No game launch,
+Never write to "%USERPROFILE%/Saved Games" or the Steam install. No game launch,
 no process attach. Do not touch files owned by others: tools/build_custom_save_candidate.py,
 tools/probe_details_checksum.py, tools/verify_custom_save_candidate.py,
 re_probes/custom_save_candidates/, tools/probe_cmdtable.py, re_probes/cmdtable/,

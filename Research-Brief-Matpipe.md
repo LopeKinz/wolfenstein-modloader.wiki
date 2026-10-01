@@ -1,6 +1,6 @@
 # Identity
 Worker `w-matpipe-a1`; task `matpipe`; research/implement.
-Read `.agent-cache/WORKER.md`. Bus: python `"C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
+Read `.agent-cache/WORKER.md`. Bus: python `"%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
 Parallel: `w-meshfmt-a1`, `w-cmfmt-a1`, `w-entitypipe-a1`, `w-mapmanifest-a1`.
 You own surfaces: material -> image -> texdb, end to end.
 
@@ -26,7 +26,7 @@ Answer and deliver:
 - `re_probes/runtime_87400/module.bin` - read-only capture of the RUNNING, unpacked executable (file offset == RVA, sections in manifest.json). The image/material loaders are in there; today's five wins all came from reading loaders rather than sweeping data.
 - `docs/texdb.md`, `docs/virtualtextures.md`, `docs/ui-assets.md` (part 1 image replacement already works there, `image-export`/`image-import`).
 - Retail corpus READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus
 - capstone 5.0.7 vendored: PYTHONPATH=re_probes/python_deps
 
 # Ownership
@@ -35,7 +35,7 @@ re_probes/agent_reports/matpipe.md (new).
 Everything else read-only, including other workers' tools and dirs.
 
 # Forbidden / do not touch
-No game launch, no process attach, no writes under the Steam install or "C:/Users/Marc/Saved Games". Do not edit wolfsdk/*, docs/*, config.json, tools/probe_texdbkey.py or any other worker's file. No pip install.
+No game launch, no process attach, no writes under the Steam install or "%USERPROFILE%/Saved Games". Do not edit wolfsdk/*, docs/*, config.json, tools/probe_texdbkey.py or any other worker's file. No pip install.
 
 # Hard constraints
 Python 3.11, stdlib only (plus vendored capstone for disassembly). Reuse `wolfsdk/oodle.py`. No new image library - if a block-compressed format needs an encoder we do not have, say so rather than adding a dependency.

@@ -1089,7 +1089,7 @@
    "flags_quelle": null,
    "beschreibung": "(Read/Write) Location for temporary files",
    "beschreibung_quelle": "d08_0.txt:listCvars - help h",
-   "wert_beobachtet": "C:\\Users\\Marc\\AppData\\Local\\id Software\\Wolfenstein II The New Colossus",
+   "wert_beobachtet": "%USERPROFILE%\\AppData\\Local\\id Software\\Wolfenstein II The New Colossus",
    "wert_beobachtet_quelle": "wolfdump.txt:listCvars",
    "min": null,
    "max": null
@@ -1119,7 +1119,7 @@
    "flags_quelle": null,
    "beschreibung": "(Read/Write) Location for development storage files, overwrites the default savegame path as well for the PC",
    "beschreibung_quelle": "d08_0.txt:listCvars - help h",
-   "wert_beobachtet": "C:\\Users\\Marc\\SAVEDG~1\\MachineGames\\Wolfenstein II The New Colossus",
+   "wert_beobachtet": "%USERPROFILE%\\SAVEDG~1\\MachineGames\\Wolfenstein II The New Colossus",
    "wert_beobachtet_quelle": "wolfdump.txt:listCvars",
    "min": null,
    "max": null
@@ -4428,7 +4428,7 @@
    "flags_quelle": null,
    "beschreibung": "Path for the virtual texture",
    "beschreibung_quelle": "d12_0.txt:listCvars - help l",
-   "wert_beobachtet": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
+   "wert_beobachtet": "<Steam library>\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
    "wert_beobachtet_quelle": "wolfdump.txt:listCvars",
    "min": null,
    "max": null
@@ -4443,7 +4443,7 @@
    "flags_quelle": null,
    "beschreibung": "Optionally get vmtr files from a different source than vt_filePath",
    "beschreibung_quelle": "d13_0.txt:listCvars - help m",
-   "wert_beobachtet": "D:\\SteamLibrary\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
+   "wert_beobachtet": "<Steam library>\\steamapps\\common\\Wolfenstein.II.The.New.Colossus/virtualtextures",
    "wert_beobachtet_quelle": "wolfdump.txt:listCvars",
    "min": null,
    "max": null

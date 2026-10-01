@@ -18,7 +18,7 @@ python tools/probe_vtpages.py selftest [file]
 
 ## 1. The Inventory
 
-`D:\SteamLibrary\...\Wolfenstein.The.New.Order\virtualtextures\` contains 39 files, totaling **35.6 GB** (33.2 GiB; remeasured on 21.09.2026 — the earlier "41 GB" figures here and the "~34 GB" figures in `File-Formats.md`/`Modding-Limits.md` were both incorrect and have been corrected). Two families:
+`<Steam library>\...\Wolfenstein.The.New.Order\virtualtextures\` contains 39 files, totaling **35.6 GB** (33.2 GiB; remeasured on 21.09.2026 — the earlier "41 GB" figures here and the "~34 GB" figures in `File-Formats.md`/`Modding-Limits.md` were both incorrect and have been corrected). Two families:
 
 | Family | Example | Meaning |
 |---|---|---|

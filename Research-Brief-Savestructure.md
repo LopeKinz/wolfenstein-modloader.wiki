@@ -1,6 +1,6 @@
 # Identity
 Worker `w-savestructure-a1`; task `savestructure`; research/implement.
-Read `.agent-cache/WORKER.md`. Bus: python `"C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
+Read `.agent-cache/WORKER.md`. Bus: python `"%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
 Parallel: `w-texdbkey-a1`, `w-cvartable-a1`, `w-idclwriter-a1`. The other master (`codex/Astra`) owned the earlier save work and is at its host session limit.
 
 # Objective
@@ -38,7 +38,7 @@ tools/probe_save_structure.py (new), `re_probes/save_structure/` (new dir, your 
 **Do NOT modify** `re_probes/custom_save_candidates/` or `re_probes/save_backups/` - they belong to the other master and the backups are the user's only copy of their real saves. Read them, write your own copy.
 
 # Forbidden / do not touch
-**Never write to "C:/Users/Marc/Saved Games"** or the Steam install. No game
+**Never write to "%USERPROFILE%/Saved Games"** or the Steam install. No game
 launch, no process attach. Do not touch tools/build_custom_save_candidate.py,
 tools/probe_details_checksum.py, tools/verify_custom_save_candidate.py,
 tools/probe_saveverify.py, tools/savehash.py, or any other worker's files;

@@ -1,6 +1,6 @@
 # Identity
 Worker w-mapmanifest-a1; task mapmanifest; research.
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-meshfmt-a1, w-cmfmt-a1, w-entitypipe-a1, w-matpipe-a1.
 You own the layer that decides what a map even consists of.
 
@@ -49,7 +49,7 @@ the other workers where the walls are.
   map_selection}.md`.
 - `tools/streamed.py`, `tools/dlcinfo.py`, `tools/dlcmod.py` - read-only.
 - Retail corpus READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus
 - capstone 5.0.7 vendored: PYTHONPATH=re_probes/python_deps
 
 # Ownership
@@ -59,7 +59,7 @@ Everything else read-only.
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not edit wolfsdk/*, docs/*, config.json, or any
+"%USERPROFILE%/Saved Games". Do not edit wolfsdk/*, docs/*, config.json, or any
 other worker's file. No pip install.
 
 # Hard constraints

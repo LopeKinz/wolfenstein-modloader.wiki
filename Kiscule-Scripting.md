@@ -2,7 +2,7 @@
 
 Kiscule is what drives the missions in Part 2: triggers, enemy waves, intermission sequences, doors, and audio. It is the id-tech-6 equivalent to the `.script` files from Part 1 — but not a text interpreter, rather a **node graph**, as drawn by an editor.
 
-**All numbers here are measured** from the unmodified Retail installation under `D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\base\` (read-only only). Reproducible with:
+**All numbers here are measured** from the unmodified Retail installation under `<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\base\` (read-only only). Reproducible with:
 
 ```bash
 python tools/kiscule.py --dump        # Unpack 2408 scripts into cache

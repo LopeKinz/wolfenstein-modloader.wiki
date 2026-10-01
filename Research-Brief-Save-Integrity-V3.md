@@ -1,6 +1,6 @@
 # Identity
 Worker w-save_integrity_v3-a1; task save_integrity_v3; research/implement.
-Read .agent-cache/WORKER.md. Bus script C:/Users/Marc/.agents/skills/agent-cache-orchestrator/scripts/acbus.py.
+Read .agent-cache/WORKER.md. Bus script %USERPROFILE%/.agents/skills/agent-cache-orchestrator/scripts/acbus.py.
 
 # Objective
 Determine the exact cause of our malformed custom-map save candidates offline. Fix the candidate builder and derive game.details checksum if possible. Prior reports are hypotheses, not trustworthy runtime proof.

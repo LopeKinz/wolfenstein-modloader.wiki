@@ -1,6 +1,6 @@
 # Identity
 Worker: w-meshfmt-a1; Task: meshfmt; Status: research/implement.
-Read `.agent-cache/WORKER.md`. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read `.agent-cache/WORKER.md`. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel tasks: w-cmfmt-a1 (collision), w-entitypipe-a1 (placement), w-matpipe-a1 (surfaces), w-mapmanifest-a1 (streaming/manifest). You own geometry.
 
 # Objective
@@ -25,7 +25,7 @@ Today the whole container layer fell, and it is all independently re-verified:
 - Part 1 knowledge, read-only: `docs/formats.md`, `docs/moddingflaeche-tno.md` (md6Def is text, geometry in binary `.md6mesh`), `wolfsdk/bim.py`. TNC is id Tech 6; its `md6Def` entries (31 in chunk_22) are the descriptor side and are likely text—read some first, they may name the fields.
 - capstone 5.0.7 vendored: PYTHONPATH=re_probes/python_deps
 - Game data READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus
 
 # Ownership
 tools/probe_meshfmt.py (new), re_probes/meshfmt/ (new dir),
@@ -34,7 +34,7 @@ re_probes/agent_reports/meshfmt.md (new).
 tools/probe_*.py from other workers: READ-ONLY, import them.
 
 # Forbidden / do not touch
-No game launch, no process attach, no writes under the Steam install or "C:/Users/Marc/Saved Games". Do not touch other workers' files or dirs (tools/probe_cmfmt.py, probe_entitypipe.py, probe_matpipe.py, probe_mapmanifest.py, and re_probes/{cmfmt,entitypipe,matpipe,mapmanifest,execcarrier,cfilekey,idclwriter,save_structure,map_alias_v3}/), docs/*, config.json. No pip install.
+No game launch, no process attach, no writes under the Steam install or "%USERPROFILE%/Saved Games". Do not touch other workers' files or dirs (tools/probe_cmfmt.py, probe_entitypipe.py, probe_matpipe.py, probe_mapmanifest.py, and re_probes/{cmfmt,entitypipe,matpipe,mapmanifest,execcarrier,cfilekey,idclwriter,save_structure,map_alias_v3}/), docs/*, config.json. No pip install.
 
 # Hard constraints
 Python 3.11, stdlib plus vendored capstone. Reuse `wolfsdk/oodle.py` for Kraken. Reproducible from the command line, no running game.

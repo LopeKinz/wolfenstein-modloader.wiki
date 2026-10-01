@@ -1,6 +1,6 @@
 # Identity
 Worker `w-cfilekey2-a1`; task `cfilekey2`; research (read-only RE).
-Read `.agent-cache/WORKER.md`. Bus: python `"C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
+Read `.agent-cache/WORKER.md`. Bus: python `"%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"`
 Parallel: `w-idclwriter-a1` (container writer), `w-savestructure-a1`.
 
 # Objective
@@ -38,7 +38,7 @@ Therefore the script must exist as a `cfile` asset inside a mounted `.resources`
 
 # Forbidden / do not touch
 No game launch, no process attach, no writes under the Steam install or
-"C:/Users/Marc/Saved Games". Do not edit tools/cfile.py, wolfsdk/*, docs/*,
+"%USERPROFILE%/Saved Games". Do not edit tools/cfile.py, wolfsdk/*, docs/*,
 config.json, or any other worker's files (tools/probe_idclhash.py,
 probe_datahash.py, probe_cmdtable.py, probe_saveverify.py, probe_texdbkey.py,
 probe_cvartable.py, probe_save_structure.py, wolfsdk/idclwrite.py,

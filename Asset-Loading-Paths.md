@@ -55,8 +55,8 @@ Every statement below carries one of these three stamps. They are not interchang
 ```
 ------ Initializing File System ------
 Current search path:
-C:/Users/Marc/Saved Games/MachineGames/Wolfenstein The New Order/base/
-D:/SteamLibrary/steamapps/common/Wolfenstein.The.New.Order/base/
+%USERPROFILE%/Saved Games/MachineGames/Wolfenstein The New Order/base/
+<Steam library>/steamapps/common/Wolfenstein.The.New.Order/base/
 file system initialized.
 ```
 
@@ -246,7 +246,7 @@ Both games have this, but with **different formats**. This is the most interesti
 **RUNTIME** from the log:
 
 ```
-EnumerateDownloadableContent: D:\SteamLibrary\steamapps\common\Wolfenstein.The.New.Order\dlc
+EnumerateDownloadableContent: <Steam library>\steamapps\common\Wolfenstein.The.New.Order\dlc
 OpenDLCFileHandles: 0 packages mounted.
 ```
 
@@ -365,7 +365,7 @@ No experiment requires a change to delivered files, except E4, E7, and E8 — wh
 Current search path:
 C:/Users/.../Saved Games/.../base/
 C:/wolfmods/base/
-D:/SteamLibrary/.../Wolfenstein.The.New.Order/base/
+<Steam library>/.../Wolfenstein.The.New.Order/base/
 ```
 
 **Refuted if** the list remains unchanged two lines — then the Cvar `CVAR_ROM` is evaluated before the command line. Next attempt: same line in `binary.cfg` inside the game folder (which is searched and executed according to log; that it *resets Cvar values* must not apply for FS-init because it runs before).
@@ -385,7 +385,7 @@ Choose an asset whose effect you see immediately and which depends on only one p
 1. `python -m wolfsdk cat damage:damage/tungsten/mg60 > mg60.decl` and set the damage value to something absurd (e.g., 500).
 2. Determine the **exact** archive path of the asset — do not guess:
    ```
-   python -c "d=open(r'D:\SteamLibrary\steamapps\common\Wolfenstein.The.New.Order\base\chunk0.index','rb').read(); i=d.find(b'damage/tungsten/mg60'); print(d[i-60:i+160])"
+   python -c "d=open(r'<Steam library>\steamapps\common\Wolfenstein.The.New.Order\base\chunk0.index','rb').read(); i=d.find(b'damage/tungsten/mg60'); print(d[i-60:i+160])"
    ```
    (For other chunks the same with `chunk1.index` … `chunk13.index`.)
    The path looks like `generated/decls/damage/tungsten/mg60.decl`.

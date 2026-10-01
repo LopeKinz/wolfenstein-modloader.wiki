@@ -1,6 +1,6 @@
 # Identity
 Worker w-map_bundle_v3-a1; task map_bundle_v3; research/implement.
-Read .agent-cache/WORKER.md. Bus C:/Users/Marc/.agents/skills/agent-cache-orchestrator/scripts/acbus.py.
+Read .agent-cache/WORKER.md. Bus %USERPROFILE%/.agents/skills/agent-cache-orchestrator/scripts/acbus.py.
 
 # Objective
 Audit custom map bundle and produce a defensible isolated complete alias candidate plus a small authored entity change if formats permit. Need exact asset identity/dependency evidence; a copied retail archive plus alias mapspec is not a custom map.
@@ -10,7 +10,7 @@ Every important assurance needs a counterexample/negative check. Distinguish sta
 
 # Sources
 tools/build_tnc_custom_map_prototype.py, tools/install_tnc_custom_map_full.py, tools/check_tnc_map_identity.py, wolfsdk/idcl.py, tools/entities.py, docs/tnc_custom_map_status.md, re_probes/agent_reports/small_custom_map.md, texdb_rewrite.md.
-Game D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus dlc/dlc_2/base/chunk_22.resources (c2v1). Read existing resources metadata and map/entity formats first. Existing live dlc4 archive keeps original names, alias-only mapspec.
+Game <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus dlc/dlc_2/base/chunk_22.resources (c2v1). Read existing resources metadata and map/entity formats first. Existing live dlc4 archive keeps original names, alias-only mapspec.
 
 # Ownership
 New tools/build_tnc_map_alias_v3.py, tools/verify_tnc_map_alias_v3.py; new re_probes/map_alias_v3 directory and re_probes/agent_reports/map_bundle_v3.md. Do not edit earlier tools; propose master fixes as needed.

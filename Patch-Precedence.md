@@ -2,7 +2,7 @@
 
 The question determines the cost of a mod for *Wolfenstein II*. If the Patch copy wins, only a small custom archive is needed. If it does not win, every change requires rebuilding `gameresources.resources` (670 MiB) and a backup of 3.4 GiB.
 
-All findings here are extracted **read-only** from the unmodified Retail installation at `D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus`. Reproducible with:
+All findings here are extracted **read-only** from the unmodified Retail installation at `<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus`. Reproducible with:
 
 ```bash
 python tools/probe_patchprec.py --spec         # packagemapspec.json, base + dlc

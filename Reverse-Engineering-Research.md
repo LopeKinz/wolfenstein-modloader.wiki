@@ -67,6 +67,12 @@ This index contains every Markdown research note from `re_probes`. The pages pre
 - [TNC texdb / custom-map alias: findings](Research-Report-Texdb-Rewrite) — source: `re_probes/agent_reports/texdb_rewrite.md`
 - [The TexDB Key — Solved (from the code, not a hash sweep)](Research-Report-Texdbkey) — source: `re_probes/agent_reports/texdbkey.md`
 - [TNC: Custom Map Registration and Load Path (Read-Only Finding)](Research-Report-Tnc-Custom-Maps) — source: `re_probes/agent_reports/tnc_custom_maps.md`
+- [R4 — AI Spawn Waves: Trigger → Spawner → Wave](Research-Report-R4-Ai-Spawn-Waves) — source: `re_probes/agent_reports/r4_aispawnwaves.md`
+- [R4 — Where TNC Verifies Data: A Map of Every Integrity Check](Research-Report-R4-Integrity) — source: `re_probes/agent_reports/r4_integrity.md`
+- [R4 — Material Decls: Render-Program "Flags" and Adding a New Material](Research-Report-R4-Materials) — source: `re_probes/agent_reports/r4_materials.md`
+- [R4 — Adding a New Wwise Sound Event (TNC)](Research-Report-R4-Sound-Events) — source: `re_probes/agent_reports/r4_soundevents.md`
+- [R4 — TNO Custom Maps: How Maps Load, and Why There Is No `dlc_0`-Style Route](Research-Report-R4-Tno-Custom-Maps) — source: `re_probes/agent_reports/r4_tnocustom.md`
+- [R5 — Kiscule Command Nodes Run Through the Same Unrestricted Path as `resourceExec`](Research-Report-R5-Kiscule-Command) — source: `re_probes/agent_reports/r5_kisculecmd.md`
 
 ## Kit-Based Map Research
 

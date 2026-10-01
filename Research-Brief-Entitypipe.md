@@ -1,6 +1,6 @@
 # Identity
 Worker w-entitypipe-a1; task entitypipe; implement.
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-meshfmt-a1 (geometry), w-cmfmt-a1 (collision), w-matpipe-a1
 (surfaces), w-mapmanifest-a1 (streaming). You own placement and authoring.
 
@@ -32,7 +32,7 @@ without an editor, and everything needed for it is already solved.
   exist - read them, reuse what fits.
 
 # Sources / starting points
-- Retail source map: `D:/SteamLibrary/.../dlc/dlc_2/base/chunk_22.resources`
+- Retail source map: `<Steam library>/.../dlc/dlc_2/base/chunk_22.resources`
   (c2v1, Gestapo Office). READ ONLY.
 - `re_probes/agent_reports/{small_custom_map,idclwriter,execcarrier}.md`
 - `docs/karten.md`, `docs/kiscule.md` (2408 script files, 205 node types -
@@ -51,7 +51,7 @@ re_probes/{map_alias_v3,idclwriter,execcarrier,cfilekey}/.
 # Forbidden / do not touch
 **Do not install into the game folder and do not launch the game.** The user
 runs installs themselves, in a five-minute window. No writes to
-"C:/Users/Marc/Saved Games". No pip install. Do not edit any other worker's
+"%USERPROFILE%/Saved Games". No pip install. Do not edit any other worker's
 files, docs/*, or config.json.
 
 # Hard constraints

@@ -231,12 +231,12 @@ What holds true: `idLocalUser` (base class of `idLocalUserWin`, constructor 0xb5
 Checked and **excluded** candidates (each with and without trailing NUL, against 4 files from `SLOT0_before_c2custom`):
 
 * empty string
-* `76561198797530505` (SteamID64, = folder name), `837264777` (AccountID),
+* `<SteamID>` (SteamID64, = folder name), `837264777` (AccountID),
   `STEAM_0:1:418632388`, `[U:1:837264777]`
 * `SchwitzerOhneTalent` (Steam Persona Name from `loginusers.vdf` and
   `userdata/837264777/config/localconfig.vdf`), `xymrscroubzxyx` (AccountName)
-* `Marc`, `MARCWINDOWS`, `CYBERDEMON`, `SLOT0`, `FC2-WOLF0`,
-  `savegame.user/76561198797530505`, full relative path
+* `the tester`, `MARCWINDOWS`, `CYBERDEMON`, `SLOT0`, `FC2-WOLF0`,
+  `savegame.user/<SteamID>`, full relative path
 * **Brute-force all strings of length 0–3** from the printable ASCII range (839,515 candidates)
 
 Additionally vary, without hits: all 24 permutations of the four key components; `CYBERDEMON` with length 10 instead of 11; filename with/without NUL, without extension, case-insensitive, as full path; message = entire file vs. file minus first 4 bytes; Key = Digest vs. Hex-string vs. 16-byte vs. raw concatenation; `SHA256(key||msg)` instead of HMAC.

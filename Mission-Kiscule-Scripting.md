@@ -1,6 +1,6 @@
 # Writing Kiscule – Scripts for Custom Missions
 
-Track `kiscule`, 2026-09-25. Tool: `tools/probe_kiscule_write.py`, output in `re_probes/missions/kiscule/`. The game was not started. Only read from `D:/SteamLibrary` and `Saved Games`; nothing was written.
+Track `kiscule`, 2026-09-25. Tool: `tools/probe_kiscule_write.py`, output in `re_probes/missions/kiscule/`. The game was not started. Only read from `<Steam library>` and `Saved Games`; nothing was written.
 
 ```
 python tools/probe_kiscule_write.py all      # 86 checks, 0 failures, exit 0  (lauf_all.log)

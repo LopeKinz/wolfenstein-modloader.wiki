@@ -107,7 +107,7 @@ python tools/probe_entitypipe.py --bundle         # Hash samples, manipulation, 
 
 ## Runbook
 
-1. **Install** (PowerShell, Repo root; delete first, then copy to avoid writing via a hardlink in DLC2): `$G="D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus"; Remove-Item "$G\dlc\dlc_4\base\chunk_22.resources"; Copy-Item re_probes\entitypipe\base\chunk_22.resources "$G\dlc\dlc_4\base\"; python tools/install_exec_carrier.py install`
+1. **Install** (PowerShell, Repo root; delete first, then copy to avoid writing via a hardlink in DLC2): `$G="<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus"; Remove-Item "$G\dlc\dlc_4\base\chunk_22.resources"; Copy-Item re_probes\entitypipe\base\chunk_22.resources "$G\dlc\dlc_4\base\"; python tools/install_exec_carrier.py install`
 2. **Start**: Launch the game with `+com_enableDeveloperMode 1`, then in the main menu console: `resourceExec wolfsdk_test.cfg` (loads `map game/dlc/c02/c2v1_custom`; remains silent, use `resourceExec wolfsdk_test.cfg -s`).
 3. **Observe**: Wake up in the **red**-lit entrance area or the **green**-lit office (the room reveals which start the engine took); in the office lies a soldier's helmet 4 meters away, and in the lobby at (-3, -176) there is an MP instead of a pretzel, and the first lobby wave brings 3 heavy elite soldiers.
 4. **Has worked** if the map loads and the lights at spawn are red/green. If it loads with retail colors, our container is not being read; if it does not load at all, repeat the same test with `re_probes/idclwriter/chunk_22.resources` (alias without our edits) to separate the alias layer from the entity edit; if `can't generate in production` appears, the Traeger chunk was not mounted (`execcarrier.md` §4).

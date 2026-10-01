@@ -2,7 +2,7 @@
 
 *Wolfenstein II* ships with three released DLCs. Each registers via its own `packagemapspec.json` and brings its own `chunk_<id>.resources`. If such a chunk can overwrite an **existing** asset, then the entire patch machinery for Part 2 becomes optional: a mod would then be a folder you drop in and take out — without backup, without journaling, without rollback, without a single write operation to the 40-GB installation.
 
-All of this is lifted **read-only** from the unmodified Retail installation at `D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus` and `…\Wolfenstein.The.New.Order`. Reproducible with:
+All of this is lifted **read-only** from the unmodified Retail installation at `<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus` and `…\Wolfenstein.The.New.Order`. Reproducible with:
 
 ```bash
 python tools/dlcmod.py messung      # the decisive measurement

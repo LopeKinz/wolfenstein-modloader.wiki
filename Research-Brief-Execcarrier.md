@@ -1,6 +1,6 @@
 # Identity
 Worker w-execcarrier-a1; task execcarrier; implement.
-Read .agent-cache/WORKER.md. Bus: python "C:/Users/Marc/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
+Read .agent-cache/WORKER.md. Bus: python "%USERPROFILE%/.claude/skills/agent-cache-orchestrator/scripts/acbus.py"
 Parallel: w-savestructure-a1.
 
 # Objective
@@ -43,7 +43,7 @@ objection disappears.
 # Sources
 - re_probes/agent_reports/{idclwriter,cfilekey2,texdbkey,cmdtable}.md
 - The live retail DLCs as the structural model, READ ONLY:
-  D:/SteamLibrary/steamapps/common/Wolfenstein.II.The.New.Colossus/dlc/dlc_1..3
+  <Steam library>/steamapps/common/Wolfenstein.II.The.New.Colossus/dlc/dlc_1..3
   (`dlcinfo.json`, `base/packagemapspec.json`, `base/chunk_NN.resources`)
 - `dlc/dlc_4` is already installed and has mounted successfully before; it
   carries the `game/dlc/c02/c2v1_custom` alias the script will call. Your
@@ -64,7 +64,7 @@ re_probes/agent_reports/execcarrier.md.
 **Do not install anything into the game folder yourself, and do not launch the
 game.** The installer script you write must not run as a side effect of
 building - installing is the user's call, in their window, with their hands.
-No writes to "C:/Users/Marc/Saved Games". Do not modify dlc_4, re_probes/map_alias_v3/,
+No writes to "%USERPROFILE%/Saved Games". Do not modify dlc_4, re_probes/map_alias_v3/,
 re_probes/idclwriter/, re_probes/custom_save_candidates/, re_probes/cfilekey/,
 docs/*, config.json, or another worker's tools. No pip install.
 

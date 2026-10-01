@@ -1,7 +1,7 @@
 # Modding Area: Wolfenstein II — The New Colossus
 
 The counterpart to `docs/moddingflaeche-tno.md`, for Part 2. A map of what can be changed, what cannot, and how to recognize the difference. **All numbers and field names below are measured**, not estimated — from the unmodified Retail installation under
-`D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\base\`
+`<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\base\`
 (read-only). Reproducible with:
 
 ```bash
@@ -28,7 +28,7 @@ Status: **24 Archives, 178 077 entries, 174 resource types**, of which
 | **Safe to go** | 141 text types, 44 126 text assets. `decl.py` parses **44 140 of 44 374** without error (0 `DeclError`), Roundtrip-Edit 1 432/1 432 correct. The levers: `table:playerdamage/*` (difficulty), `entityDef.aiHealth` (enemy health), `damage.damageParms` (weapon damage), `devInvLoadout` (starting equipment), `gorewounds`/`goreBehavior` (gore), `upgrade`/`perks` |
 | **Possible, but one layer deeper** | `.entities` maps (29 maps, **437 570 entity blocks**, 397 MiB text, all 29 parse with `decl.py`), `extkisclule` (2 408 script files, 205 node types). Both are doubly compressed in the archive, see Section 5 |
 | **Dialect deviation, measurable** | 2 242 Decls where `decl.py` inserts a punctuation mark as a value — lists without `=`. Affects almost only `material` (1 649), `renderParm` (296), `table` (189), `env` (88). Section 2 |
-| **Proven not possible (yet)** | `cfile` — all 20 files underneath, including **all 10 `strings/*.lang`**, are encrypted, not just compressed. Section 6 |
+| **Solved since this survey** | `cfile` — the encryption key is now derived (not guessed) and round-trip proven; **the twist is that this doesn't open `strings/*.lang` for editing, it opens the console.** See the box after Section 6. |
 | **Unclear** | Whether `patch_*.resources` wins on load (Retail lays down 1 701 pairs twice, so *must* win something — the rule is unmeasured); `particle` (impossible in Part 1, here text and unverified); 25 entries in Mode 4 |
 
 ---
@@ -465,6 +465,10 @@ Most Frequent Nodes: `idKisculeNodeEntityReference` 13,850, `idKisculeNodeGetCus
 
 Changing numeric values in existing nodes (delays, probabilities, Bool toggles) is purely `decl.set()`. Adding nodes requires understanding the `id` connections — **unverified**.
 
+**A second-pass catalogue corrects and extends the 205-type count.** The node-type total (205 used, matching this survey) is unchanged and re-verified against RTTI, but the "additional classes exist, unused" figure above (113) is superseded: a corrected RTTI filter puts it at **105** genuinely unused node classes (not 113 — 15 entries in the naive count turned out to be parameter-payload classes, not node classes; neither pass's filter reproduces round 1's 113 exactly, left as an open, low-stakes discrepancy). A full, purpose-grouped reference with ports, parameters, and real wiring counts from all 2,408 scripts is now available: [Kiscule Node Reference](Kiscule-Node-Reference), built from `re_probes/kisculeref/catalogue.json` ([Research-Report-R3-Kisculeref](Research-Report-R3-Kisculeref)).
+
+**New capability, static only: the `Command` node is a no-patch route into the restricted console.** `idKisculeNodeCommand`'s Exec handler doesn't call the dispatcher — it queues its `command` string into the same buffer `resourceExec` feeds, drained against the **full**, unrestricted 234-command/3,256-Cvar catalog twice every engine frame. A trigger-fired `Command` node in a map script can therefore run `God 1`/`Notarget 1`/`g_infiniteAmmo 1` with no `resourceExec` call and no console interaction — proven by full disassembly, **not yet loaded in a custom map**. See [TNC Console Unlock](TNC-Console-Unlock) §4 and [Research-Report-R5-Kiscule-Command](Research-Report-R5-Kiscule-Command).
+
 The 29 `compfile/proc` and 28 `compfile/prockd` entries also go away, but they contain Geometry (`.mapProcKdFile0001 /* generated …`), no Decl.
 
 ---
@@ -489,6 +493,10 @@ Oodle does not apply here: unpacking attempts from offset 4 and 8 for every plau
 
 Incidental finding that partially mitigates this: `default.cfg`, `default_sp.cfg`, and `build.cfg` lie **additionally as loose plaintext files** in `base\`. CVar changes therefore do not need the archive at all.
 
+> **Update — the key is solved, round-trip proven, and used in a running game.** `cfile` is `idEncryptedFileResource`: 4 bytes `declen`, 12-byte salt, 16-byte IV, AES-128-CBC/PKCS7 ciphertext, a trailing 32-byte HMAC-SHA256 tag. The key derives from `SHA256(salt || "swapTeam\n\x00" || resource name)` — every input is offline-available, no runtime secret, no `.text` unpacking needed. Measured: 67/67 retail `cfile` payloads decrypt with a correct HMAC tag and valid PKCS7 padding, **67/67 re-encrypt byte-identically** (round-trip), and 7/7 negative controls (wrong key, flipped bytes, wrong cipher mode) fail as intended. Full derivation: [Research-Report-Cfilekey2](Research-Report-Cfilekey2); the loader's encoder lives in `wolfsdk/tnccrypt.py`.
+>
+> **This does not reopen `strings/*.lang`** — the key derivation is per-resource-name, and nothing about it weakens the localization files specifically; replacing a `.lang` entry still means encrypting a full replacement under its exact name, untested for that use. **What it does open, proven in a running game:** the two retail-shipped, **unused** SnapMap configs `snapdemo.cfg`/`snapedit.cfg` are small `cfile` entries too — the loader replaces them with its own encrypted payload under the same name, and `resourceExec <name> -s` from the live console runs the lines inside at the unrestricted command/Cvar level. That is the entire mechanism behind [TNC Console Unlock](TNC-Console-Unlock): non-exposed commands (`God`, `Notarget`) and Cvars (`g_infiniteAmmo`) confirmed executing in a real save game, no code patch.
+
 ---
 
 ## 7. Where uncertainty remains
@@ -501,3 +509,5 @@ Incidental finding that partially mitigates this: `default.cfg`, `default_sp.cfg
 * **Gaps as Budget.** That the gaps are null bytes and no entry overlaps is measured. That the engine has no second meaning for this area (Prefetch window, Streaming alignment) is **not** measured. Whoever writes into the gap should verify it individually.
 * **Shader Modding is removed.** `renderProgResource` (4,729 entries, 429 unique) is binary, and a full-text search over all 44,374 text assets for `hlsl`, `SV_POSITION`, and `float4 ` finds **no single** asset with shader source text—the 14 hits are structure declarations in `renderParm` (`{ struct { float3 pos; uint lightParms; float4 posShadow; … } }`). Part 1 had HLSL sources still in `renderProg`; here they are pre-compiled.
 * **The Vector Weakness of `decl.py`** (Section 2.3) affects 2,242 Decls. As long as one does not automatically rewrite `material`, `renderParm`, `table`, and `env`, it is inconsequential—but it exists.
+* **`SpawnAI` is not a registered command.** An earlier pass of the command-dispatcher static table misread `SpawnAI <entity-def-path>` as registered (flags `0x0`, same shape as `killAI`); a static re-check of the same table found this wrong — `SpawnAI` does not appear among the 234 registered commands, grouped with `give`/`spawn`/`noclip`. A data correction, not an in-game test result — see [TNC Console Unlock](TNC-Console-Unlock) §5 and [Known Contradictions](Known-Contradictions) W21.
+* **`devgui 4` accepted with no visible window** in one in-game test (a separate run, from the main menu, showed no error either, window state untested there). Whether this needs a key bind, or something else gates the draw call, is open — [TNC Console Unlock](TNC-Console-Unlock) §6.

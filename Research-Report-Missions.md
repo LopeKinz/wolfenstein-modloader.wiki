@@ -1,7 +1,7 @@
 # Mission Builder Kit: Custom Missions for the Gestapo Office Map (c2v1)
 
 Status 2026-09-25. Tool `tools/build_mission.py`, demo in `re_probes/missions/demo/`.
-The game was not started; only read from `D:/SteamLibrary`.
+The game was not started; only read from `<Steam library>`.
 
 ```
 python tools/build_mission.py re_probes/missions/demo/demo.json    # ~1:45 min, 37 probes, exit 1 on FAIL
@@ -145,7 +145,7 @@ Two control tests show that these checks can be triggered:
 
 ## 6. Runbook (5 lines, PowerShell)
 
-1. **Install:** `$d="D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_0\base\chunk_22.resources"; Remove-Item $d; Copy-Item "C:\Users\Marc\Documents\wolfenstein modloader\re_probes\missions\demo\chunk_22.resources" $d`
+1. **Install:** `$d="<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_0\base\chunk_22.resources"; Remove-Item $d; Copy-Item "%USERPROFILE%\Documents\wolfenstein modloader\re_probes\missions\demo\chunk_22.resources" $d`
 2. **Start:** Launch the game normally and restart the episode "Gestapo Office" (Agent Silent Death) **fresh**. Do not continue an old c2v1 save state, otherwise its mission progress will apply.
 3. **What you see:**
    1. You start in the red lobby.
@@ -159,7 +159,7 @@ Two control tests show that these checks can be triggered:
    * If no wave appears, the new enemy entities are not present.
    * If Objective 2 remains open, a wave enemy is still alive or stuck.
    * If markers and use are missing, the shifted exit does not trigger.
-5. **Undo:** `Remove-Item "D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_0\base\chunk_22.resources"; Copy-Item "C:\Users\Marc\Documents\wolfenstein modloader\re_probes\dlc4_override\chunk_22.resources" "D:\SteamLibrary\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_0\base\chunk_22.resources"`. This is the file installed today, sha256 `cadfbfce…`.
+5. **Undo:** `Remove-Item "<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_0\base\chunk_22.resources"; Copy-Item "%USERPROFILE%\Documents\wolfenstein modloader\re_probes\dlc4_override\chunk_22.resources" "<Steam library>\steamapps\common\Wolfenstein.II.The.New.Colossus\dlc\dlc_0\base\chunk_22.resources"`. This is the file installed today, sha256 `cadfbfce…`.
 
 ## 7. Risks and Open (Runtime)
 
