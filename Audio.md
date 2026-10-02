@@ -278,7 +278,7 @@ s_maxEmitterChannels  s_debugMaxPlay        s_finiteSpeedOfSound s_tinnitusStart
 
 `s_volume_dB` and `s_voiceVolume_dB` are accessible via the existing Start Argument path (`+s_volume_dB 6`), completely without an archive patch. *Not verified in-game.*
 
-TNC, from `docs/cvars_tnc.json` — these are **Candidates, not Cvars**: of the 2,231 harvested names, only 222 are registered in the Engine (Hit rate 10%, `TNC-CVar-Validation.md`). The Engine itself reports 304 Cvars. Of the audio-related names below, only those also present in `cvars_tnc_echt.json` have been checked:
+TNC, from the old scraped candidate list (since replaced by the registry catalogue, [TNC-CVar-Catalog](TNC-CVar-Catalog)). Checked against the engine registry: `s_printLoadedBanks`, `s_printMapBankReport` and `s_loadEditorBanks` are **not** Cvars; the other nine are registered, and `s_volume`, `s_volume_music`, `s_volume_vo` and `s_overridevolume` are exposed to the retail console:
 
 ```
 s_volume   s_volume_music   s_volume_vo   s_overridevolume   s_muteSound

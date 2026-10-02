@@ -11,12 +11,13 @@
 - [Maps](TNO-Maps)
 - [Virtual Textures](TNO-Virtual-Textures)
 - [Virtual-Texture Planes](Virtual-Texture-Planes)
+- [CVar Catalog](TNO-CVar-Catalog)
 
 ## The New Colossus
 
 - [Modding Surface](TNC-Modding-Surface)
-- [CVar Validation](TNC-CVar-Validation)
 - [CVar Catalog](TNC-CVar-Catalog)
+- [CVar Validation (old scrape)](TNC-CVar-Validation)
 - [Texture Database](TNC-Texture-Database)
 - [Developer Mode](Developer-Mode)
 - [Custom-Map Status](TNC-Custom-Map-Status)

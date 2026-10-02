@@ -19,7 +19,7 @@ This project is only as valuable as you can trust your claims. Therefore, the do
 | **Inferred / CVAR** | Read from the binary; the Name↔Meaning mapping is guessed via neighborhood. The `.text` of both games is SteamStub-encrypted, there is no call site as proof. | `fs_overlaypath` — "Extra location for game files (with precedence over fs_basepath)" |
 | **Speculated / STRING** | The text exists in the binary, nothing more. A dead code path looks just as good. | `FSPATH_OVERLAY` as an RTTI name |
 
-A string in the EXE does not prove that the function exists. How large the difference is shown by `TNC-CVar-Validation.md`: from 2231 harvested "Cvar names" for Part 2 there are **222 real Cvars**, hit rate 10 %. The engine itself knows 304.
+A string in the EXE does not prove that the function exists. How large the difference is: of 2231 "Cvar names" harvested as strings from Part 2, **409 are not Cvars at all**, and **1433 real Cvars were missed**. The engine's own registry holds 3,256, of which 304 are exposed to the retail console ([`TNC-CVar-Catalog.md`](TNC-CVar-Catalog), [`TNC-CVar-Validation.md`](TNC-CVar-Validation)).
 
 For the game launched so far, almost nothing has been done. By far the largest part of all statements about *Effect* is unverified; statements about *Format* are mostly not.
 
@@ -41,13 +41,14 @@ For the game launched so far, almost nothing has been done. By far the largest p
 | How are the texture databases of Part 2 (`.texdb`) built? | [`TNC-Texture-Database.md`](TNC-Texture-Database) |
 | Can you load loose files instead of archives? DLC folders? Overlay paths? | [`Asset-Loading-Paths.md`](Asset-Loading-Paths) |
 | What do save games and profiles look like, and what is protected there? | [`Save-Games-and-Profiles.md`](Save-Games-and-Profiles) |
-| Which Cvars does Part 2 have? | [`TNC-CVar-Validation.md`](TNC-CVar-Validation) — **first**, then [`TNC-CVar-Catalog.md`](TNC-CVar-Catalog) |
+| Which Cvars does Part 2 have, with description and default? | [`TNC-CVar-Catalog.md`](TNC-CVar-Catalog) — 3116 settable Cvars from the engine registry |
+| Which Cvars does Part 1 have, which are cheats, and how do you set them? | [`TNO-CVar-Catalog.md`](TNO-CVar-Catalog) — 3194 Cvars from the engine registry |
 | Where do the documents contradict each other? | [`Known-Contradictions.md`](Known-Contradictions) |
 | What has happened since the last session, what is open? | [`Research-Status-2026-09-21.md`](Research-Status-2026-09-21) |
 | How does Part 2's console/Cvar restriction work, and which commands reach the game without a patch? | [`TNC-Console-Unlock.md`](TNC-Console-Unlock) |
 | What do Kiscule's 205 script node types do, grouped by purpose? | [`Kiscule-Node-Reference.md`](Kiscule-Node-Reference) |
 
-Raw data without prose: `cvars_tnc.json` (harvested candidates), `cvars_tnc_echt.json` (output of the running engine), `samples/` (Before/After images of Gore Mods).
+Raw data without prose: `cvars_tnc.json` and `cvars_tno.json` (the engines' cvar registries), `cvars_tnc_echt.json` (`listCvars` output of the running engine: the 304 exposed Cvars), `samples/` (Before/After images of Gore Mods).
 
 `Asset-Loading-Paths.md` and `TNO-Virtual-Textures.md` are long. Both have a short answer at the very top; those who only need the decision read only that.
 
@@ -90,7 +91,7 @@ Raw data without prose: `cvars_tnc.json` (harvested candidates), `cvars_tnc_echt
 |---|---|---|
 | Developer console (`com_enableDeveloperMode 1`) | **works, measured** — real console in retail build, impossible in Part 1 | `Research-Status-2026-09-21.md` |
 | Cvars via startup argument | **works** — Steam asks once at `steam://` arguments | `Research-Status-2026-09-21.md` |
-| Cvar catalog from the engine (304 Cvars with descriptions) | **works, measured** | `TNC-CVar-Validation.md` |
+| Cvar catalog from the engine registry (3,256 registered, 3116 settable, 304 exposed; descriptions and defaults) | **works, measured** — read from a memory snapshot of the running game | [`TNC-CVar-Catalog.md`](TNC-CVar-Catalog) |
 | Read `.texdb`, unpack Oodle | **works, measured** — 24 files, 437,706 entries, gap 0 | `TNC-Texture-Database.md` |
 | Read `IDCL` archives (`.resources`, v12) | **works** — layout verified against all 24 files; unpacker not yet connected | `wolfsdk/idcl.py`, `Known-Contradictions.md` W8 |
 | Apply mods / write archives | **works, measured** — `wolfsdk/tncpatch.py` writes IDCL containers directly; decl value edits (pistol magazine 10→30) confirmed in game | `wolfsdk/game.py` (`mods=True`), `tnc-decl-edits` session notes |
@@ -116,7 +117,7 @@ What changed the direction of the statement so that no one falls back to an old 
   `File-Formats.md` §3 described up to that point the procedure, which demonstrably leads to a crash (W4).
 - A **BIM Encoder exists** (`wolfsdk/image.py`, only RGBA8) — six places explained it as missing (W5).
 - The **`IDCL` Container** (Part 2) and the **`.pages` Container** (Virtual Textures) are read, not "unsolved" (W8, W9).
-- The **2231 Cvars** for Part 2 are candidates; truly present are 222 of 304 (W3).
+- The **2231 Cvars** for Part 2 are candidates; 222 of them are among the 304 exposed Cvars (W3). Against the full registry of 3,256: 1822 are real, 409 are not Cvars.
 - The **Slot space is exactly `csize`**, not `csize + 15` (W6).
 
 In case of a conflict, the rule remains: **the newer, more detailed individual investigation overrides the older summary** — and both override the README.
