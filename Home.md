@@ -70,8 +70,9 @@ Raw data without prose: `cvars_tnc.json` and `cvars_tno.json` (the engines' cvar
 | Sound Decls: Volume, Range, Mixbuses | **works** (Format measured, Effect unverified) | `Audio.md` §4 |
 | Player starting equipment (`entityDef:player/…`) | **works** (Fields measured, Effect unverified) | `TNO-Modding-Surface.md` §4.4 |
 | `g_permaGodMode`, `g_permaInfiniteAmmo`, `g_fov`, `g_damageScale`, `pm_togglesprint`, `com_showFPS`, `g_showHud` | **works**, not affected by the block | `Modding-Limits.md` §1 |
-| Console (`com_allowConsole`), `devgui`, Gore Cvars, all `pm_*` speeds, `g_gravity`, Intro skip | **does not work**, measured — rejected from a Config, accepted from command line and wiped by Cheat Reset | `Modding-Limits.md` §1, list in `wolfsdk/cvars.py` |
-| DevGUI / Ingame Menu via `debugmenu.txt` | **does not work** — file patchable, Renderer not attached in Retail | `Modding-Limits.md` §2, `UI-Assets.md` §5 |
+| Cheat cvars (`devgui`, Gore Cvars, all `pm_*` speeds, `g_gravity`, Intro skip) via Config or `+name value` | **does not work**, measured — rejected from a Config, accepted from command line and wiped by Cheat Reset. `toggle name v v` (console or `+toggle`) is **code-only**, not yet run in game | `Modding-Limits.md` §1-2, [TNO-CVar-Catalog](TNO-CVar-Catalog) |
+| Console in The New Order | **unmeasured** — opens with Ctrl+^ (code only); `com_allowConsole` does not open it | `Modding-Limits.md` §2 |
+| DevGUI / Ingame Menu via `debugmenu.txt` | **does not work**, measured at the main menu — file patchable, but no consumer for `debugmenu.txt` found in the exe (code only); `devgui` only stays on inside a level | `Modding-Limits.md` §2, `UI-Assets.md` §5 |
 | Patch EXE (Steam version) | **does not work** — `.text` is SteamStub-encrypted | `Modding-Limits.md` §2 |
 | Particles (`particle`) change | **does not work**, measured | `TNO-Modding-Surface.md` §6.1 |
 | New 3D Geometry (`.md6mesh`) | **does not work** — binary, not examined | `Modding-Limits.md` §5 |

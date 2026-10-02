@@ -218,7 +218,7 @@ An enumeration type `devMode_t` (`0x02717608`, RTTI `.?AW4devMode_t@@` at `0x030
 
 In Part 1, the same description ends at 2 (`0x01038310`). Part 2 therefore includes a complete ImGui interface. The pages are named in the Exe: `VirtualTexturing`, `UmbraDebug`, `LightDebug`, `RenderingStats`, `Render_Reload`, `RenderModes`, `Set_Team`, `Weapon_Offsets`, `AI_NavDebug`, `Spawn_AI`, `Time_Scale` (`0x0294F5F8`–`0x0294F6A0`).
 
-Incidental finding: **`com_allowConsole` does not exist in Part 2.** In Part 1, it is the locked Cvar that prevents the console (`0x00E67C18`); in Part 2 there is no such Cvar. This fits with the screenshot showing the input line `]`: There is nothing in Part 2 that holds the console via a Cvar.
+Incidental finding: **`com_allowConsole` does not exist in Part 2.** In Part 1 it exists (`0x00E67C18`), but a later code reading shows it does **not** gate the console: the console opens with Ctrl+^ and the cvar only feeds an achievement check (code only, see [Modding-Limits](Modding-Limits) §2). In Part 2 there is no such Cvar, which fits with the screenshot showing the input line `]`.
 
 ---
 

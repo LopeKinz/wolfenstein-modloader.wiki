@@ -220,7 +220,7 @@ The only unresolved issue is the **pixel data** (a cropped JPEG-XR stream, `TNO-
 The engine accepts Cvar assignments directly on the command line:
 
 ```
-WolfNewOrder_x64.exe +g_fov 105 +com_allowConsole 1 +bind F1 "toggle g_permaGodMode 0 1"
+WolfNewOrder_x64.exe +g_fov 105 +bind F1 "toggle g_permaGodMode 0 1"
 ```
 
 This confirms that the game-specific `base/build.cfg` uses exactly this syntax:
@@ -229,6 +229,6 @@ This confirms that the game-specific `base/build.cfg` uses exactly this syntax:
 +feature_hq 1 +feature_lowgore 0 +sys_region "ww" +g_EnableGore 1 ...
 ```
 
-The Retail EXE contains around 2,000 Cvar names, including fully preserved developer functions (`g_permaGodMode`, `g_permaInfiniteAmmo`, `com_allowConsole`, `devgui`) and commands `noclip`, `god`, `notarget`, `teleport`, `spawn`, `devmap`.
+The Retail EXE contains around 2,000 Cvar names, including preserved developer cvars (`g_permaGodMode`, `g_permaInfiniteAmmo`, `com_allowConsole`, `devgui`) and the commands `teleport` and `devmap`. `noclip`, `god`, `notarget`, `give` and `spawn` do **not** exist in The New Order (the earlier string-based list was wrong); the registry has 3,194 cvars, see [TNO-CVar-Catalog](TNO-CVar-Catalog).
 
 The strings lie in the `.rdata` pool roughly as `Description \0 Default \0 Name \0`, but the linker frequently deduplicates common values like `"0"` and `"1"`, making it **impossible to reliably assign Defaults**. The names, however, are fine. There is no static registration table — MSVC passes the pointers RIP-relative in the code.

@@ -55,7 +55,7 @@ Not touched because it is out of hand: `wolfsdk/` and `tools/` code (multiple wo
 
 The value arrives and is wiped again by the Cheat-Reset. `Home.md` no longer promises that the intro is skipped, but states that the argument is provided and the signs speak against it. `Modding-Limits.md` §1 has added a new section "Two different Nows" regarding this.
 
-**Open:** whether the intro skips *despite* this. No log says so; someone must inspect.
+**Open:** whether the intro skips *despite* this. No log says so; someone must inspect. **Later code reading (not measured in game):** the intro flag is read at startup *before* the cheat reset runs, so `+com_skipIntroVideo 1` very probably does work even though the reset log line appears. Whether the flag really skips the intro is not proven.
 
 **Reported in code:** `wolfsdk/cvars.py:184` sets `com_skipIntroVideo` via `ALWAYS` on every start, with the justification "Sitting through the logo reel on each start is nobody's idea of quality of life" — this is a performance claim that contradicts the lock list twelve lines above. Harmless (an additional argument), but the comment needs correction.
 
@@ -64,7 +64,7 @@ The value arrives and is wiped again by the Cheat-Reset. `Home.md` no longer pro
 
 **Fixed.** The table in `Home.md` now lists only those items under Cheats/QoL that are not affected by the lock (Godmode, infinite ammo, damage factor, FOV, toggle sprint, HUD, FPS). Below it is a box explicitly listing Noclip, gravity, head-bob, intro-skip, console, and `pm_*` speeds as locked, with a reference to §1 of `Modding-Limits.md`.
 
-The second half — where the console was listed as *unverified* in the list of open questions, despite `Modding-Limits.md` having a measured no — is also corrected: The item now stands under "measured answered," supported by both forms of evidence (Config rejection and Cheat reset).
+The second half — where the console was listed as *unverified* in the list of open questions, despite `Modding-Limits.md` having a measured no — is also corrected: The item now stands under "measured answered," supported by both forms of evidence (Config rejection and Cheat reset). **Superseded in part (code reading, not run in game):** the console was never locked by `com_allowConsole`; it opens with Ctrl+^, and the plain `~` used in the earlier test does nothing. See `Modding-Limits.md` §2. The cvar `com_allowConsole` itself only feeds an achievement check.
 
 **Additionally found:** The quick-start line showed `launch --god --ammo --console --skip-intro --fov 105 --binds`, advertising two locked Cvars. The line is shortened, and below it states what the two switches are still useful for.
 
@@ -73,7 +73,7 @@ The second half — where the console was listed as *unverified* in the list of 
 <a id="w3"></a>
 ## W3 — "2231 Cvars" for Part 2
 
-**Fixed in text.** `docs/cvars-tnc.md` now begins with a box identifying the file as a candidate list (222 of 2231 real, Quote 10%; the Engine reports 304, of which 82 are not present in this list at all) and references `TNC-CVar-Validation.md` as a reliable source. `docs/audio.md` §5 says the same at the point where it adopted the number.
+**Fixed in text.** `docs/cvars-tnc.md` now begins with a box identifying the file as a candidate list (222 of 2231 real, Quote 10%; the Engine reports 304, of which 82 are not present in this list at all) and references `TNC-CVar-Validation.md` as a reliable source. The candidate list itself has since been replaced by the registry catalogue ([TNC-CVar-Catalog](TNC-CVar-Catalog), 3,256 registered cvars; for The New Order [TNO-CVar-Catalog](TNO-CVar-Catalog), 3,194), so the 10 % figure describes only the old scraped list. `docs/audio.md` §5 says the same at the point where it adopted the number.
 
 **Reported in code** (four locations, all with the same phrasing "2231 mined cvar names" or "2231 Cvar names"):
 
@@ -158,7 +158,7 @@ With the same change, the revert description there is corrected (three stages in
 
 - `wolfsdk/devmenu.py:18-19` — "Appending another page therefore gives a real in-game UI with no injection and no executable patch — the engine renders it, we only supply data." Two measurements explicitly exclude this (`Modding-Limits.md` §2, `UI-Assets.md` §5).
 - `wolfsdk/cli.py:583` — The command `ingame-menu` carries no caveat. A user creates a menu page with it that they never see.
-- `wolfsdk/cvars.py:170` — presents `devgui` as a usable command, "Debug GUI (Default F10)", without noting that F10 does nothing according to measurements.
+- `wolfsdk/cvars.py:170` — presents `devgui` as a usable command, "Debug GUI (Default F10)", without noting that F10 does nothing according to measurements. **Later code reading (not measured in game):** the stock bind is `devgui 1`, a bare assignment to a cheat cvar, so it is refused; `toggle devgui 0 1` is not, and the DevGUI only stays on inside a level. `debugmenu.txt` has no consumer that could be found, so the loader's page is probably never read. See `Modding-Limits.md` §2 and [TNO-CVar-Catalog](TNO-CVar-Catalog).
 
 ---
 
@@ -273,13 +273,13 @@ All 14 archives had to be rewritten, so `_backup_resources()` created a full cop
 
 Four things that were not present in the initial survey:
 
-1. **The log refutes the read method of the blacklist.** From the command line, the engine does **not** output "CANNOT be set in retail" — it accepts the assignment and wipes it on cheat reset. The warning is the response to a *Config* line. Anyone searching the command line for `CANNOT be set` to check if a CVar passes through is looking at the wrong line. Newly documented in `Modding-Limits.md` §1.
+1. **The log refutes the read method of the blacklist.** From the command line, the engine does **not** output "CANNOT be set in retail" — it accepts the assignment and wipes it on cheat reset. The warning is the response to a *Config* line. Anyone searching the command line for `CANNOT be set` to check if a CVar passes through is looking at the wrong line. Newly documented in `Modding-Limits.md` §1. A later code reading adds that this accept-then-wipe is the cheat reset, and that `toggle`, `cvarAdd` and `sys.setcvar` are not gated (code only).
 
 2. **Patched archives loaded.** This was posed as the most critical open question in `Home.md`. The run on 21.09.2026 (Apply 18:47:35, Start 18:47:50, approximately 48 minutes until Chapter 12) rewrote all 14 `.resources` files, patched 373 Assets, and included four self-built BIMs in the archive — and `qconsole.log` contains 0 lines of `ERROR`, 0 `zlib inflate error`, 0 `FileTable is out of order`, and 0 `No address`. This was added to `Modding-Limits.md` §4, `Home.md`, and `docs/README.md`.
 
 3. **`g_EnableGore` survives the reset.** It was on the same command line, it is in the blacklist — and does not appear under "Resetting cheat cvar", unlike `g_goreBloodyMess` next to it. Whether it therefore *works*, the log does not say. Noted as an unverified side finding in `Modding-Limits.md` §1, not sold as a function.
 
-4. **`wolfsdk tweaks` do not mark locked Cvars.** The GUI writes `✕ in Retail locked` behind the affected lines (`wolfsdk/gui.py:326-327`), but `cmd_tweaks` in `wolfsdk/cli.py` does not, and even announces console commands with "need `com_allowConsole 1`", without stating that exactly this cannot be measured. Reported in code; `Home.md` notes the difference.
+4. **`wolfsdk tweaks` do not mark locked Cvars.** The GUI writes `✕ in Retail locked` behind the affected lines (`wolfsdk/gui.py:326-327`), but `cmd_tweaks` in `wolfsdk/cli.py` does not, and even announces console commands with "need `com_allowConsole 1`", without stating that exactly this cannot be measured. Reported in code; `Home.md` notes the difference. **Update:** `com_allowConsole` does not open the console at all (Ctrl+^ does, code-only); the loader now also sends cheat cvars as `+toggle name v v`, which is code-proven but not yet run in game.
 
 ---
 

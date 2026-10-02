@@ -12,7 +12,7 @@ The engine rejects certain Cvars:
 WARNING: com_allowConsole CANNOT be set in retail!
 ```
 
-Measured via a probe run with the full catalog. **Locked** include, among others:
+Measured via a probe run with the full catalog (26 names, all of them cheat cvars). **Locked** include, among others:
 
 ```
 ai_damageScale        ai_invulnerable       com_allowConsole    com_skipIntroVideo
@@ -33,6 +33,8 @@ r_swapInterval
 ```
 
 Notable: `g_infiniteAmmo` is locked, while `g_permaInfiniteAmmo` is not.
+
+**Why these names (read from the code, not measured in game).** Cheat is the *default* cvar flag: a cvar registered without NOCHEAT, INIT, ROM or ARCHIVE is a cheat cvar. The engine registers 3,194 cvars in The New Order, **2,865 of them cheat** and 329 non-cheat (8 read-only, 38 init-only, 169 archived). All 26 measured-blocked names are cheat cvars and all 9 measured-accepted names are non-cheat, so code and measurement agree. Archived cvars (`g_permaGodMode`, `g_fov`, `g_showHud`, ...) are not cheat cvars, which is why `wolfConfig.cfg` can carry them. The list above is only the measured part; every cvar with its default, range and flag is in the catalogue: [TNO-CVar-Catalog](TNO-CVar-Catalog) ([Gameplay](TNO-CVar-Catalog-Gameplay), [Rendering](TNO-CVar-Catalog-Rendering), [Other](TNO-CVar-Catalog-Other)). For The New Colossus see [TNC-CVar-Catalog](TNC-CVar-Catalog).
 
 The current status can be measured at any time — write the catalog as a Config, start, and search the log for `CANNOT be set in retail`.
 
@@ -62,9 +64,9 @@ Incidental finding of the same lines: `g_EnableGore` was also on the command lin
 
 ---
 
-## 2. Why the Lock Cannot Be Bypassed
+## 2. Why the Lock Cannot Be Bypassed from Config Files
 
-Five channels were tested:
+Five channels were tested (measured):
 
 | Channel | Lock | Cheat Reset | Result |
 |---|---|---|---|
@@ -91,7 +93,14 @@ The combination is tight: what comes early enough to bypass the lock gets caught
 494: devgui = 1.000000      (no lock warning)
 ```
 
-**It serves no purpose.** With `devgui = 1`, nothing happens on F8 and F10. The cvar exists, but the functionality behind it is not hooked in the retail build. The same applies to the console.
+**Measured:** with `devgui = 1` set this way, nothing happened on F8 and F10, and the console did not open when `~` was pressed. The first reading, "the functionality is not hooked in the retail build", is too strong. A later static pass (nothing run in game) found the following. Everything in this list is **read from the code only**:
+
+- **The console opens with Ctrl+^** (the key left of 1, with Ctrl held). A plain `^`/`~` does nothing, which looks exactly like "console disabled". `com_allowConsole` does **not** open it: nothing in the console code reads it, and its only reader feeds an achievement check. Nobody has pressed Ctrl+^ in The New Order yet.
+- **Only one setter path is gated:** a bare `name value` (typed in the console or in a `.cfg` line) is refused with `CANNOT be set in retail!`. The commands `toggle`, `cvarAdd`, `cvarRandom`, `addWrap`, `addClamp` and `cvarMultiply`, and the DoomScript native `sys.setcvar`, force-set the value, so `toggle name v v` (always ends at `v`) works on a cheat cvar. On the command line, `+name value` is accepted and then wiped by the cheat reset, while startup commands such as `+toggle` run after it. Only the form without values (`+toggle devgui`) is measured; `+toggle name v v` is code-only.
+- **The stock F10 bind cannot work:** it is `bind "F10" "devgui 1"`, a bare assignment to a cheat cvar. `bind F10 "toggle devgui 0 1"` takes the force path.
+- **The DevGUI only stays on inside a level.** At the main menu the game resets `devgui` to 0 itself, which fits the measurement above (taken at the menu). Whether it stays at 1 inside a level is not measured.
+- **`god`, `noclip`, `notarget`, `give` and `spawn` do not exist** in The New Order, neither as commands nor as cvars; they print "Unknown command". `devgui` is a cvar. Substitutes: `toggle g_permaGodMode 0 1` (an archived, non-cheat cvar) and the cheat cvar `g_freeCam`.
+- `debugmenu.txt` (the loader's menu page) has no consumer in the executable that could be found, so even an open DevGUI would very probably not show it. This is an absence of strings, not proof.
 
 ### And an EXE patch?
 
@@ -155,7 +164,7 @@ Therefore, the Patcher writes today **into the existing Slot**: Offsets never mo
 * The Encoder writes exclusively **Format Code 3 (RGBA8)** and requires the replaced image as a template, because multiple header fields are not decrypted. There is no BC1/BC3 compressor — thus a replacement is usually larger than the original and forces an Archive rebuild.
 * **Whether a replaced image looks correct in-game is not verified.** It is only documented that the Engine loaded four self-built BIMs (Mod `wolfsdk.gore_texturen`) without writing an error line — see Section 4. Looking at the screen does not confirm this.
 
-**Movement Speed, Gravity, Jump Height.** As a CVar locked, and no Decl equivalent can be found — a full-text search across all 60,210 text Assets for `runSpeed|sprintSpeed|walkSpeed|jumpHeight|gravity` yields nothing for the player.
+**Movement Speed, Gravity, Jump Height.** As a cheat CVar locked from config files and from `+name value` (the console route above is code-only and untested), and no Decl equivalent can be found — a full-text search across all 60,210 text Assets for `runSpeed|sprintSpeed|walkSpeed|jumpHeight|gravity` yields nothing for the player.
 
 ---
 
@@ -183,3 +192,4 @@ Details in [modding.md](Modding-Guide).
 - **BIM Encoder in Game.** The encoder exists (Section 5), but only for RGBA8, and no one has checked whether a replaced HUD image renders correctly.
 - **`.md6mesh`** is not examined.
 - **Virtual Texture Pixel.** The `.pages` container is decrypted and verified (`TNO-Virtual-Textures.md`), but the pixel data is not — a cropped JPEG-XR stream, `TNO-Virtual-Textures.md` §8. Swapping pixels therefore still does not work.
+- **Console and cheat cvars in game.** Ctrl+^ and `toggle <cheatcvar> 0 1` (Section 2) are code-proven but have never been run in The New Order.

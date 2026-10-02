@@ -176,7 +176,7 @@ In the SWF there are only 14 `#str_` keys (Enigma tab, keybinding, loading indic
 
 `wolfsdk/devmenu.py` uses this: it attaches its own page "WOLFSDK" to `debugmenu.txt` — with Cheat toggles, movement speed, FOV, difficulty. The approach is **flawless on the data side**: `tools/verify_devmenu.py` checks four invariants (valid JSON, full file parses further, injection idempotent, removal restores original byte-exactly) and all hold. It is cleanly built work.
 
-**It still doesn't work.** The DevGUI is not connected in the Retail build. According to `docs/limits.md` (Section 2): `devgui` can be set to 1 via `+toggle devgui` without a ban warning and without being deleted by the Cheat-Reset — yet F8 and F10 still do nothing. The page exists in the file, it is simply never rendered.
+**It still doesn't work.** The DevGUI is not connected in the Retail build. According to `docs/limits.md` (Section 2): `devgui` can be set to 1 via `+toggle devgui` without a ban warning and without being deleted by the Cheat-Reset — yet F8 and F10 still did nothing (measured, at the main menu). The page exists in the file, but no consumer for `debugmenu.txt` was found in the executable (code only, from strings), and the game resets `devgui` to 0 outside a level, so the earlier reading "never rendered because the Renderer is not connected" is not established. See `Modding-Limits.md` §2.
 
 The approach was therefore correctly conceived but applied at the wrong lever. It would be immediately usable if the Renderer were accessible — which fails in the Steam version due to the SteamStub encryption of the `.text` section.
 

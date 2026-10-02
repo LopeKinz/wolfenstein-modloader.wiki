@@ -1,6 +1,6 @@
 # Virtual Textures — the `.pages` Format of Wolfenstein: The New Order
 
-Status of this analysis: **Container fully decrypted and verified; pixel data not yet.** What is listed under "Verified" below has been cross-checked against multiple files; what is listed under "Hypothesis" or "Open" has not. The section [Where the knowledge ends](#where-the-knowledge-ends) explicitly states where the boundary lies.
+Status of this analysis: **Container fully decrypted and verified; pixel data not yet.** What is listed under "Verified" below has been cross-checked against multiple files; what is listed under "Hypothesis" or "Open" has not. The section [Where the knowledge ends](#where-this-knowledge-ends) explicitly states where the boundary lies.
 
 Tools: `tools/probe_vtpages.py` (read-only, standard library only).
 
