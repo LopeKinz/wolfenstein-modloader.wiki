@@ -4,6 +4,8 @@ All information here originates from the unencrypted `.rdata` sections of both g
 
 **No findings in this document stem from an active game.** Section 6 specifies for each hypothesis which startup command it tests and what would indicate the opposite.
 
+> **Update 2026-10-04.** Sections 1–9 are the original string-level analysis. Runtime results exist since then: the restriction level that gates commands and cvars ([TNC Console Unlock](TNC-Console-Unlock)) and the working developer menu ([TNC Dev Menu](TNC-Dev-Menu)). Sections 10–12 summarize them.
+
 ## Evidence Grades
 
 Four levels, consistently distinguished in this text:
@@ -15,7 +17,7 @@ Four levels, consistently distinguished in this text:
 | **Mechanism** | Two or more strings appear in an arrangement that allows only one interpretation — such as a message referring to its own switch, or the same function group in both executables with exactly one line changed. |
 | **In Game** | Measured. There is **nothing** of this kind here. |
 
-Why not higher: The `.text` sections of both executables are SteamStub-encrypted (Section `.bind`, EntryPoint therein). There is no readable call site that links a name with the code that checks it.
+Why not higher: The `.text` sections of both executables are SteamStub-encrypted (Section `.bind`, EntryPoint therein). There is no readable call site that links a name with the code that checks it. *(Update: true for the files on disk only. Later work reads the decrypted code from a memory snapshot of the running game, `re_probes/runtime_87400/module.bin`; sections 10–12 rest on it.)*
 
 A methodological false lead, as it would have almost led to a negative finding: `walk_strings` from `tools/mine_cvars_tnc.py` filters via `str.isprintable()` and **discards every string containing `\n`** — including `Resetting cheat cvar: %s\n`, which exists in both executables. A negative finding from this filter is worthless. `probe_devmode.py` therefore uses its own pass that iterates through `\n\t\r` and checks this difference in the Self-Check.
 
@@ -107,7 +109,7 @@ Three lock points — setting a Cvar, calling a command, entering the mode — a
 
 ### The Flag Behind It
 
-**Grade: Indication, not Mechanism.** What makes a Cvar a "developer cvar" is not proven. The comparison stands in the encrypted `.text`. What speaks in favor of it being `CVAR_SHIPPINGDISABLED`:
+**Grade: Indication, not Mechanism.** *(Update: section 11 reads the check in code.)* What makes a Cvar a "developer cvar" is not proven. The comparison stands in the encrypted `.text`. What speaks in favor of it being `CVAR_SHIPPINGDISABLED`:
 
 ```
    The New Colossus                            The New Order
@@ -280,6 +282,8 @@ Start beforehand without dev mode, enter `g_infiniteAmmo 1` in the console, and 
 
 This is the one experiment that matters. It is cheap, it needs no save game, and it answers the question in two starts.
 
+*(Update: answered, see section 10.)*
+
 ### V3 — Does the lock only warn or reject?
 
 Same structure as V2, but **without** Dev Mode: set `g_infiniteAmmo 1` and then query `g_infiniteAmmo` without arguments.
@@ -333,7 +337,7 @@ Value 3 (SNAP) and 4 (SHELL) are cheap comparison runs and show whether the CVar
 
 ## 8. What remains open
 
-* **Which flag** triggers `Attempting to set a developer cvar`.
+* **Which flag** triggers `Attempting to set a developer cvar`. *(Update: answered statically for the console set path, see section 11.)*
   `CVAR_SHIPPINGDISABLED` (0x400000) is the best indicator; `CVAR_CHEAT` (0x8) is the alternative. Decidable only via V2 with multiple candidate Cvars.
 * **Whether the ban is rejected or merely warned** — V3.
 * **What `+devMode_` and `+com_enableDeveloperMode` do in their list.** The proximity to `+set`, `+fs_basepath`, and `' +com_restarted 1'` suggests a pre-evaluation or passing via restart. Not substantiated.
@@ -349,3 +353,41 @@ python tools/probe_devmode.py --self-check # only the invariants
 ```
 
 The Self-Check verifies: the four anchor points at their address, the absence of `in retail` in Part 2 and `devMode` in Part 1, that the search actually yields results (otherwise every negative finding would be worthless), the `isprintable` trap of `walk_strings`, and the flag and enum values this document relies on.
+
+---
+
+## 10. Update: The Restriction Level Is the Lock That Matters in The New Colossus
+
+Added 2026-10-04. Grades in sections 10–12: **In Game** = confirmed in game; **Inferred** = code reading of the memory snapshot, not watched at runtime.
+
+- **Inferred.** One global integer, the restriction level (RVA `0x41244d8`), picks the list the dispatcher searches. Level 0: all 234 commands and every cvar. Level 1: the 34 exposed commands and 304 exposed cvars. It rests at 0; console key input, `+args`, `exec` and key binds raise it to 1 for their own lines.
+- **In Game.** `+args` and console lines for non-exposed names get `Unknown command`.
+- **In Game.** A loader-replaced cfile run with `resourceExec <cfile> -s` runs at level 0: God and Notarget printed `ON`, and `g_infiniteAmmo 1` kept the ammo.
+- **In Game.** Developer menu lines run at level 0: `devmap` loaded a map.
+
+Details: [TNC Console Unlock](TNC-Console-Unlock), [TNC Dev Menu](TNC-Dev-Menu).
+
+Keywords: developer mode, restriction level, retail lock, Unknown command, unlock console, devMode_enable, Entwicklermodus, Sperre
+
+## 11. Update: What Triggers "Attempting to set a developer cvar"
+
+**Inferred** (code reading, report r8). A console line that sets a cvar goes through `idCVarSystemLocal` (vtable `+0x88`, RVA `0x1239f20`) to `idCVar::Set` (RVA `0x1239140`). Its tests, in order:
+
+1. INIT flag → `can only be set on the command line`;
+2. ROM flag → `is read only`;
+3. restriction level not 0 and no NOCHEAT bit (`0x10`) → `Attempting to set a developer cvar`.
+
+The function has no CHEAT (`0x8`) test. So on this path "developer cvar" means: a cvar without NOCHEAT, set from a restricted context. At level 0 (a `resourceExec ... -s` file, a dev menu line) the same set goes through. This answers the first open question of section 8 for the console set path, statically only.
+
+Keywords: Attempting to set a developer cvar, developer cvar, NOCHEAT, CVAR_CHEAT, idCVar::Set, cvar flags, Cvar gesperrt
+
+## 12. Update: The Developer Menu of The New Colossus Loads Maps Again
+
+The New Colossus has its own developer menu, built from `devMenuOption` decls; it is not the `debugmenu.txt` route of The New Order. Its map entries did nothing in retail: they queue `loadDevMenuOption`, a command the retail build never registers.
+
+- **In Game (2026-10-02).** The mod *Dev Menu Map Loading* rewrites each map entry into command lines ending in `devmap <map>`. The menu runs them at level 0, and the map loads.
+- **Not yet confirmed in game.** 126 restored dev starts, and the *Hidden Menu Options* mod, which sets `menu_showOptionForDevMenu` so the main menu offers the entry.
+
+Everything else, with addresses: [TNC Dev Menu](TNC-Dev-Menu).
+
+Keywords: developer menu, dev menu, devmap, loadDevMenuOption, devMenuOption, Dev-Menü, Entwicklermenü, Karten laden

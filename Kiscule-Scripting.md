@@ -420,10 +420,10 @@ Useful knobs, all in `parameters.object`:
 | `ActionAutosave` | — | save points |
 | `variables[].object.defaultValue` | | starting value of a graph variable |
 
-**Likely feasible but untested:** bending edges. Bending an edge means adjusting `endNodeID`/`endConnectionPointID` at *both* ends — the mirror check in `--verify` catches it if you forget one. Adding nodes additionally requires a free `id` (32 bits, unique within the file) and matching connections; the signature table says what those are. **Whether the engine accepts this: unverified.**
+**Likely feasible but untested:** bending edges. Bending an edge means adjusting `endNodeID`/`endConnectionPointID` at *both* ends — the mirror check in `--verify` catches it if you forget one. Adding nodes additionally requires a free `id` (32 bits, unique within the file) and matching connections; the signature table says what those are. **Whether the engine accepts this: unverified.** *(Update 2026-10-04: the Studio editor now does both, checked structurally, not in game; see section 10.)*
 
 **The path to the archive is not part of this tool.** `--set --out` delivers the finished user data; getting it into `.resources` is the job of `wolfsdk/patch.py` / `tncpatch.py`, and patch precedence (which archive wins) remains open in the project — see
-`docs/moddingflaeche-tnc.md`, section 7.
+`docs/moddingflaeche-tnc.md`, section 7. *(Update 2026-10-04: the Studio saves script edits as mods, and the loader writes them into every copy of the script, so the precedence question no longer decides what a mod changes; see [Patch Precedence](Patch-Precedence) sections 8–9.)*
 
 ---
 
@@ -433,7 +433,67 @@ Useful knobs, all in `parameters.object`:
 * **`properties`-Bits 1, 4, and 32.** Bit 16 (List) is set; bit 8 is the default case — the remaining bits appear in 2583 of 155,538 connections and are unassigned.
 * **The `id` of an edge.** It is often, but not always, the same at both ends (149,620 : 28,896). What else it means: unknown. It is unnecessary for reading the graph.
 * **43 dead edges in 29 Retail files, plus one file with duplicate connection IDs.** Whether the engine silently skips them or if something is broken in the game there: unobservable without starting the game.
-* **84 scripts are duplicated in the archive, all 84 with different content.** (`--dump` reports this.) Which version wins depends on patch precedence and is immeasurable — the same open question as for Decls.
+* **84 scripts are duplicated in the archive, all 84 with different content.** (`--dump` reports this.) Which version wins depends on patch precedence and is immeasurable — the same open question as for Decls. *(Update: for mods it no longer matters. Since WolfSDK 0.2.0 the loader edits the newest patch copy and writes the result into every copy.)*
 * **150 Entity references without a target** in maps (1.10%).
 * **The 113 unused node classes.** They exist in the EXE. Whether a script can load them: untested.
 * **`g_kisculeRuntimeTypeChecks`** ("If 1, Kiscule will log all its runtime check verification", WINDOWS/DEBUG only) would be the direct way to let the engine talk about its own scripts via them. Not used — the game was not started.
+
+---
+
+## 10. The WolfSDK Studio Kiscule Script and Mission Editor
+
+The Studio's *Scripts* tab (WolfSDK 0.2.0, added 2026-10-04) shows the 3,010 Kiscule scripts as node graphs, with all 205 node types and a mission filter. Edits are operations on one script (`wolfsdk/kiscule.py`, `apply_ops`):
+
+- `set`: a parameter; setting a list's `num` resizes the list (section 11);
+- `add_node`: a node of a catalogued type, built like a retail node of that type;
+- `remove_node`: the node and every edge end that touches it;
+- `add_edge`, `remove_edge`: output → input, event or variable at both ends.
+
+Every edge is written at both ends, as in retail. After the ops the text is parsed again and must not hold a broken edge end the original did not. A save becomes a mod: the `extkisclule` entry as a whole file, packed exactly as retail packs it. Scripts only in a DLC archive, and entries in archive mode 4, are refused.
+
+**Not yet confirmed in game.**
+
+Keywords: Kiscule editor, script editor, mission editor, Studio Scripts tab, node graph, edit script, Skript-Editor, Missionen bearbeiten
+
+## 11. Resizing Lists in the Kiscule Editor
+
+Some node types grow or lose ports with a list. The rules (`kiscule.LISTS`) are measured over every retail node of these types:
+
+| Node type and list | Ports when the list changes |
+|---|---|
+| DynamicSwitch `weigths` (engine spelling) | one `Case %d` output per item; `outputCount` follows the list (211/211) |
+| InputListener `conditions` | `Cond %d Passed` and `Cond %d Stopped` per item (12/12) |
+| ActionMission `objectives` | fixed: the same 24 ports for 0 to 14 objectives (582/582) |
+| ActionSoundPostEvent `entities` | fixed (1864/1864) |
+
+A new item starts as a retail item of the type; a new mission objective starts as `NULL`. Shrinking a list drops the cut ports and their edges at both ends. A list holds up to 256 items.
+
+Not resizable: FlowFlagCheck, FlowProgressionCheck, MidnightNotification and OpMidnightParametersControl name their ports after the items' contents.
+
+Keywords: resize list, add objective, remove objective, DynamicSwitch case, InputListener, ports, Missionsziel hinzufügen, Liste
+
+## 12. Saving Kiscule Edits: Accumulating Saves and the 409 Refusal
+
+Which copy of the script a save edits:
+
+- **A new mod:** the game's copy, as the loader reads it from the archives (since 0.2.0 the newest patch copy, [Patch Precedence](Patch-Precedence) section 8).
+- **A Studio mod that already changes this script:** that mod's own copy. Edits therefore accumulate over several saves into one mod, and the Studio shows the script as it is in the mod.
+- **Refused (HTTP 409):** a save based on the game's copy while an applied mod changes that script. The archives then hold that mod's version, and its changes would end up in yours. Reset the mods in the loader first. A save onto a Studio mod's own copy is not refused: that copy was made from a clean game copy.
+
+Known limit: two saves racing into the same mod folder keep only one of the edits.
+
+Keywords: save script, accumulate edits, 409, conflict, applied mod, reset mods first, speichern, Konflikt
+
+## 13. Kiscule Editor Checks and In-Game Status
+
+`tools/verify_studio_kiscule.py`: 98 of 98 checks pass, offline only (the game is not started). It checks:
+
+- every installed script re-packs byte-identical;
+- one save per operation kind, each changing exactly that one thing;
+- invalid requests get an English error and write nothing;
+- the list rules of section 11 on every retail node of those types, with the opposite rules refuted;
+- accumulating saves and the 409 refusal.
+
+**Not yet confirmed in game:** whether the engine runs edited or added nodes. The first edited scripts meant for the game are the 12 dev start scripts of the Dev Menu Map Loading mod ([TNC Dev Menu](TNC-Dev-Menu)), also not yet confirmed in game.
+
+Keywords: verify_studio_kiscule, tests, checks, does it work in game, Kiscule status, Prüfung, getestet

@@ -67,12 +67,63 @@ This index contains every Markdown research note from `re_probes`. The pages pre
 - [TNC texdb / custom-map alias: findings](Research-Report-Texdb-Rewrite) — source: `re_probes/agent_reports/texdb_rewrite.md`
 - [The TexDB Key — Solved (from the code, not a hash sweep)](Research-Report-Texdbkey) — source: `re_probes/agent_reports/texdbkey.md`
 - [TNC: Custom Map Registration and Load Path (Read-Only Finding)](Research-Report-Tnc-Custom-Maps) — source: `re_probes/agent_reports/tnc_custom_maps.md`
+- [R2 — AI and Navigation for a Custom TNC Map](Research-Report-R2-Ainav) — source: `re_probes/agent_reports/r2_ainav.md`
+- [R2 — Kit Map Quality: Lighting New Geometry, and Walkable Stairs](Research-Report-R2-Maplightstairs) — source: `re_probes/agent_reports/r2_maplightstairs.md`
+- [R2 — Custom TNC Maps Without Owning Any DLC](Research-Report-R2-Mapnodlc) — source: `re_probes/agent_reports/r2_mapnodlc.md`
+- [R2 — Skeleton (`.md6skl`) and Animation (`.md6anim`) Format](Research-Report-R2-Md6anim) — source: `re_probes/agent_reports/r2_md6anim.md`
+- [R2 — Custom Objective Shows in Journal but Not in the HUD Banner](Research-Report-R2-Missionhud) — source: `re_probes/agent_reports/r2_missionhud.md`
+- [R2 — Adding Brand-New Decl Entries (Not Just Replacing) in TNC](Research-Report-R2-Newassets) — source: `re_probes/agent_reports/r2_newassets.md`
+- [R2 — Texture Database Codec 2: Tile Chains for Large BC4/BC5 Mips](Research-Report-R2-Tilechain) — source: `re_probes/agent_reports/r2_tilechain.md`
+- [R2 — TNO Model Formats: Static Solved, Skinned Vertex/Index Block Now Decoded](Research-Report-R2-Tnomodels) — source: `re_probes/agent_reports/r2_tnomodels.md`
+- [R2 — Cutscene and Loading Video (.bk2) Replacement](Research-Report-R2-Videoreplace) — source: `re_probes/agent_reports/r2_videoreplace.md`
+- [R2 — Sound Replacement Write Path (TNC Wwise Audio)](Research-Report-R2-Wwisereplace) — source: `re_probes/agent_reports/r2_wwisereplace.md`
+- [R3 — Animation Decode: the Geist System Behind the Bind-Pose Puzzle](Research-Report-R3-Animdecode) — source: `re_probes/agent_reports/r3_animdecode.md`
+- [R3 — Kiscule Node Reference for Modders](Research-Report-R3-Kisculeref) — source: `re_probes/agent_reports/r3_kisculeref.md`
+- [R3 — A Custom TNC Map That Needs No DLC at All](Research-Report-R3-Mapselfcontained) — source: `re_probes/agent_reports/r3_mapselfcontained.md`
+- [R3 — Fixing the Missing HUD Objective Banner for Out-of-Order Missions](Research-Report-R3-Missionsetter) — source: `re_probes/agent_reports/r3_missionsetter.md`
+- [R3 — Navigation Data in TNC Maps: Format, Toggleable Regions, and the Kit Map](Research-Report-R3-Navdata) — source: `re_probes/agent_reports/r3_navdata.md`
+- [R3 — Appending Brand-New Decl Entries: Independent Re-Verification](Research-Report-R3-Newassetsv) — source: `re_probes/agent_reports/r3_newassetsv.md`
+- [R3 — Weapon Decl Anatomy and Building a New Weapon End to End](Research-Report-R3-Newweapon) — source: `re_probes/agent_reports/r3_newweapon.md`
+- [R3 — NPC Model and Skin Swap: Reskinning vs. Replacing a Model](Research-Report-R3-Npcswap) — source: `re_probes/agent_reports/r3_npcswap.md`
+- [R3 — The SWF-Based UI: Format, Menu Entries, and HUD Restyling](Research-Report-R3-Swfui) — source: `re_probes/agent_reports/r3_swfui.md`
+- [R3 — Texture Codec 2 Tile Chains: Inner Pixel Layout (Still Unsolved)](Research-Report-R3-Tileinner) — source: `re_probes/agent_reports/r3_tileinner.md`
+- [R3 — TNO Skinned Models: Mesh-Count Rule and a Corpus-Proven Reader](Research-Report-R3-Tnoskinned) — source: `re_probes/agent_reports/r3_tnoskinned.md`
+- [R4 — AI Decl Hierarchy and Difficulty (TNC)](Research-Report-R4-Ai-Decls) — source: `re_probes/agent_reports/r4_aidecl.md`
+- [R4 — The Console Command Gate (TNC)](Research-Report-R4-Console-Commands) — source: `re_probes/agent_reports/r4_consolecmds.md`
+- [R4 — Importing OBJ/GLB Models into TNC](Research-Report-R4-Model-Import) — source: `re_probes/agent_reports/r4_modelimport.md`
+- [R4 — Pickups, Givers and Start Loadouts (TNC)](Research-Report-R4-Pickups) — source: `re_probes/agent_reports/r4_pickups.md`
+- [R4 — Save Structure, Chapter Selection and Loadout (TNC)](Research-Report-R4-Savegame) — source: `re_probes/agent_reports/r4_savegame.md`
+- [R4 — TNC String Tables and the Key Hash](Research-Report-R4-Strings) — source: `re_probes/agent_reports/r4_strings.md`
 - [R4 — AI Spawn Waves: Trigger → Spawner → Wave](Research-Report-R4-Ai-Spawn-Waves) — source: `re_probes/agent_reports/r4_aispawnwaves.md`
 - [R4 — Where TNC Verifies Data: A Map of Every Integrity Check](Research-Report-R4-Integrity) — source: `re_probes/agent_reports/r4_integrity.md`
 - [R4 — Material Decls: Render-Program "Flags" and Adding a New Material](Research-Report-R4-Materials) — source: `re_probes/agent_reports/r4_materials.md`
 - [R4 — Adding a New Wwise Sound Event (TNC)](Research-Report-R4-Sound-Events) — source: `re_probes/agent_reports/r4_soundevents.md`
 - [R4 — TNO Custom Maps: How Maps Load, and Why There Is No `dlc_0`-Style Route](Research-Report-R4-Tno-Custom-Maps) — source: `re_probes/agent_reports/r4_tnocustom.md`
 - [R5 — Kiscule Command Nodes Run Through the Same Unrestricted Path as `resourceExec`](Research-Report-R5-Kiscule-Command) — source: `re_probes/agent_reports/r5_kisculecmd.md`
+- [R6 — TNC Dynamic Lights: Classes, Fields, Budgets, and Whether They Can Light New Kit Geometry](Research-Report-R6-Dynamic-Lights) — source: `re_probes/agent_reports/r6_dynlights.md`
+- [R6 — Engine Limits: Entities, AI, Lights, Map Size, Streaming, Decls, Physics, Strings](Research-Report-R6-Engine-Limits) — source: `re_probes/agent_reports/r6_enginelimits.md`
+- [R6 — FX, Particle, Impact and Gore Effect Decls: Format, Reference Chains, and Two Decl-Only Mods](Research-Report-R6-Fx-Decls) — source: `re_probes/agent_reports/r6_fxdecls.md`
+- [R6 — Photocam: A Free Camera / Photo-Mode Cfg and Keybind Set for The New Colossus](Research-Report-R6-Photo-Camera) — source: `re_probes/agent_reports/r6_photocam.md`
+- [R6 — Physics: Havok Parameters Reachable by Decl/Cvar in TNC and TNO](Research-Report-R6-Physics) — source: `re_probes/agent_reports/r6_physics.md`
+- [R6 — Player Systems: Movement, Perks, Contraptions, Dual Wield, Weapon Upgrade Kits](Research-Report-R6-Player-Systems) — source: `re_probes/agent_reports/r6_playersys.md`
+- [R6 — TNC Graphics Beyond Ultra: Non-Exposed Render and Streaming Cvars](Research-Report-R6-Render-Plus) — source: `re_probes/agent_reports/r6_renderplus.md`
+- [R6 — TNO Sound Replacement: The Write Path, Round-Tripped](Research-Report-R6-Tno-Audio) — source: `re_probes/agent_reports/r6_tnoaudio.md`
+- [R6 — TNO Console and Cvars: Does the TNC Restriction Model Carry Over?](Research-Report-R6-Tno-Console) — source: `re_probes/agent_reports/r6_tnoconsole.md`
+- [R6 — TNO Decl System: Catalogue, Loader Capability, New Entries, Load-Order Traps](Research-Report-R6-Tno-Decls) — source: `re_probes/agent_reports/r6_tnodecls.md`
+- [R6 — Tnodump: A Read-Only Runtime Capture Tool for TNO, and the Ghidra Import Prepared for the Moment a TNO Image Exists](Research-Report-R6-Tno-Dump) — source: `re_probes/agent_reports/r6_tnodump.md`
+- [R6 — TNO MegaTexture (`virtualtextures/*.pages`): Page Table, Codec, One Decoded Region, and a Round-Trip-Proven Writer](Research-Report-R6-Tno-Megatexture) — source: `re_probes/agent_reports/r6_tnomegatex.md`
+- [R6 — Tnoscript: How The New Order Drives Map Events (Trigger Graph + a Real idTech4 Script VM)](Research-Report-R6-Tno-Script) — source: `re_probes/agent_reports/r6_tnoscript.md`
+- [R7 — Adding New Entries to TNO Archives: Format, Runtime Lookup, a Working Writer](Research-Report-R7-Tno-Add-Entry) — source: `re_probes/agent_reports/r7_tnoaddentry.md`
+- [R7 — TNO Cheat Gate: The Actual Code, Now That `.text` Is Decrypted](Research-Report-R7-Tno-Cheat-Gate) — source: `re_probes/agent_reports/r7_tnocheatgate.md`
+- [R7 — TNO Console Commands: Registration, Flags, and What's Reachable Right Now](Research-Report-R7-Tno-Commands) — source: `re_probes/agent_reports/r7_tnocommands.md`
+- [R7 — TNO Engine Limits from Decompiled Code: Entities, AI, Script VM, Physics, Decls, Audio, Render](Research-Report-R7-Tno-Limits) — source: `re_probes/agent_reports/r7_tnolimits.md`
+- [R7 — TNO Map Loading in Code: Command Handlers, `Map_f`, Chunk Mounting, and a Working DLC-Extension Pipeline](Research-Report-R7-Tno-Map-Loading) — source: `re_probes/agent_reports/r7_tnomaploading.md`
+- [R7 — Tnoscriptvm: The DoomScript VM, Read from the Decrypted TNO Runtime Image](Research-Report-R7-Tno-Script-Vm) — source: `re_probes/agent_reports/r7_tnoscriptvm.md`
+- [R8 — Verification of `mods/tnc_devmenu_fix` (Static Only, runtime_87400 Snapshot)](Research-Report-R8-Devmenu-Fix-Verify) — source: `re_probes/agent_reports/r8_devmenufix_verify.md`
+- [R8 — TNO Cvar Registry, Loader Audit, and Delivery Fix](Research-Report-R8-Tno-Cvars) — source: `re_probes/agent_reports/r8_tnocvars.md`
+- [R9 — A Box Map Under a New Map Name (`game/wolfsdk/box`)](Research-Report-R9-Box-Map) — source: `re_probes/agent_reports/r9_boxmap.md`
+- [R9 — Dev Starts After Map Load (kce) Restored Through Marker Layers](Research-Report-R9-Dev-Starts) — source: `re_probes/agent_reports/r9_devstarts.md`
+- [R10 — A Developer Map for Testing Mods (`game/wolfsdk/modtest`)](Research-Report-R10-Modtest-Map) — source: `re_probes/agent_reports/r10_modtestmap.md`
 
 ## Kit-Based Map Research
 

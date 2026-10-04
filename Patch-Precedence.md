@@ -34,6 +34,8 @@ Each statement carries a grade: **MEASURED** (read from files), **DEDUCED** (inf
 
 Finding 1 alone already proves that Patch archives are **mounted and searched** — otherwise the game would be missing 287 images and 265 materials. Only the question of *direction* on collision remains open. Findings 2–6 support this.
 
+> **Update 2026-10-04.** Still not measured at runtime. Since WolfSDK 0.2.0 the loader reads the newest patch copy and writes every copy, so mods no longer depend on the answer: sections 8 and 9.
+
 ---
 
 ## 1. `packagemapspec.json` — fully evaluated
@@ -444,9 +446,33 @@ In this case, it must also be clarified what the 1,013 patch-only assets are for
 
 ---
 
+## 8. Which Copy of a Duplicated Asset the WolfSDK Loader Reads (since 0.2.0)
+
+A mod edits an asset's current text, so the loader must read one copy when the same `(type, name)` exists in several archives (1,701 retail pairs).
+
+- **Since WolfSDK 0.2.0** `tncpatch.Installation.read` reads the copy in the newest `patch_N` archive, else the first copy found. The sort key `_precedence` puts the newest `patch_N` first and keeps the rest in search order. This is the copy the Studio already showed.
+- **Before 0.2.0** it read the first hit. `chunk_*` sorts before `patch_*`, so that was the older base copy: of the 1,680 base/patch collisions the patch copy is newer 1,635 times. A mod built on the base copy wrote the old base text, plus its edits, into every copy, so it could undo the official patch changes in that asset.
+
+Which copy the engine loads is still not measured at runtime; section 9 explains why the loader no longer depends on it.
+
+Keywords: duplicate assets, patch copy, base copy, which copy, Installation.read, mod undoes patch, Patch-Kopie, doppelte Assets
+
+## 9. Why the WolfSDK Loader Writes Every Copy of a Duplicated Asset
+
+The loader reads one copy, layers the mods' edits over it and writes the result into **every** copy of the asset. Afterwards all copies carry the same bytes, so for what the game ends up loading the precedence question of this page does not arise.
+
+The cost: where two copies differ, the other copy's content is replaced by the read copy plus the edits, not merged with it. That is why the choice of the read copy in section 8 matters: reading the older base copy replaced newer patch text in all copies.
+
+The same rule covers Kiscule scripts that exist more than once ([Kiscule Scripting](Kiscule-Scripting)) and the Studio: a replacement saved there becomes a mod, which the loader applies this way.
+
+Keywords: every copy, all archives, loader writes, patch precedence workaround, apply, merge, alle Kopien, Loader
+
+---
+
 ## Sources
 
 * `tools/probe_patchprec.py` — all numbers in this document
+* `wolfsdk/tncpatch.py` — `Installation.read` and `_precedence`: which copy the loader reads (sections 8, 9)
 * `wolfsdk/idcl.py` — archive format, `timestamp_us`, `data_hash`
 * `tools/extract_tnc.py` — extraction
 * `docs/moddingflaeche-tnc.md` 4.4/4.5/4.6 — cost accounting, duplicate names

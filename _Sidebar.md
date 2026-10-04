@@ -1,7 +1,16 @@
 # Wolfenstein Modding Wiki
 
-- [Home](Home)
+## Getting started / Einstieg
+
+- [WolfSDK Loader](WolfSDK-Loader) · [DE](WolfSDK-Loader-DE)
+- [WolfSDK Studio](WolfSDK-Studio) · [DE](WolfSDK-Studio-DE)
+- [FAQ](FAQ) · [DE](FAQ-DE)
+- [Mod format](Mod-Format) · [DE](Mod-Format-DE)
 - [Modding Guide](Modding-Guide)
+
+## Overview
+
+- [Home](Home)
 - [File Formats](File-Formats)
 - [Modding Limits](Modding-Limits)
 
@@ -20,6 +29,7 @@
 - [CVar Validation (old scrape)](TNC-CVar-Validation)
 - [Texture Database](TNC-Texture-Database)
 - [Developer Mode](Developer-Mode)
+- [Dev Menu](TNC-Dev-Menu)
 - [Custom-Map Status](TNC-Custom-Map-Status)
 
 ## Systems and Research

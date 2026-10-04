@@ -26,7 +26,7 @@ The engine keeps two lists per system — all 234 commands / all 3,256 Cvars, an
 - **level 0** → the dispatcher searches the full list. Every registered command and every Cvar is reachable.
 - **level 1** (the only other value ever written anywhere in the image) → the dispatcher searches only the 34/304 exposed entries. This is what the live console, the game's own startup `+args`, and a `.cfg` loaded by the normal `exec` command all run at.
 
-Six call sites set the level to 1 and **restore the previous value before returning** — the interactive console (both key handlers), `+`-prefixed startup arguments, the startup-config exec, and the `exec` command itself. Because every one of them restores what it found, and the constructor default is 0, **the level sits at 0 — fully unrestricted — for essentially the whole session**, except for the few instructions it takes to process one keystroke, one `+arg`, or one `exec`'d line.
+Six call sites set the level to 1 and **restore the previous value before returning** — the interactive console (both key handlers), `+`-prefixed startup arguments, the startup-config exec, and the `exec` command itself. Because every one of them restores what it found, and the constructor default is 0, **the level sits at 0 — fully unrestricted — for essentially the whole session**, except for the few instructions it takes to process one keystroke, one `+arg`, or one `exec`'d line. *(Update 2026-10-04: a later full scan found one more bracket, the key-bind dispatcher; bound keys run restricted, see section 7.)*
 
 One already-exposed command breaks this pattern on purpose: **`resourceExec <name> -s`** sets the level to 0 for the entire duration of the file it loads, then restores it. Since `resourceExec` is itself one of the 34 commands anyone can type from the plain console, this is a complete, no-patch route to the other 200 commands and ~3,000 Cvars — you just have to get your lines into a file the engine will `resourceExec`.
 
@@ -101,12 +101,80 @@ These are not console-restricted — **they were never compiled into this retail
 
 - **`devgui 4` accepted no error, but no window appeared** in the save-game run (§2) — unclear whether DevGUI needs a key bind to toggle visibility that the main-menu session happened to have set and the save-game session did not, or whether something else gates the draw call. Not resolved.
 - **`killMonsters`** is shipped in `mods/sandbox_tools` but not yet confirmed to do anything in game.
-- **Whether `default.cfg` — which the engine already `resourceExec`s at startup — can carry these lines so the tweaks apply automatically without the player typing `resourceExec` at all.** Plausible from the command-queue mechanism, not yet runtime-tested.
+- **Whether `default.cfg` — which the engine already `resourceExec`s at startup — can carry these lines so the tweaks apply automatically without the player typing `resourceExec` at all.** Plausible from the command-queue mechanism, not yet runtime-tested. *(Update: the loader now writes its non-exposed tweaks there, section 9; still not confirmed in game.)*
 - **Whether a Kiscule Command node's non-exposed call (§4) actually executes once loaded in a real custom map** — code-path proof only.
 - **Case sensitivity of command lookup** — unresolved per the static report; relevant to any future hand-written `.cfg` line.
 
 ---
 
+## 7. TNC Key Binds Run at the Restricted Level
+
+**Inferred** (static code reading, report r8). The key-bind dispatcher (function `0xaa8780`, write at `0xaa87fb`) sets the restriction level to 1, appends the bound command plus a newline to the **restricted** command buffer, and restores the level. It only buffers; the line later runs at level 1.
+
+So a bound key reaches only the 34 exposed commands: a bind to `toggle g_permaGodMode 0 1` or `noclip` cannot work in The New Colossus (`toggle` is not exposed, `noclip` does not exist). `resourceExec` is exposed, so a key bound to `resourceExec <cfile> -s` works: the file then runs at level 0. Sandbox Tools (F6, F7) and Photo Mode (F8) use exactly this.
+
+The loader therefore gives The New Colossus **no** default F-key binds. The New Order keeps its F1–F4 binds.
+
+Keywords: bind, key bind, hotkey, F1 F2 F3 F4, toggle does not work, bind restricted, Tastenbelegung, Taste geht nicht
+
+## 8. Photo Mode Mod: One Key Freezes the Game for Screenshots
+
+`mods/tnc_photo_mode` (built by `tools/build_photo_mode.py`) replaces `default_snap.cfg`, an unused SnapMap config, with an encrypted cfile. Bind it once in the console (binds are saved):
+
+```
+bind F8 "resourceExec default_snap.cfg -s"
+```
+
+The file runs at level 0 and toggles four non-exposed cvars:
+
+```
+toggle g_freezeTime 0 1
+toggle g_showHud 1 0
+toggle g_showGuis 1 0
+toggle g_showCrosshair 1 0
+```
+
+Press F8 again to return. According to the builder's research, `g_freezeTime 1` stops all game time and switches to the free camera. A bind to these lines directly would fail: binds run at the restricted level (section 7).
+
+**Not yet confirmed in game.**
+
+Keywords: photo mode, screenshot, freeze time, free camera, hide HUD, F8, Fotomodus, Screenshot, Zeit anhalten
+
+## 9. How the WolfSDK Loader Delivers TNC Cvar Tweaks: +args and default.cfg
+
+The loader's *Cheats & QoL* page for The New Colossus lists the engine's 3,116 settable cvars. Since `+args` run at the restricted level (section 3), the loader splits a tweak set:
+
+- cvars the retail console exposes go out as `+args` on the start line;
+- every other cvar becomes a line in `cfile:default.cfg`, which the engine itself runs with `resourceExec default.cfg -s` at startup, at level 0.
+
+*Revert* removes those lines again. Mods can carry cvars the same way (`"cvars"` in `mod.json`, used by Hidden Menu Options).
+
+**Not yet confirmed in game:** that the `default.cfg` lines take effect. A simple test: switch on a gore tweak, start the game.
+
+Keywords: tweaks, cheats, QoL, default.cfg, launch arguments, +args, cvar delivery, Startparameter, Einstellungen
+
+## 10. TNC Presets: Ultra+, Clean Image and Photo Mode
+
+One-click cvar groups on the loader's *Cheats & QoL* page. They only fill in tweak values; section 9 decides how each one is delivered. `tools/verify_presets.py` checks every name, type and declared range against the engine registry.
+
+- **Ultra+** (17 cvars): higher anisotropy (16), decal, shadow and foliage fade distances, virtual texture streaming (`vt_maxPPF 64`), FFT water.
+- **Clean Image** (11): off for depth of field, motion blur, chromatic aberration, film grain and vignette; `r_sharpening 2.5`, anisotropy 16, `rs_enable 0`.
+- **Photo Mode** (3): screenshot quality only: `com_captureSamples 4`, `com_captureTGA 1`, `image_screenshotQuality 100`. Freezing time must toggle mid-game, which needs the Photo Mode mod (section 8).
+
+**Not yet confirmed in game.**
+
+Keywords: presets, Ultra+, Clean Image, graphics settings, sharpening, motion blur off, screenshot quality, Grafik, Voreinstellungen
+
+## 11. Developer Menu Lines Also Run at Level 0
+
+A second route to the full command list, proven in game: the developer menu of The New Colossus runs an entry's `devMenuCommandStrings` lines at level 0. **Confirmed in game (2026-10-02):** the non-exposed `devmap` runs from the menu and loads the map. The mod *Dev Menu Map Loading* uses this to make the menu's map entries work again; its entry "WolfSDK: console test" sets the non-exposed `g_debugLayerChanges` as a quick check.
+
+Details, addresses and status: [TNC Dev Menu](TNC-Dev-Menu).
+
+Keywords: dev menu, developer menu, devmap, unrestricted, devMenuCommandStrings, Dev-Menü, Entwicklermenü
+
+---
+
 ## Related pages
 
-[TNC Modding Surface](TNC-Modding-Surface) · [Kiscule Node Reference](Kiscule-Node-Reference) · [Known Contradictions](Known-Contradictions) · [Developer Mode](Developer-Mode) (pre-runtime, string-level analysis this page supersedes for the restriction mechanism) · [Research-Report-R4-Console-Commands](Research-Report-R4-Console-Commands) · [Research-Report-R5-Kiscule-Command](Research-Report-R5-Kiscule-Command) · [Static Research: Retail Command Queue (TNC)](Research-Report-Command-Queue)
+[TNC Dev Menu](TNC-Dev-Menu) · [TNC Modding Surface](TNC-Modding-Surface) · [Kiscule Node Reference](Kiscule-Node-Reference) · [Known Contradictions](Known-Contradictions) · [Developer Mode](Developer-Mode) (pre-runtime, string-level analysis this page supersedes for the restriction mechanism) · [Research-Report-R4-Console-Commands](Research-Report-R4-Console-Commands) · [Research-Report-R5-Kiscule-Command](Research-Report-R5-Kiscule-Command) · [Static Research: Retail Command Queue (TNC)](Research-Report-Command-Queue)

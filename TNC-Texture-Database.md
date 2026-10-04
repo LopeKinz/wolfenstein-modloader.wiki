@@ -93,7 +93,7 @@ repeated until end of block:
 
 This form is self-verifying, and that makes it robust: the chain continues over `24 + Length` bytes and must land exactly at the end of the block. For an entry from `chunk_11.texdb` that is 3,566,247 bytes long, this results in 32 tiles; all 32 unpack successfully, and the end position matches the block length exactly. The position fields run over 4 columns (X = 0, 512, 1024, 1536) and 8 rows — a 2048x2048 grid.
 
-The interpretation of the two `u16` as width and height is **unconfirmed**: the uncompressed tile size does not follow them. 512x256 results in 280,960 bytes, while 512x512 results in 274,624 — the larger tile is therefore smaller, which does not make sense with pure geometry. The tile content is thus itself a container (multiple channels or planes within a block). Unpacked, it looks like byte-separated planes — first a block with wide value range, then long stretches of `0x7F`, like a flat normal map. The format of this content is **not decrypted**.
+The interpretation of the two `u16` as width and height is **unconfirmed**: the uncompressed tile size does not follow them. 512x256 results in 280,960 bytes, while 512x512 results in 274,624 — the larger tile is therefore smaller, which does not make sense with pure geometry. The tile content is thus itself a container (multiple channels or planes within a block). Unpacked, it looks like byte-separated planes — first a block with wide value range, then long stretches of `0x7F`, like a flat normal map. The format of this content is **not decrypted**. *(Update 2026-10-04: still not decoded, and not needed for writing: a normal map replacement writes every mip as plain BC5 under codec 1, see section 10.)*
 
 ## 5. Verified Numbers
 
@@ -120,7 +120,7 @@ What is currently missing for **replacing** a texture:
 * The internal format of a tile (Section 4b).
 * The uncompressed size for individual streams. The prerequisite for this now exists — `wolfsdk/idcl.py` reads the `.resources` of the TNC build type (`IDCL` v12), and layout has been calculated against all 24 Retail files —, but it is not yet connected.
 
-Writing itself would be unpleasant but feasible: since there is no length field and the blocks lie contiguously, every size change affects *all* subsequent offsets — the file would have to be completely rewritten again. For `gameresources.texdb`, that is 8 GB.
+Writing itself would be unpleasant but feasible: since there is no length field and the blocks lie contiguously, every size change affects *all* subsequent offsets — the file would have to be completely rewritten again. For `gameresources.texdb`, that is 8 GB. *(Superseded: a block that does not fit is appended and its row repointed (§8); a BC1 pistol skin written so was confirmed in game on 2026-09-25. Normal maps: sections 9–12.)*
 
 ## 7. Tool
 
@@ -212,3 +212,49 @@ all 40 caches copied and verified against `re_probes/texcache/retail_sha256.json
 `tools/verify_tncpatch.py` (`scenario_cache`) verifies the same on small copies, with crash-, foreign-change-, and backup-counter checks.
 
 **Structurally valid, not confirmed in-game.** That the intermediate stages now show the custom skin in-game is derived from the code, not observed.
+
+---
+
+## 9. Replacing TNC Normal Maps (BC5) in WolfSDK Studio
+
+WolfSDK 0.2.0 replaces BC5 normal maps through the Studio's ordinary texture *Replace* (`tncimage.normal_map`, encoder `wolfsdk/bcenc.py`). The PNG must be:
+
+- exactly the texture's size; normal maps are not rescaled;
+- a power of two on both sides (such as 1024 × 1024);
+- green in DirectX convention: +Y points down the image. From Blender or another OpenGL tool, invert the green channel first.
+
+How the mips are made: the top mip reads R, G and B as a vector and makes it unit length (a two-channel export with B = 0 uses R and G alone). Every smaller mip is the renormalised mean of the one above. Only single BC5 images are written this way.
+
+**Not yet confirmed in game.**
+
+Keywords: normal map, BC5, replace normal map, bump map, PNG size, DirectX green, Normal-Map ersetzen, Normalenkarte
+
+## 10. How Normal Map Mips Are Written: Plain BC5 Instead of Tile Chains
+
+Retail ships the mips of 512 px and up of most BC4/BC5 maps as tile chains (codec 2, §4b), whose inner layout is not decoded. That is not needed: according to research round 2 the engine takes codec 1, one Kraken stream of plain BC blocks, at any size, and retail mixes both within one image. So every written mip is a plain BC5 block chain:
+
+- the mip record's codec goes 2 → 1; `raw_size` stays (for a codec-2 mip it already is the plain BC size); `stored_size` becomes the new block's length; the header and every other field stay;
+- an inline mip (codec 0, stored raw) is overwritten in the `.bimage`;
+- a streamed mip becomes an Oodle (Kraken) compressed block under its `.texdb` key. `tncpatch` writes every row of that key, the map `textures.cache` files included (§8), and appends a block longer than its old place.
+
+Keywords: tile chain, codec 2, codec 1, mip, texdb block, Oodle, Kraken, Kachelkette
+
+## 11. The BC5 Encoder in wolfsdk/bcenc.py
+
+`wolfsdk/bcenc.py` encodes BC1, BC4 and BC5 in pure Python, as the inverses of the decoders in `tncimage`. BC5 is two BC4 blocks: X (red), then Y (green).
+
+Per BC4 block: the minimum and maximum become the endpoints of the 8-value ramp, every value goes to its nearest ramp entry, then one least-squares refit of both endpoints is kept where it errs less. A flat block is `a0 == a1` with every index 0. The 6-value mode (explicit 0 and 255) is never written.
+
+The ramp is the decoder's own palette, so a decode/encode round trip measures what the decoder gives back.
+
+Keywords: BC5 encoder, BC4, block compression, bcenc, texture compression, Kompression, Encoder
+
+## 12. Normal Map Green Channel and Verification Status
+
+**Measured:** the green channel is DirectX. A normal map baked from a height field is curl-free, and of the two pairings of X with Y only one is: 60 of 60 retail BC5 maps are curl-free as X right / Y down.
+
+Check: `tools/verify_normalmaps.py`, 50 checks plus the copy test pass. It covers the encoder against a brute-force endpoint search, round trips on retail mips, the green channel on retail maps, the payload against retail (codec 2 → 1, sizes, pixels), and apply and revert through the loader on copies (md5-identical after revert). Each part has a control that must fail.
+
+**Not yet confirmed in game.**
+
+Keywords: green channel, DirectX, OpenGL, flip green, verify_normalmaps, normal map test, Grünkanal, getestet

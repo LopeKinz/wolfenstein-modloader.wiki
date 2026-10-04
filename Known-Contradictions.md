@@ -34,8 +34,13 @@ Why this matters: this project sells itself on the distinction between *measured
 | [W20](#w20) | Backup content described incorrectly | **fixed**, one remainder open |
 | [W21](#w21) | `SpawnAI`: an earlier draft misread the command table (added 2026-10-01) | **fixed** |
 | [W22](#w22) | `cfile` "proven not possible" → solved, narrower scope (added 2026-10-01) | **fixed in text** |
+| [W23](#w23) | The loader read the older base copy of duplicated assets (added 2026-10-04) | **fixed in code and text** |
+| [W24](#w24) | Where the TNC developer menu fails (added 2026-10-04) | **fixed in text** |
+| [W25](#w25) | Key binds in The New Colossus run restricted (added 2026-10-04) | **fixed in code and text** |
+| [W26](#w26) | A new map name needs far less than claimed (added 2026-10-04) | **fixed in text** |
+| [W27](#w27) | TNC sounds and normal maps: from "no write path" to built (added 2026-10-04) | **fixed in text** |
 
-**17 fixed, 3 with remainder or exclusively in code** (2026-09-21 batch); **W21/W22 added 2026-10-01, see below.** At the end, exactly three questions remain open, and all three require something this session was not allowed to do: a game start with inspection (W1, W5) and a Steam file check (W20).
+**17 fixed, 3 with remainder or exclusively in code** (2026-09-21 batch); **W21/W22 added 2026-10-01, W23–W27 added 2026-10-04, see below.** At the end, exactly three questions remain open, and all three require something this session was not allowed to do: a game start with inspection (W1, W5) and a Steam file check (W20).
 
 Not touched because it is out of hand: `wolfsdk/` and `tools/` code (multiple workers are working on them), `docs/ghidra/`, `docs/moddingflaeche-tnc.md`, `docs/stand.md`.
 
@@ -78,7 +83,7 @@ The second half — where the console was listed as *unverified* in the list of 
 **Reported in code** (four locations, all with the same phrasing "2231 mined cvar names" or "2231 Cvar names"):
 
 - `wolfsdk/gui.py:5`, `:28` — Module header and `ROW_LIMIT` comment.
-- `wolfsdk/gui.py:471` — Info text in the "Console & Info" tab, visible to the user: "The New Colossus: 2231 Cvar names from the EXE".
+- `wolfsdk/gui.py:471` — Info text in the "System & Info" tab, visible to the user: "The New Colossus: 2231 Cvar names from the EXE".
 - `wolfsdk/cvars.py:241` — "The New Colossus has 2231 mined names and no measurements at all".
 
 The phrasing that fits everywhere: *2231 harvested candidates, of which 222 are real Cvars; the Engine knows 304.*
@@ -311,6 +316,43 @@ A later static re-check of the same registered-command table found this wrong: `
 ### W22 — `cfile` was "proven not possible", then solved — scope of the fix
 
 `TNC-Modding-Surface.md` §0/§6 (surveyed before the key derivation existed) rated `cfile` as "proven not possible (yet)", reading the type as a closed door onto `strings/*.lang` and the `.cfg` configs together. The key is now derived and round-trip proven ([Research-Report-Cfilekey2](Research-Report-Cfilekey2)), and the loader uses it in a running game — but **only to replace small, unused configs for the console-unlock recipe**, not to edit the localization files. `TNC-Modding-Surface.md` §6 has been updated in place with a correction box rather than rewriting the original (still largely accurate) analysis; `Home.md`'s capability table now lists `cfile` and the console/Cvar restriction as separate, both **works, measured** rows. Not a contradiction between documents — a capability that moved from "proven not possible" to "possible, with a narrower scope than the original question asked about" between surveys, worth stating explicitly so no one re-reads the old verdict as still current.
+
+---
+
+## New Since 2026-10-01 (added 2026-10-04)
+
+Five points, resolved by the dev menu, custom map and WolfSDK 0.2.0 release work. Logged the same way as above: what was wrong, and what fixed it.
+
+<a id="w23"></a>
+### W23 — The loader read the older base copy of duplicated assets
+
+**Fixed in code and text.** `tncpatch.Installation.read` took the first hit when an asset exists more than once. The reasoning was that the choice is harmless, because the loader writes its result into every copy anyway. That is the flaw: writing every copy makes the copy that was read the base of all of them. `chunk_*` sorts before `patch_*`, so the first hit was the older base copy; of 1,680 base/patch collisions the patch copy is the newer one 1,635 times. A mod could therefore undo official patch changes in the assets it touched. Since WolfSDK 0.2.0 the loader reads the newest `patch_N` copy, the one the Studio already showed. Now in [Patch Precedence](Patch-Precedence) sections 8–9 and [Kiscule Scripting](Kiscule-Scripting) §8–9.
+
+<a id="w24"></a>
+### W24 — Where the TNC developer menu fails
+
+**Fixed in text.** Earlier pages put the failure in the wrong place:
+
+- [TNC Custom Map Status](TNC-Custom-Map-Status) called `map` and `devmap` "unknown" and "removed". Both are registered; the console only does not expose them.
+- [Research-Report-R3-Swfui](Research-Report-R3-Swfui) called the dev menu "a dead end for TNC", because `debugmenu.txt` is absent. That file belongs to The New Order's route; The New Colossus has its own menu of `devMenuOption` decls.
+- The first dev menu analysis held that only a native handler could repair the menu.
+
+What is true: map entries queue `loadDevMenuOption`, which retail never registers. Entries with command lines run them at level 0, and `devmap` from the menu loads the map, confirmed in game on 2026-10-02. Still not reproduced: `Progression` and `give`. Corrected inline in TNC Custom Map Status; new page [TNC Dev Menu](TNC-Dev-Menu). The research reports stay as written.
+
+<a id="w25"></a>
+### W25 — Key binds in The New Colossus run restricted
+
+**Fixed in code and text.** [TNC Console Unlock](TNC-Console-Unlock) §1 listed six places that raise the restriction level, and the loader gave The New Colossus default F1–F4 binds (`toggle ...`, `noclip`). A later full scan (report r8) found one more bracket: the key-bind dispatcher buffers a bound command into the restricted buffer at level 1. Those binds could not work. The loader no longer binds keys for The New Colossus; a key bound to `resourceExec <cfile> -s` does work, which Sandbox Tools and Photo Mode use. Now in TNC Console Unlock §1 (note) and §7.
+
+<a id="w26"></a>
+### W26 — A new map name needs far less than claimed
+
+**Fixed in text.** [TNC Custom Map Status](TNC-Custom-Map-Status) said a truly new map ID needs IDCL identity, save and menu registration, and possibly PVS and navmesh changes together. Confirmed in game on 2026-10-02: `game/wolfsdk/modtest` loads. It needs only the name in `dlc/dlc_0/base/packagemapspec.json`, a `textures.cache` link under the new name, and the map-level entries renamed in the container. Corrected inline and in new sections of TNC Custom Map Status.
+
+<a id="w27"></a>
+### W27 — TNC sounds and normal maps: from "no write path" to built
+
+**Fixed in text.** A capability change, as W22 was. [Audio](Audio) §0, §6 and §7 said TNC audio has no write path and no bank parser. Both exist now; the sound replacement is built but held back in 0.2.0, because *Revert* does not yet restore replaced sound packs. [TNC Texture Database](TNC-Texture-Database) §4b and §6 said tile chains block replacement and a longer block forces a full rewrite. Normal maps are now written as plain BC5 under codec 1 without decoding tile chains, and longer blocks are appended. Neither is confirmed in game. Correction notes in place, new sections at the end of both pages.
 
 ---
 

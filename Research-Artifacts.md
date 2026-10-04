@@ -6,7 +6,7 @@ Inventory at generation time: **1,918 files**, **7.4 GiB** total.
 
 ## Newest Research (added 2026-10-01)
 
-Four more rounds of read-only research landed since this inventory was generated — their reports live in `re_probes/agent_reports/` (`r2_*.md` through `r5_kisculecmd.md`) and are being published as their own `Research-Report-R<round>-<Topic>` pages:
+Nine more rounds of research landed since this inventory was generated — their reports live in `re_probes/agent_reports/` (`r2_*.md` through `r10_modtestmap.md`) and are published as their own `Research-Report-R<round>-<Topic>` pages; [Reverse Engineering Research](Reverse-Engineering-Research) lists all of them. Rounds 2 to 5:
 
 - **Round 2:** [Missionhud](Research-Report-R2-Missionhud), [Mapnodlc](Research-Report-R2-Mapnodlc), [Ainav](Research-Report-R2-Ainav), [Tilechain](Research-Report-R2-Tilechain), [Md6anim](Research-Report-R2-Md6anim), [Tnomodels](Research-Report-R2-Tnomodels), [Wwisereplace](Research-Report-R2-Wwisereplace), [Videoreplace](Research-Report-R2-Videoreplace), [Newassets](Research-Report-R2-Newassets), [Maplightstairs](Research-Report-R2-Maplightstairs)
 - **Round 3:** [Animdecode](Research-Report-R3-Animdecode), [Tileinner](Research-Report-R3-Tileinner), [Tnoskinned](Research-Report-R3-Tnoskinned), [Newassetsv](Research-Report-R3-Newassetsv), [Mapselfcontained](Research-Report-R3-Mapselfcontained), [Missionsetter](Research-Report-R3-Missionsetter), [Newweapon](Research-Report-R3-Newweapon), [Npcswap](Research-Report-R3-Npcswap), [Swfui](Research-Report-R3-Swfui), [Kisculeref](Research-Report-R3-Kisculeref), [Navdata](Research-Report-R3-Navdata)
