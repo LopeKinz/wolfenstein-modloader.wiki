@@ -7,6 +7,8 @@ This directory describes two games and a tool:
 
 The tool itself is described in `../README.md`. This section contains what has been discovered about the games.
 
+**Download:** the first app release, WolfSDK 0.2.0, is on the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.2.0): a Loader for players and a Studio for modders (the Studio download contains the Loader too). Windows only, Steam versions of both games. Unzip and run `WolfSDK.cmd`; Python is bundled.
+
 ---
 
 ## The Most Important Rule: Measured ≠ Speculated
