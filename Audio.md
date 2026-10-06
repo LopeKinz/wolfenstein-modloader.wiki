@@ -19,7 +19,7 @@ Inventory of the audio layer for both games. All figures originate from `tools/p
 
 The short path to "louder and brasher" does **not** go through new audio files, but rather through three text files: `sound:inheritences/master` (overwrites 9364 of 9444 Sound Decls), `soundmixing:default` (13 Mixbuses with `gain`), and family nodes such as `inheritences/weapons/weapons_pl`.
 
-> **Update 2026-10-04.** The TNC column is outdated: a TNC sound replacement is built (sections 9–11), but held back in WolfSDK 0.2.0.
+> **Update 2026-10-04.** The TNC column is outdated: a TNC sound replacement is built (sections 9–11); held back in WolfSDK 0.2.0, enabled since 0.3.0 (not yet tried in game).
 
 ---
 
@@ -323,7 +323,7 @@ What argues against this, and significantly:
 
 ### Not changeable
 
-- **TNC Audio.** The `IDCL` container format has been read (`wolfsdk/idcl.py`, verified against all 24 Retail `.resources`), but the unpacker is not connected and there is no write path. The audio data additionally resides in Wwise Banks for which no parser exists — reading the container does nothing about this. *(Superseded 2026-10-04: banks are parsed and a replacement path is built, held back in 0.2.0; sections 9–11.)*
+- **TNC Audio.** The `IDCL` container format has been read (`wolfsdk/idcl.py`, verified against all 24 Retail `.resources`), but the unpacker is not connected and there is no write path. The audio data additionally resides in Wwise Banks for which no parser exists — reading the container does nothing about this. *(Superseded 2026-10-04: banks are parsed and a replacement path is built, enabled in the Studio since 0.3.0; sections 9–11.)*
 - `voicetrack` blocks: 310 bytes per language, content undeciphered.
 - `.samplepack` (Magic `1KPS`, 253 items): variant bundles with their own streaming offsets in the entry residue. Not further investigated.
 
@@ -373,7 +373,7 @@ The only extensions found throughout the game directory are: `bk2` (122, Bink vi
 
 ### What This Means Practically
 
-In TNC, for now, only the Cvar path works: `s_volume`, `s_volume_music`, `s_volume_vo`, `s_overridevolume`. The `IDCL` container is read, but `mods=False` — there is no write path for Part 2 — and the mixing itself resides in the Wwise banks for which no parser exists. *(Superseded 2026-10-04: the packs are plain IDCL archives that `wolfsdk/wwise.py` reads, banks included; a sound replacement is built but held back, sections 9–11.)*
+In TNC, for now, only the Cvar path works: `s_volume`, `s_volume_music`, `s_volume_vo`, `s_overridevolume`. The `IDCL` container is read, but `mods=False` — there is no write path for Part 2 — and the mixing itself resides in the Wwise banks for which no parser exists. *(Superseded 2026-10-04: the packs are plain IDCL archives that `wolfsdk/wwise.py` reads, banks included; a sound replacement is built and enabled in the Studio since 0.3.0, sections 9–11.)*
 
 ---
 
@@ -389,7 +389,7 @@ Runs for approximately 70 seconds, reads 203,843 index entries, and checks all 6
 
 ## 9. TNC Sound Replacement: How a WAV Becomes a Game Sound
 
-**Built in WolfSDK Studio, held back in release 0.2.0** (section 11).
+**Built in WolfSDK Studio; held back in 0.2.0, enabled since 0.3.0, not yet tried in game** (section 11).
 
 - **Input:** a 16-bit PCM WAV with the game sound's channel count and at most its length (0.01 s slack for export rounding), any sample rate. It stays PCM, the game's other codec: there is no Vorbis encoder here.
 - **Output:** a PCM WEM laid out like the game's own PCM sounds (fmt tag `0xFFFE`, data at offset 64), saved as asset `wem:<sound id>`.
@@ -412,12 +412,12 @@ The Studio refuses these with a reason (`wolfsdk/wwise.py`):
 
 Keywords: music, prefetched, streamed sound, cannot replace, not supported, Musik ersetzen, geht nicht
 
-## 11. Why Sound and Video Replacement Is Held Back in WolfSDK 0.2.0
+## 11. Why Sound and Video Replacement Was Held Back in WolfSDK 0.2.0
 
-**Held back.** In release 0.2.0 the Studio refuses sound and video replacements: *Revert* does not yet restore the replaced sound packs and video files. The check that fails is `tools/verify_studio_media.py` ("after revert every file of the tree is md5-identical"). The fix belongs in the loader's revert path for whole files.
+**Enabled since 0.3.0.** In release 0.2.0 the Studio refused sound and video replacements: *Revert* did not restore the replaced sound packs and video files (the check `tools/verify_studio_media.py`, "after revert every file of the tree is md5-identical", failed). Since 0.3.0 *Revert* restores them and the Studio replaces sounds and videos for The New Colossus. Not yet tried in game.
 
-The video replacement is built the same way and held back with it: a Bink 2 file made with RAD's tools, with the same size and frame rate as the game's video and at most its frame count. The Studio checks it and opens it with the game's own `bink2w64.dll`; it does not convert. The loose file is replaced whole (asset `video:<path>`).
+The video replacement is built the same way and was held back with it: a Bink 2 file made with RAD's tools, with the same size and frame rate as the game's video and at most its frame count. The Studio checks it and opens it with the game's own `bink2w64.dll`; it does not convert. The loose file is replaced whole (asset `video:<path>`).
 
 Neither path is confirmed in game.
 
-Keywords: held back, sound replace disabled, video replace, Bink, cutscene video, revert, zurückgehalten, Video ersetzen
+Keywords: held back in 0.2.0, sound replace, video replace, Bink, cutscene video, revert, zurückgehalten, Video ersetzen

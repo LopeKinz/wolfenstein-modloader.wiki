@@ -4,88 +4,91 @@
 
 ## Loader: was der WolfSDK Loader ist (Anleitung für Spieler)
 
-Der WolfSDK Loader ist der Mod-Manager für Spieler von *Wolfenstein: The New Order* und *Wolfenstein II: The New Colossus*. Du hakst Mods an, wendest sie auf das Spiel an, startest das Spiel und setzt alles auf das Original zurück. Er setzt auch Cheat- und Komfort-Cvars und installiert eigene Karten für The New Colossus. Version 0.2.0, kostenlos, MIT-Lizenz, nur Windows und Steam-Versionen. Diese Seite ist die Anleitung für Spieler; Modder lesen [WolfSDK Studio](WolfSDK-Studio-DE).
+Der WolfSDK Loader ist der Mod-Manager für Spieler von *Wolfenstein: The New Order* und *Wolfenstein II: The New Colossus*. Du hakst Mods an, wendest sie auf das Spiel an, startest das Spiel und setzt alles auf das Original zurück. Er setzt auch Cheat- und Komfort-Cvars und installiert eigene Karten für The New Colossus. Version 0.3.0, kostenlos, MIT-Lizenz, nur Windows und Steam-Versionen. Diese Seite ist die Anleitung für Spieler; Modder lesen [WolfSDK Studio](WolfSDK-Studio-DE).
 
-Status-Angaben auf dieser Seite: **Im Spiel bestätigt** (im laufenden Spiel funktionierend gesehen), **Im Spiel noch nicht bestätigt** (gebaut und geprüft, im Spiel noch nicht so gesehen), **Zurückgehalten** (gebaut, in diesem Release aber abgeschaltet).
+Status-Angaben auf dieser Seite: **Im Spiel bestätigt** (im laufenden Spiel funktionierend gesehen), **Im Spiel noch nicht bestätigt** (gebaut und geprüft, im Spiel noch nicht so gesehen), **Zurückgehalten** (gebaut, in einem Release aber abgeschaltet).
 
 Keywords: wolfsdk loader, modloader, mod manager, was ist der loader, anleitung für spieler, wolfenstein mods, tno, tnc, what is the loader, player guide
 
-## Loader: WolfSDK 0.2.0 herunterladen (Loader-ZIP oder Studio-ZIP)
+## Loader: WolfSDK 0.3.0 herunterladen (Loader-ZIP oder Studio-ZIP)
 
-WolfSDK 0.2.0 ist am 04.10.2026 erschienen: [Release-Seite](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.2.0).
+WolfSDK 0.3.0 ist das aktuelle Release: [Release-Seite](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0).
 
-- **WolfSDK-Loader-0.2.0.zip** ist für Spieler: Mods, Cheats & QoL, Presets, Karte installieren.
-- **WolfSDK-Studio-0.2.0.zip** ist für Modder: derselbe Loader plus das Studio.
+- [**WolfSDK-Loader-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip) ist für Spieler: Mods, Cheats & QoL, Presets, Karte installieren.
+- [**WolfSDK-Studio-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) ist für Modder: derselbe Loader plus das Studio.
 
 Beide brauchen Windows und die Steam-Version des Spiels. Python ist dabei, du installierst also nichts weiter. Der Quellcode liegt im Repository-Ordner `modloader/`.
 
-Keywords: herunterladen, download, release, wolfsdk 0.2.0, zip, welche datei, loader zip, studio zip, wo bekomme ich es, neueste version, which zip, latest version
+Keywords: herunterladen, download, release, wolfsdk 0.3.0, zip, welche datei, loader zip, studio zip, wo bekomme ich es, neueste version, which zip, latest version
 
 ## Loader: WolfSDK installieren und starten (entpacken, WolfSDK.cmd)
 
 1. Rechtsklick auf die ZIP → *Alle extrahieren…* in einen normalen Ordner, zum Beispiel `Dokumente\WolfSDK`. Starte es nicht aus der ZIP heraus und nimm nicht `C:\Program Files`: Der Loader speichert seine Einstellungen im eigenen Ordner.
-2. Doppelklick auf `WolfSDK.cmd`. Ein schwarzes Fenster blitzt kurz auf, dann öffnet sich der Loader.
-3. Der Loader findet die Spiele über Steam. Falls nicht, klicke oben rechts auf **Choose folder…**.
+2. Doppelklick auf `WolfSDK.cmd`. Ein schwarzes Fenster blitzt kurz auf, dann öffnet sich der Loader in einem eigenen Fenster.
+3. Der Loader findet die Spiele über Steam. Falls nicht, öffne oben links das Spielmenü und wähle **Choose folder…**, oder klicke oben rechts auf das Ordner-Symbol.
 4. Meldet Windows „Der Computer wurde durch Windows geschützt", klicke auf *Weitere Informationen → Trotzdem ausführen*.
 
 Später reicht ein Doppelklick auf `Spielen.cmd`: Es wendet die angehakten Mods bei Bedarf an und startet das Spiel.
 
 Keywords: wolfsdk installieren, einrichten, entpacken, extrahieren, WolfSDK.cmd, Spielen.cmd, erster start, smartscreen, windows geschützt, ordner wählen, loader starten, install, unzip, setup
 
-## Loader: die Reiter (Overview, Cheats & QoL, Mods, Studio, System & Info)
+## Loader: das Fenster und die Reiter (Overview, Cheats & QoL, Mods, Studio, Info)
 
-Das Loader-Fenster hat fünf Reiter:
+Seit 0.3.0 ist das Loader-Fenster eine lokale Webseite, die der Loader selbst ausliefert (127.0.0.1, nichts geht ins Internet). Sie öffnet sich als eigenes App-Fenster von Microsoft Edge (gehört zu Windows), sonst von Chrome, sonst als Tab im Standardbrowser. Das alte Fenster gibt es weiter: `python\python.exe -m wolfsdk gui --classic`.
 
-- **Overview**: Installationszustand, Check mod set, Start game, Install map… und Remove map.
-- **Cheats & QoL**: der durchsuchbare Cvar-Katalog und, für The New Colossus, die Presets.
-- **Mods**: die Mods des gewählten Spiels, zum An- und Abhaken.
+Die **obere Leiste** zeigt das WOLFSDK-Logo, einen Spielmenü-Knopf mit dem gewählten Spiel und seiner Engine (id Tech 5 oder id Tech 6), den Installationspfad und, wenn es ein Update gibt, eine grüne Pille „Update X.Y.Z available". Das Spielmenü listet die installierten Spiele und **Choose folder…** für eine Installation, die der Loader nicht gefunden hat; der Ordner-Knopf rechts tut dasselbe. Darunter liegen fünf Reiter:
+
+- **Overview**: Installationszustand, drei Zahlen, Schnellaktionen und die Karte für eigene Karten.
+- **Cheats & QoL**: die durchsuchbaren Cvar-Listen und, für The New Colossus, die Presets.
+- **Mods**: die Mods des gewählten Spiels (mit der Zahl der aktiven Mods), zum An- und Ausschalten.
 - **Studio**: Open Studio (nur im Studio-Paket).
-- **System & Info**: Konsolenbefehle, Tastenbelegungen, Hinweise und der Support-Link.
+- **Info**: Updates, Support-Link, Konsolenbefehle, Tastenbelegungen und Hinweise.
 
-Oben rechts wählst du das Spiel (The New Order oder The New Colossus). Unten liegen **Save**, **Revert**, **Apply mods** und **Start game**.
+Die **Play-Leiste** unten auf jeder Seite zeigt einen farbigen Statuspunkt mit dem Installationszustand und der letzten Meldung, einen **Activity**-Knopf (die Ergebnisse von Prüfungen, Anwenden und Starts), **Revert**, **Apply mods** und **Start game**. Einen Save-Knopf gibt es nicht mehr: Schalter und Werte werden im Moment der Änderung gespeichert (in der `config.json`, wie bisher, also nutzt `Spielen.cmd` sie). Solange die angehakten Mods noch nicht in den Spieldateien sind, ist **Apply mods** hervorgehoben, mit einem bernsteinfarbenen Punkt.
 
 Keywords: reiter, tabs, loader fenster, oberfläche, knöpfe, schaltflächen, overview, mods reiter, cheats reiter, console reiter, studio reiter, gui, interface, buttons
 
 ## Loader: Reiter Overview (Installationszustand und Schnellaktionen)
 
-**INSTALL STATUS** zeigt den Zustand des gewählten Spiels:
+Die Karte **Install status** zeigt den Zustand des gewählten Spiels und einen Hinweis:
 
 - „Original state · ready": Es sind keine Mods in den Spieldateien.
-- „Mod set active · backup in place": Mods sind angewendet, und die Sicherung ist intakt.
+- „Mod set active · backup in place": Mods sind angewendet, und die Sicherung ist intakt; „In sync with the game" heißt, die angehakten Mods sind die angewendeten.
+- „Changes not applied yet": Du hast die angehakten Mods geändert; klicke auf **Apply mods**.
 - „Recovery needed": Das letzte Anwenden oder Zurücksetzen wurde unterbrochen. Klicke auf **Revert**.
 
-Darunter stehen die Zähler ACTIVE MODS, TWEAKS (gesetzte Cvars) und ARCHIVES. **Quick actions** enthält Manage mods, **Check mod set** und **Start game**, für The New Colossus außerdem **Install map…** und **Remove map**.
+Darunter stehen drei Zahlen: Active mods (n von gesamt), Tweaks (gesetzte Cvars) und Archives (Ready oder Launch only). **Quick actions** enthält Manage mods, **Check mod set** und Mods folder. Für The New Colossus hat die Karte **Custom map** die Knöpfe **Install map…** und **Remove map**. Kurze Sicherheitshinweise stehen darunter: Der Loader läuft lokal, injiziert keine DLL, legt bitgenaue Sicherungen an und führt ein Write-Ahead-Journal.
 
 Keywords: übersicht, overview, zustand, installationszustand, originalzustand, mod set active, recovery needed, schnellaktionen, quick actions, status, dashboard
 
 ## Loader: Reiter Mods (Mods anhaken, suchen, Beschreibungen lesen)
 
-Der Reiter **Mods** zeigt nur die Mods des Spiels, das oben rechts gewählt ist. Ein Klick auf eine Zeile hakt sie an oder ab (in der Spalte Active steht dann ●), oder du markierst sie und drückst die Leertaste. **All on** und **All off** haken alles oder nichts an. „Search mods…" filtert nach Name, ID, Autor und Beschreibung. Ein Klick auf eine Mod zeigt ihre Beschreibung unter der Liste: Dort steht, was die Mod tut und ob sie getestet ist. „Checks & messages" zeigt die Ergebnisse von Check, Apply mods und Revert.
+Der Reiter **Mods** zeigt nur die Mods des gewählten Spiels. Jede Zeile hat einen Schalter. Die Suche filtert nach Name, ID, Autor und Beschreibung; der Filter zeigt Alle, Aktive oder Inaktive. **All on** und **All off** schalten alles oder nichts an, dazu gibt es Knöpfe, um den Mods-Ordner neu zu lesen, ihn zu öffnen und **Check**. Ein Klick auf eine Zeile (nicht auf den Schalter) zeigt die Details der Mod im Feld rechts: Version, Priorität, Assets, Cvars, Autor und Beschreibung, die sagt, was die Mod tut und ob sie getestet ist. Das Feld hat einen Knopf Turn on / Turn off. Der Knopf **Activity** in der Play-Leiste zeigt die Ergebnisse von Check, Apply mods und Revert.
 
-Anhaken allein ändert nichts am Spiel: Klicke danach auf **Apply mods**.
+Eine Mod einzuschalten ändert noch nichts am Spiel: Klicke danach auf **Apply mods**.
 
 Keywords: mods reiter, mod liste, mod anhaken, mods auswählen, mods ankreuzen, mods suchen, mod beschreibung, all on, all off, mods tab, tick mod, select mods
 
-## Loader: einen neuen Mod-Ordner hinzufügen (Open folder, Reload)
+## Loader: einen neuen Mod-Ordner hinzufügen (Mods-Ordner öffnen, neu lesen)
 
 Eine Mod ist ein Ordner mit einer Datei `mod.json`. So fügst du eine heruntergeladene Mod hinzu:
 
-1. Klicke im Reiter **Mods** auf **Open folder**. Das öffnet den Ordner `mods` des Loaders.
+1. Klicke im Reiter **Mods** auf den Knopf, der den Mods-Ordner öffnet (oder auf **Mods folder** in der Overview). Das öffnet den Ordner `mods` des Loaders.
 2. Kopiere den Ordner der Mod hinein, sodass `mods\<name>\mod.json` existiert.
-3. Klicke auf **Reload**. Die Mod erscheint, wenn sie für das gewählte Spiel gemacht ist.
-4. Hake sie an und klicke auf **Apply mods**.
+3. Klicke auf den Knopf zum Neu-Lesen. Die Mod erscheint, wenn sie für das gewählte Spiel gemacht ist.
+4. Schalte sie ein und klicke auf **Apply mods**.
 
-Mods, die das Studio speichert, landen im selben Ordner; klicke auf **Reload**, um sie zu sehen. Das Dateiformat beschreibt [Mod Format](Mod-Format-DE).
+Mods, die das Studio speichert, landen im selben Ordner; lies den Ordner neu, um sie zu sehen. Das Dateiformat beschreibt [Mod Format](Mod-Format-DE).
 
-Keywords: mod hinzufügen, neue mod, heruntergeladene mod, mods ordner, mod.json, open folder, reload, mod wird nicht angezeigt, mod fehlt in der liste, add mod, mods folder, mod not showing
+Keywords: mod hinzufügen, neue mod, heruntergeladene mod, mods ordner, mod.json, open folder, reload, neu lesen, mod wird nicht angezeigt, mod fehlt in der liste, add mod, mods folder, mod not showing
 
 ## Loader: wie installiere ich Mods (Apply mods)
 
 Anwenden ist der Weg, Mods zu installieren: Der Loader schreibt die angehakten Mods in die Archive des Spiels und sichert vorher alles.
 
 1. Schließe das Spiel.
-2. Hake die Mods im Reiter **Mods** an.
-3. Klicke auf **Apply mods**. „N asset(s) patched." unter „Checks & messages" heißt, die Mods sind angewendet.
+2. Schalte die Mods im Reiter **Mods** ein.
+3. Klicke auf **Apply mods**. „N asset(s) patched." in der **Activity**-Liste heißt, die Mods sind angewendet.
 4. Klicke auf **Start game**.
 
 Jedes Anwenden setzt zuerst zurück und wendet dann den ganzen angehakten Satz neu an, zweimal Anwenden ist also sicher. Anwenden schließt ein offenes Studio. Ist keine Mod angehakt, setzt **Apply mods** das Spiel zurück.
@@ -107,7 +110,7 @@ Keywords: mods prüfen, check mod set, mods testen, konflikt, konflikte, kompati
 
 ## Loader: alle Mods zurücknehmen (Revert)
 
-**Revert** nimmt jede Mod-Änderung zurück und stellt die originalen Spieldateien Bit für Bit aus den Sicherungen des Loaders wieder her. Schließe das Spiel, klicke auf **Revert** und bestätige „Undo all mod changes and restore the original game files?". Die Meldung „The game is back to its original state." heißt, es ist fertig. Jedes Spiel hat eigene Sicherungen und ein eigenes Revert. Revert entfernt auch die Cvars, die der Loader in die `default.cfg` von The New Colossus geschrieben hat.
+**Revert** nimmt jede Mod-Änderung zurück und stellt die originalen Spieldateien Bit für Bit aus den Sicherungen des Loaders wieder her. Seit 0.3.0 gehören dazu auch ersetzte Sound-Packs und Videodateien. Schließe das Spiel, klicke auf **Revert** und bestätige „Undo all mod changes and restore the original game files?". Die Meldung „The game is back to its original state." heißt, es ist fertig. Jedes Spiel hat eigene Sicherungen und ein eigenes Revert. Revert entfernt auch die Cvars, die der Loader in die `default.cfg` von The New Colossus geschrieben hat.
 
 Letzter Ausweg, wenn die Sicherungen fehlen: in Steam Eigenschaften → Installierte Dateien → *Spieldateien auf Fehler überprüfen*.
 
@@ -117,7 +120,7 @@ Keywords: mods rückgängig machen, zurücksetzen, mods entfernen, mods deinstal
 
 ## Loader: das Spiel starten (Start game)
 
-**Start game** speichert deine Einstellungen und startet das Spiel über Steam, mit den Cvars aus Cheats & QoL und aus den angehakten Mods. Sind die angehakten Mods noch nicht in den Spieldateien, fragt es „Apply them now and then start?": Antworte mit Ja, sonst startet das Spiel mit dem alten Mod-Satz. `Spielen.cmd` tut dasselbe, ohne das Fenster zu öffnen.
+**Start game** startet das Spiel über Steam, mit den Cvars aus Cheats & QoL und aus den angehakten Mods (deine Einstellungen sind schon gespeichert). Sind die angehakten Mods noch nicht in den Spieldateien, fragt es „Mods not in the game yet" mit **Cancel**, **Start without** und **Apply and start**: Wähle das letzte, sonst startet das Spiel mit dem alten Mod-Satz. `Spielen.cmd` tut dasselbe, ohne das Fenster zu öffnen.
 
 Angewendete Mods bleiben in den Spieldateien, also hat auch ein Start aus der Steam-Bibliothek sie. Die Cvars, die der Loader als Startparameter übergibt, kommen nur mit **Start game** oder `Spielen.cmd` mit.
 
@@ -137,12 +140,12 @@ Keywords: spiel update, nach dem update, aktualisierung, steam update, mods kapu
 
 ## Cheats & QoL: Cvars setzen (Cheats, Grafik, Komfort)
 
-Der Reiter **Cheats & QoL** zeigt die engine-eigenen Cvars mit den Beschreibungen des Spiels: 3.116 für The New Colossus und 3.194 für The New Order. Suche mit „Search cvar or text…", wähle eine Gruppe oder hake „only set" an. Eigene Zeilen kommen unter **Custom cvars**, zum Beispiel `pm_runspeed 400`. Klicke auf **Save**, um sie zu behalten.
+Der Reiter **Cheats & QoL** zeigt die vollständigen Cvar-Listen mit den Beschreibungen des Spiels: alle 3.186 einstellbaren Cvars der Engine-Registry von The New Order und alle 3.116 von The New Colossus. (Vor 0.3.0 zeigte The New Order nur die 31 gemessenen Tweaks; sie stehen weiter zuerst.) Suche nach Cvar-Name oder Beschreibung, wähle eine Kategorie oder nutze den Filter „Only set"; eine Anzahl wird angezeigt. An/Aus-Cvars haben Schalter, Zahlen und Text haben Wertfelder, Auswahlen haben Listen. Kleine Chips markieren „cheat" (The New Order: geht beim Start zusätzlich als `+toggle` mit) und „via default.cfg" (The New Colossus: kein Retail-Befehl, wird beim nächsten Anwenden oder Start über die `default.cfg` geliefert). Eigene Zeilen kommen ins Feld **Custom cvars** ganz unten, zum Beispiel `pm_runspeed 400`; alles wird beim Tippen gespeichert.
 
 - The New Order: beim Spielstart übergeben; keine Datei ändert sich. Cheat-Cvars gehen zusätzlich als `+toggle` mit, damit der Cheat-Reset beim Start sie nicht löscht.
 - The New Colossus: Cvars, die die Retail-Konsole annimmt, gehen als Startparameter; der Rest kommt beim nächsten Anwenden in die `default.cfg`. Revert entfernt sie.
 
-Status: Im Spiel noch nicht bestätigt (der `+toggle`-Weg und der `default.cfg`-Weg).
+Status: Im Spiel noch nicht bestätigt (der `+toggle`-Weg, der `default.cfg`-Weg und die Cvars von The New Order jenseits der 31 gemessenen Tweaks).
 
 Keywords: cheats aktivieren, cvars, konsolenvariablen, einstellungen, sichtfeld, grafikeinstellungen, qol, fov, graphics settings
 
@@ -154,15 +157,15 @@ Presets gibt es nur für The New Colossus, im Reiter **Cheats & QoL**:
 - **Clean Image** (11): keine Tiefenunschärfe, keine Bewegungsunschärfe, keine chromatische Aberration, kein Filmkorn und keine Vignette, keine Auflösungsskalierung, dazu Nachschärfen.
 - **Photo Mode** (3): nur Screenshot-Qualität.
 
-Wähle eines und klicke auf **Apply preset**: Es trägt die Werte ein. Klicke auf **Save**, um sie zu behalten; Start game oder Apply mods liefern sie aus. **Reset preset** nimmt die Werte zurück.
+Wähle eines und klicke auf **Apply preset**: Es trägt die Werte ein, und sie werden sofort gespeichert; Start game oder Apply mods liefern sie aus. **Reset** nimmt die Werte zurück.
 
 Status: Im Spiel noch nicht bestätigt.
 
 Keywords: presets, voreinstellung, grafik, grafik verbessern, ultra, ultra+, clean image, photo mode preset, apply preset, reset preset, graphics preset, better graphics
 
-## System & Info: die Konsole von The New Order (Strg+^) und die Tasten F1–F4
+## Reiter Info: die Konsole von The New Order (Strg+^) und die Tasten F1–F4
 
-In The New Order öffnet sich die Konsole mit **Strg+^** (Strg und die Taste links neben der 1); keine Einstellung nötig. Der Reiter **System & Info** listet nützliche Befehle, etwa `toggle g_permaGodMode 0 1` (God-Mode), `toggle g_infiniteAmmo 0 1`, `toggle g_freeCam 0 1` (freie Kamera), `killMonsters` und `devmap`. Der Loader belegt in The New Order außerdem vier Tasten: F1 God-Mode, F2 unendlich Munition, F3 freie Kamera, F4 HUD an/aus.
+In The New Order öffnet sich die Konsole mit **Strg+^** (Strg und die Taste links neben der 1); keine Einstellung nötig. Der Reiter **Info** listet die Konsolenbefehle (mit Kopier-Knöpfen), Tastenbelegungen und Hinweise. Nützliche Befehle sind etwa `toggle g_permaGodMode 0 1` (God-Mode), `toggle g_infiniteAmmo 0 1`, `toggle g_freeCam 0 1` (freie Kamera), `killMonsters` und `devmap`. Der Loader belegt in The New Order außerdem vier Tasten: F1 God-Mode, F2 unendlich Munition, F3 freie Kamera, F4 HUD an/aus.
 
 Status: Im Spiel noch nicht bestätigt (Konsole mit Strg+^, Cheat-Cvars über `+toggle`, Tasten F1–F4).
 
@@ -174,7 +177,7 @@ Der Loader gibt The New Colossus keine Standard-Belegung der F-Tasten. Eine Tast
 
 Keywords: tnc tasten, f tasten, hotkeys, tasten belegen, tastenbelegung, bind, resourceExec, eingeschränkte konsole, f1 tut nichts, new colossus konsole, key bind, restricted console
 
-## Mitgelieferte Mods: welche Mods mit WolfSDK 0.2.0 kommen
+## Mitgelieferte Mods: welche Mods mit WolfSDK kommen
 
 Beide ZIPs enthalten 24 Mods im Ordner `mods`: 8 für The New Colossus und 16 für The New Order. Alle sind aus, bis du sie anhakst.
 
@@ -339,13 +342,13 @@ Dev Menu Map Loading fügt dem Entwicklermenü zwei Einträge hinzu:
 - **WolfSDK: Mod test map**: eine Kopie von c2v1 mit 11 Waffen und 8 Gegnern, zum Ausprobieren von Mods.
 - **WolfSDK: Box**: eine kleine eigene Karte.
 
-Beide Karten sind **nicht** im Paket 0.2.0; ihr Baukasten kommt später. Ein Eintrag funktioniert erst, wenn seine Karte in `dlc\dlc_0` installiert ist, mit **Install map…** und einer Kartendatei, die sie enthält.
+Beide Karten sind **nicht** in den öffentlichen Paketen; ihr Baukasten kommt später. Ein Eintrag funktioniert erst, wenn seine Karte in `dlc\dlc_0` installiert ist, mit **Install map…** und einer Kartendatei, die sie enthält.
 
 Status: Die Mod-Testkarte lädt: Im Spiel bestätigt (mit installierter Karte).
 
 Keywords: mod testkarte, testkarte, wolfsdk box, karte fehlt, eintrag tut nichts, eintrag lädt nicht, 11 waffen 8 gegner, mod test map, test map
 
-## Loader: was im Spiel bestätigt ist und was nicht (0.2.0)
+## Loader: was im Spiel bestätigt ist und was nicht (0.3.0)
 
 Im Spiel bestätigt:
 - Mods mit Sicherungen anwenden und zurücksetzen;
@@ -355,6 +358,8 @@ Im Spiel bestätigt:
 - WolfSDK: Mod test map lädt.
 
 Im Spiel noch nicht bestätigt:
+- ersetzte Sounds und Videos (neu in 0.3.0, im Studio gemacht);
+- Cvars von The New Order jenseits der 31 gemessenen Tweaks;
 - die 126 Entwickler-Startpunkte; Sandbox Tools Notarget und F7;
 - Hidden Menu Options, die Presets und die Mod Photo Mode (F8);
 - Cvars von The New Colossus, die in die `default.cfg` geschrieben werden;
@@ -362,6 +367,18 @@ Im Spiel noch nicht bestätigt:
 - die meisten anderen mitgelieferten Mods (nur strukturell geprüft).
 
 Keywords: bestätigt, getestet, funktioniert, was funktioniert, status, geprüft, nicht getestet, confirmed, tested, what works
+
+## Loader: Updates (Update-Hinweis, Skip this version)
+
+Erscheint auf GitHub eine neue WolfSDK-Version, zeigt der Loader sie oben rechts mit den Release-Notes und einem Knopf **Download**, der die Release-Seite im Browser öffnet. **Skip this version** blendet genau diese Version aus. Der Loader fragt GitHub einmal pro Start nach der Liste der Releases, höchstens alle 6 Stunden, und sendet sonst nichts. Abschalten kannst du es im Reiter **Info** mit dem Schalter „Check for updates on start".
+
+Keywords: update, neue version, update verfügbar, skip this version, nach updates suchen, release notes, aktualisieren, check for updates
+
+## Loader: Update von WolfSDK 0.2.0 auf 0.3.0
+
+Am sichersten: Klicke in 0.2.0 zuerst auf **Revert**, entpacke 0.3.0 in einen neuen Ordner und wende die Mods dort neu an. Kopiere die `config.json` (deine Haken und Werte) und eigene Mod-Ordner aus `mods\` in den neuen Ordner.
+
+Keywords: update von 0.2.0, umstellen, neue version installieren, neuer ordner, config.json, upgrade, migrate, update from 0.2.0
 
 ## Fehlerbehebung: der Loader startet nicht
 
@@ -374,15 +391,15 @@ Keywords: loader startet nicht, öffnet nicht, absturz beim start, schwarzes fen
 
 ## Fehlerbehebung: das Spiel wird nicht gefunden (Choose folder…)
 
-Der Loader findet die Steam-Installationen beider Spiele selbst. Steht im Reiter Overview „No game install found", klicke oben rechts auf **Choose folder…** und wähle den Installationsordner des Spiels. Nur die Steam-Version funktioniert: Die Version aus dem Microsoft Store/Game Pass sperrt die Spieldateien, GOG und Epic sind ungetestet. Sind beide Spiele installiert, wechselst du oben rechts in der Auswahlliste zwischen ihnen.
+Der Loader findet die Steam-Installationen beider Spiele selbst. Steht im Reiter Overview „No game install found", öffne oben links das Spielmenü, wähle **Choose folder…** (oder klicke oben rechts auf das Ordner-Symbol) und wähle den Installationsordner des Spiels. Nur die Steam-Version funktioniert: Die Version aus dem Microsoft Store/Game Pass sperrt die Spieldateien, GOG und Epic sind ungetestet. Sind beide Spiele installiert, wechselst du oben links im Spielmenü zwischen ihnen.
 
 Keywords: spiel nicht gefunden, spielordner, ordner wählen, spielpfad, falsches spiel, game pass, microsoft store, gog, epic, game not found, choose folder
 
 ## Fehlerbehebung: eine Mod wirkt im Spiel nicht
 
 - Anhaken reicht nicht: Klicke auf **Apply mods** und starte dann das Spiel. **Start game** bietet an, vorher anzuwenden.
-- Prüfe das oben rechts gewählte Spiel; der Reiter Mods zeigt nur die Mods dieses Spiels.
-- Der Reiter Overview sollte „Mod set active · backup in place" zeigen.
+- Prüfe das im Spielmenü gewählte Spiel; der Reiter Mods zeigt nur die Mods dieses Spiels.
+- Der Reiter Overview sollte „Mod set active · backup in place" und „In sync with the game" zeigen.
 - Mods für The New Colossus mit Tasten (Sandbox Tools, Photo Mode) brauchen ihre `bind`-Zeile, einmal in die Konsole des Spiels getippt.
 - Viele Mods sind im Spiel noch nicht bestätigt; lies die Beschreibung der Mod im Reiter Mods.
 
@@ -393,7 +410,7 @@ Keywords: mod funktioniert nicht, keine wirkung, nichts passiert, mod tut nichts
 - Das Spiel läuft: Schließe es ganz und versuche es erneut.
 - Zu wenig Speicherplatz: Der Loader hält an, bevor er Mods schreibt (Mods, die angewendet waren, werden zurückgesetzt). Mach etwa 1 GB auf dem Laufwerk des Spiels frei, bei The New Order bis etwa 3 GB.
 - „Recovery needed" oder „Interrupted patch run - please revert.": Ein früherer Lauf wurde abgebrochen. Klicke auf **Revert**.
-- „Check failed — nothing was changed.": Lies den Fehler unter „Checks & messages"; oft ändern zwei Mods dieselben Texturen.
+- „Check failed — nothing was changed.": Lies den Fehler in der **Activity**-Liste; oft ändern zwei Mods dieselben Texturen.
 
 Keywords: fehler beim anwenden, zurücksetzen fehlgeschlagen, abgelehnt, abgebrochen, speicherplatz, spiel läuft, unterbrochen, recovery needed, apply failed, revert failed, refused
 
@@ -408,7 +425,7 @@ Keywords: karte installieren fehler, karte abgelehnt, dlc fehlt, freedom chronic
 
 ## Fehlerbehebung: ein Problem melden
 
-WolfSDK ist bisher auf einem PC getestet. Wenn etwas nicht funktioniert, melde es mit dem Text aus dem Loader-Fenster („Checks & messages" im Reiter Mods oder die Statuszeile unten) oder aus `%LOCALAPPDATA%\wolfsdk\start.log`. Sag, welches Spiel, welche Mods angehakt waren und was du geklickt hast. Der Discord ist auf der Website verlinkt: https://lopekinz.github.io/wolfenstein-modloader/
+WolfSDK ist bisher auf einem PC getestet. Wenn etwas nicht funktioniert, melde es mit dem Text aus dem Loader-Fenster (die **Activity**-Liste oder die Statuszeile in der Play-Leiste) oder aus `%LOCALAPPDATA%\wolfsdk\start.log`. Sag, welches Spiel, welche Mods angehakt waren und was du geklickt hast. Der Discord ist auf der Website verlinkt: https://lopekinz.github.io/wolfenstein-modloader/
 
 Keywords: fehler melden, problem melden, hilfe, support, discord, logdatei, start.log, report bug, bug report, help
 

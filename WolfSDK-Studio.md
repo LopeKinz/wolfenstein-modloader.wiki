@@ -4,13 +4,13 @@
 
 ## Studio: what the WolfSDK Studio is (modder guide)
 
-The WolfSDK Studio is the modding tool of WolfSDK 0.2.0. The Studio browses the assets of *Wolfenstein II: The New Colossus* and *Wolfenstein: The New Order*: maps, videos, audio, textures, texts and 3D models. In the Studio you view and export them, replace textures, normal maps, texts and decls, and edit Kiscule scripts and missions. The Studio never writes the game: each Studio change is saved as a mod that the [WolfSDK Loader](WolfSDK-Loader) applies.
+The WolfSDK Studio is the modding tool of WolfSDK 0.3.0. The Studio browses the assets of *Wolfenstein II: The New Colossus* and *Wolfenstein: The New Order*: maps, videos, audio, textures, texts and 3D models. In the Studio you view and export them, replace textures, normal maps, texts, decls, sounds and videos, and edit Kiscule scripts and missions. The Studio never writes the game: each Studio change is saved as a mod that the [WolfSDK Loader](WolfSDK-Loader) applies.
 
 Keywords: wolfsdk studio, studio, what is the studio, about the studio, studio explained, studio for modders, modding tool, asset browser, modder guide, was ist das studio, studio erklärt
 
-## Studio: download and requirements (WolfSDK-Studio-0.2.0.zip)
+## Studio: download and requirements (WolfSDK-Studio-0.3.0.zip)
 
-Download **WolfSDK-Studio-0.2.0.zip** from the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.2.0). It contains the full Loader plus the Studio; the player package WolfSDK-Loader-0.2.0.zip has no Studio. Extract it into a normal folder and start `WolfSDK.cmd`, as for the Loader. Python is bundled.
+Download [**WolfSDK-Studio-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) from the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0). It contains the full Loader plus the Studio; the player package WolfSDK-Loader-0.3.0.zip has no Studio. Extract it into a normal folder and start `WolfSDK.cmd`, as for the Loader. Python is bundled.
 
 The Studio needs *Wolfenstein II: The New Colossus* (Steam version, Windows). It finds *The New Order* by itself if that is installed too.
 
@@ -21,7 +21,7 @@ Keywords: studio download, studio zip, requirements, needs new colossus, install
 1. Start the loader with `WolfSDK.cmd`.
 2. Go to the **Studio** tab and click **Open Studio**.
 
-The Studio is a local page, served by the loader on `127.0.0.1`; nothing goes online. It opens in its own full-screen window in Edge or Chrome, otherwise in your default browser, and runs as long as the loader window is open. Without the loader window: run `python\python.exe -m wolfsdk studio` in the extracted folder (Ctrl+C quits). **Apply mods**, **Revert** and **Install map…** close the Studio, because it keeps the game files open; open it again afterwards.
+The Studio is a local page, served by the loader on `127.0.0.1`; nothing goes online. It opens in its own full-screen window in Edge or Chrome, otherwise in your default browser. The Studio keeps running while its window is open, also after the loader window is closed. Without the loader window: run `python\python.exe -m wolfsdk studio` in the extracted folder (Ctrl+C quits). **Apply mods**, **Revert** and **Install map…** close the Studio, because it keeps the game files open; open it again afterwards.
 
 Keywords: open studio, start studio, launch studio, studio window, browser, 127.0.0.1, studio öffnen, studio starten
 
@@ -37,7 +37,7 @@ The top bar has seven tabs:
 - **Models**: the 3D model viewer.
 - **Scripts**: the Kiscule script and mission editor.
 
-**TNC** and **TNO** switch the game; Models and Scripts work for The New Colossus only. **Fullscreen** (F11) and **Support** are on the right. "Search …" filters the list.
+**TNC**, **TNO** and **YB** switch the game (YB only when *Youngblood* is installed); Models and Scripts work for The New Colossus and, read only, Youngblood. **Fullscreen** (F11) and **Support** are on the right. "Search …" filters the list.
 
 Keywords: studio tabs, studio interface, maps, video, audio, textures, texts, models, scripts, tnc, tno, studio oberfläche, reiter
 
@@ -49,7 +49,7 @@ Keywords: maps tab, 3d map viewer, fly through a map, level viewer, collision, m
 
 ## Studio: play videos and sounds (Video and Audio tabs)
 
-**Video** plays the cutscenes with their sound in sync with the picture. **Download video file** saves the video, **Audio as WAV** its sound. **Audio** plays sounds with a waveform; **Download** saves the sound. Both tabs also show **Replace…**, but replacing sounds and videos is held back in 0.2.0: the Studio refuses it.
+**Video** plays the cutscenes with their sound in sync with the picture. **Download video file** saves the video, **Audio as WAV** its sound. **Audio** plays sounds with a waveform; **Download** saves the sound. Both tabs also show **Replace…** for *The New Colossus*: see [replacing sounds and videos](#studio-replacing-sounds-and-videos-new-colossus-since-030).
 
 Keywords: video, cutscenes, audio, sounds, music, play cutscene, download video, export sound, wav, zwischensequenzen, sounds anhören, musik
 
@@ -126,6 +126,14 @@ Decls (the definitions of weapons, damage, AI and more) are in the **Texts** tab
 
 Keywords: decl, edit decl, weapon values, damage values, change values, set, mod.json, decl ändern, waffenwerte, schaden ändern
 
+## Studio: animations, faster models and the Youngblood preview (new in 0.3.0)
+
+- **Animations**: in the model viewer, pick one of a model's clips and play it. This works for skinned models of *The New Colossus*.
+- **Faster models**: textures load as needed and the material maps are built in the background, so models open sooner.
+- **Wolfenstein: Youngblood preview**: if the game is installed, the Studio shows it read only: texts, scripts, videos, textures and models with animations. There are no maps, no export and no replacing.
+
+Keywords: animations, play animation, model viewer, clips, youngblood, preview, faster models, animationen, animation abspielen, youngblood vorschau
+
 ## Studio: custom skin on a 3D model (Custom skin)
 
 In the **Models** tab, choose a surface under **Custom skin**, click **Choose PNG…** and see your picture on the model at once; **Original** takes it off again. **Save as mod…** saves it as a mod: the PNG replaces the colour map of that surface's material, with the same rules as Replace with PNG… for textures.
@@ -166,37 +174,43 @@ Status: Not yet confirmed in game.
 
 Keywords: save script, script mod, edits accumulate, script blocked, applied mod changes this script, revert first, skript speichern, bearbeitung gesperrt
 
-## Studio: replacing sounds and videos (held back in 0.2.0)
+## Studio: replacing sounds and videos (New Colossus, since 0.3.0)
 
-Replacing sounds and videos is built but **held back** in this release. The Studio refuses it, because **Revert** does not yet restore replaced sound packs and video files. It comes in an update. You can still play and save them (**Download**, **Audio as WAV**, **Download video file**). For The New Order, replacing sounds and videos is not supported at all.
+In 0.2.0 the Studio refused to replace sounds and videos, because Revert did not restore the replaced sound packs and video files. Since 0.3.0 Revert restores them, so the Studio replaces them for *The New Colossus*:
 
-Status: Held back.
+- **Sound**: a 16-bit PCM WAV with the same channel count as the sound and at most its length. Open the sound in **Audio**, click **Replace…** and save it as a mod.
+- **Video**: a Bink 2 file made with RAD's tools, with the same size and frame rate as the game's video. Open it in **Video**, click **Replace…** and save it as a mod.
 
-Keywords: replace sounds, replace audio, replace video, custom sounds, own music, wem, bink, held back, sounds ersetzen, eigene sounds, video ersetzen
+For The New Order, replacing sounds and videos is not supported. You can still play and save sounds and videos (**Download**, **Audio as WAV**, **Download video file**).
 
-## Studio: what is confirmed in game and what is not (0.2.0)
+Status: Not yet confirmed in game (not yet tried in game). Back up first and keep **Revert** at hand.
+
+Keywords: replace sounds, replace audio, replace video, custom sounds, own music, wem, bink, wav, pcm, sounds ersetzen, eigene sounds, video ersetzen
+
+## Studio: what is confirmed in game and what is not (0.3.0)
 
 - Studio mods are applied and reverted by the Loader; applying and reverting mods is Confirmed in game.
 - Replacing normal maps (BC5): Not yet confirmed in game.
 - Kiscule script and mission editor: Not yet confirmed in game.
-- Replacing sounds and videos: Held back.
-- Replacing textures, texts and decls: the 0.2.0 release notes give no in-game status of their own for Studio-made mods.
+- Replacing sounds and videos: Not yet confirmed in game (new in 0.3.0, not yet tried in game).
+- Replacing textures, texts and decls: the release notes give no in-game status of their own for Studio-made mods.
 
-Keywords: studio status, confirmed, tested, what works, not tested, held back, studio bestätigt, getestet, was funktioniert
+Keywords: studio status, confirmed, tested, what works, not tested, studio bestätigt, getestet, was funktioniert
 
 ## Studio limits: what the Studio cannot do yet
 
-- Sounds and videos cannot be replaced in 0.2.0 (held back).
+- Sounds and videos can be replaced for The New Colossus only (not yet confirmed in game); not for The New Order.
+- The Wolfenstein: Youngblood preview is read only: no maps, no export, no replacing.
 - Textures: only BC1 images and BC5 normal maps of The New Colossus; no cube maps, no BC7, BC4 or BC6H images, nothing that ships only in a DLC archive.
-- Models and Scripts work for The New Colossus only; the model export is the base pose only.
+- Models and Scripts work for The New Colossus and, read only, Youngblood; the model export is the base pose only.
 - No new assets: the Studio replaces existing ones.
-- Planned: a map editor, map import from Blender (glTF), animations, the models of The New Order, and adding new assets.
+- Planned: a map editor, map import from Blender (glTF), the models of The New Order, and adding new assets.
 
 Keywords: studio limits, limitations, cannot, not supported, planned, roadmap, map editor, blender import, animations, grenzen, geplant
 
 ## Studio troubleshooting: the Studio does not open or refuses a replacement
 
-- The Studio tab says "The Studio is part of WolfSDK Studio…": you have the Loader ZIP. Download WolfSDK-Studio-0.2.0.zip.
+- The Studio tab says "The Studio is part of WolfSDK Studio…": you have the Loader ZIP. Download WolfSDK-Studio-0.3.0.zip.
 - "Wolfenstein II: The New Colossus was not found": the Studio needs that game; choose its folder in the loader.
 - The Studio closed after Apply mods, Revert or Install map…: open it again.
 - "An applied mod changes this … right now": click **Revert** in the loader, then replace or edit.

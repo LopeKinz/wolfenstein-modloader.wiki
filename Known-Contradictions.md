@@ -352,7 +352,7 @@ What is true: map entries queue `loadDevMenuOption`, which retail never register
 <a id="w27"></a>
 ### W27 — TNC sounds and normal maps: from "no write path" to built
 
-**Fixed in text.** A capability change, as W22 was. [Audio](Audio) §0, §6 and §7 said TNC audio has no write path and no bank parser. Both exist now; the sound replacement is built but held back in 0.2.0, because *Revert* does not yet restore replaced sound packs. [TNC Texture Database](TNC-Texture-Database) §4b and §6 said tile chains block replacement and a longer block forces a full rewrite. Normal maps are now written as plain BC5 under codec 1 without decoding tile chains, and longer blocks are appended. Neither is confirmed in game. Correction notes in place, new sections at the end of both pages.
+**Fixed in text.** A capability change, as W22 was. [Audio](Audio) §0, §6 and §7 said TNC audio has no write path and no bank parser. Both exist now; the sound replacement is built (held back in 0.2.0 because *Revert* did not yet restore replaced sound packs; enabled since 0.3.0). [TNC Texture Database](TNC-Texture-Database) §4b and §6 said tile chains block replacement and a longer block forces a full rewrite. Normal maps are now written as plain BC5 under codec 1 without decoding tile chains, and longer blocks are appended. Neither is confirmed in game. Correction notes in place, new sections at the end of both pages.
 
 ---
 

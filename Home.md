@@ -14,11 +14,11 @@ Keywords: start here, home, wiki, getting started, first steps, WolfSDK, Loader,
 
 ## Download
 
-**Download:** the first app release, WolfSDK 0.2.0, is on the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.2.0): a Loader for players and a Studio for modders (the Studio download contains the Loader too). Windows only, Steam versions of both games. Unzip and run `WolfSDK.cmd`; Python is bundled.
+**Download:** the current app release, WolfSDK 0.3.0, is on the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0): a [Loader](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip) for players and a [Studio](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) for modders (the Studio download contains the Loader too). Windows only, Steam versions of both games. Unzip and run `WolfSDK.cmd`; Python is bundled.
 
 Community and Discord: https://lopekinz.github.io/wolfenstein-modloader/#community
 
-Keywords: download, release, WolfSDK 0.2.0, Loader ZIP, Studio ZIP, Discord, community, herunterladen
+Keywords: download, release, WolfSDK 0.3.0, Loader ZIP, Studio ZIP, Discord, community, herunterladen
 
 ## Documentation — Getting Started
 
@@ -131,7 +131,7 @@ Keywords: raw data, json, cvars_tnc.json, cvars_tno.json, samples, long pages
 
 ## What Works, What Doesn't, What Is Unverified
 
-"Unverified" here always means: **plausible but not confirmed in a running game** — not "uncertain measured". The status of the WolfSDK 0.2.0 features themselves is in the [FAQ](FAQ#which-wolfsdk-features-are-confirmed-in-game).
+"Unverified" here always means: **plausible but not confirmed in a running game** — not "uncertain measured". The status of the WolfSDK 0.3.0 features themselves is in the [FAQ](FAQ#which-wolfsdk-features-are-confirmed-in-game).
 
 Keywords: status, what works, unverified, measured, research status, Stand
 
@@ -184,7 +184,7 @@ Keywords: does not work, EXE patch, particles, geometry, virtual texture pixels,
 
 | Area | Status | Proof |
 |---|---|---|
-| Change Menu text (`strings/*.lang`) length-preserving | **unverified** — raw deposited, raw write path exists in Patcher, `mods/menue_marke` built but never applied (not in the public 0.2.0 package) | `UI-Assets.md` §3 |
+| Change Menu text (`strings/*.lang`) length-preserving | **unverified** — raw deposited, raw write path exists in Patcher, `mods/menue_marke` built but never applied (not in the public packages) | `UI-Assets.md` §3 |
 | Replace HUD/UI Textures (BIM) | **unverified** — Encoder exists (only RGBA8); the engine loaded four self-built BIMs error-free, no one has checked how they look | `Modding-Limits.md` §5, `File-Formats.md` §5 |
 | `.entities` / `.script` change (Enemies, Pickups, Script VM) | **unverified** — plaintext, but enforces Chunk Rebuild | `TNO-Modding-Surface.md` §4.1/4.2 |
 
@@ -242,7 +242,7 @@ Keywords: TNC textures, weapon skin, BC1, bimage, textures.cache, megatexture, v
 
 | Area | Status | Evidence |
 |---|---|---|
-| Change audio | **Held back** in 0.2.0 — the Studio can write PCM sounds into the Wwise sound packs, but *Revert* does not yet restore replaced sound packs, so it refuses for now | [`Audio.md`](Audio), [`Modding-Limits.md`](Modding-Limits) |
+| Change audio | **Built, not yet confirmed in game** — since 0.3.0 the Studio replaces sounds (PCM WAV) and videos (Bink 2) for The New Colossus, because *Revert* now restores the original sound packs and video files; not yet tried in game | [`Audio.md`](Audio), [`Modding-Limits.md`](Modding-Limits) |
 | Change save games | **partial** — `.verify` is not a lock (save game loaded as "corrupted" in dev mode), profile/progress are AES encrypted | `Save-Games-and-Profiles.md` §5 |
 | Loose files (`resource_loadLooseAssets`) | **unverified** — Cvar description matches verbatim, runtime evidence missing | `Asset-Loading-Paths.md`, E5/E6 |
 
@@ -291,7 +291,7 @@ Keywords: corrections, slot write, BIM encoder, IDCL, pages container, csize
 
 ## Recalculate Evidence
 
-Every document names the tool from which its numbers originate. All are purely read-only and do not start a game. They live in the research workspace: they are not part of the public `modloader/` folder or the 0.2.0 packages.
+Every document names the tool from which its numbers originate. All are purely read-only and do not start a game. They live in the research workspace: they are not part of the public `modloader/` folder or the public packages.
 
 ```
 python tools/verify_all.py              # all harmless checks

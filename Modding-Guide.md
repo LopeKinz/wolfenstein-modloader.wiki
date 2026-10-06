@@ -8,7 +8,7 @@ Keywords: modding guide, where to start, how to mod, Wolfenstein modding, tutori
 
 ## Modding Guide for players: WolfSDK Loader
 
-You want to play with mods, cheats or a custom map. Download `WolfSDK-Loader-0.2.0.zip` from the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.2.0), extract it, double-click `WolfSDK.cmd`. Tick mods on the *Mods* page, click *Apply mods*, then *Start game*. *Revert* undoes everything.
+You want to play with mods, cheats or a custom map. Download `WolfSDK-Loader-0.3.0.zip` from the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0), extract it, double-click `WolfSDK.cmd`. Switch mods on in the *Mods* page, click *Apply mods*, then *Start game*. *Revert* undoes everything.
 
 - Step by step: [WolfSDK Loader](WolfSDK-Loader) ([Deutsch](WolfSDK-Loader-DE))
 - Common questions: [FAQ](FAQ) ([Deutsch](FAQ-DE))
@@ -18,13 +18,13 @@ Keywords: player, play with mods, use mods, Loader, Apply mods, Start game, Reve
 
 ## Modding Guide for modders: WolfSDK Studio and mod.json
 
-You want to make mods. `WolfSDK-Studio-0.2.0.zip` contains the Loader plus the Studio. Open it from the loader's *Studio* page with *Open Studio*: browse maps, videos, audio, textures and texts of both games, replace BC1 textures, texts and decls. Each replacement is saved as a mod in the `mods` folder, which the loader applies.
+You want to make mods. `WolfSDK-Studio-0.3.0.zip` contains the Loader plus the Studio. Open it from the loader's *Studio* page with *Open Studio*: browse maps, videos, audio, textures and texts of both games, replace BC1 textures, texts, decls, sounds and videos. Each replacement is saved as a mod in the `mods` folder, which the loader applies.
 
 - Studio guide: [WolfSDK Studio](WolfSDK-Studio) ([Deutsch](WolfSDK-Studio-DE))
 - Writing `mod.json` by hand, every field: [Mod format](Mod-Format) ([Deutsch](Mod-Format-DE))
 - Which values to change (weapons, skins, enemies): sections 1–3 below
 
-Studio normal maps (BC5) and the Kiscule script editor are **Not yet confirmed in game**. Replacing sounds and videos is **Held back** in 0.2.0.
+Studio normal maps (BC5) and the Kiscule script editor are **Not yet confirmed in game**. Replacing sounds and videos (new in 0.3.0, The New Colossus only) is **Not yet confirmed in game** either.
 
 Keywords: modder, make mods, Studio, Open Studio, replace textures, mod.json, Modder, Mods erstellen
 

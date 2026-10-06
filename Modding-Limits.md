@@ -1,16 +1,16 @@
 # Limits — what works, what doesn't, and why
 
-Section 0 lists the limits of the WolfSDK 0.2.0 apps that players and modders run into. From section 1 on, everything is **measured**, not guessed. The evidence comes from the game log (`%USERPROFILE%\Saved Games\MachineGames\Wolfenstein The New Order\base\qconsole.log`), which the engine writes on every start. It logs the complete command line, every rejected Cvar, and every error — the most useful tool for modding this game.
+Section 0 lists the limits of the WolfSDK apps (0.3.0) that players and modders run into. From section 1 on, everything is **measured**, not guessed. The evidence comes from the game log (`%USERPROFILE%\Saved Games\MachineGames\Wolfenstein The New Order\base\qconsole.log`), which the engine writes on every start. It logs the complete command line, every rejected Cvar, and every error — the most useful tool for modding this game.
 
 Keywords: limits, limitations, what does not work, known issues, Grenzen, Einschränkungen, was geht nicht
 
 ---
 
-## 0. WolfSDK 0.2.0: Limits for Players and Modders
+## 0. WolfSDK 0.3.0: Limits for Players and Modders
 
-These limits come from the 0.2.0 release (README and release notes). Short answers to the same topics: [FAQ](FAQ) ([Deutsch](FAQ-DE)).
+These limits come from the 0.3.0 release (README and release notes). Short answers to the same topics: [FAQ](FAQ) ([Deutsch](FAQ-DE)).
 
-Keywords: WolfSDK 0.2.0 limits, release limits, known limits, user limits, Grenzen 0.2.0
+Keywords: WolfSDK 0.3.0 limits, WolfSDK 0.2.0 limits, release limits, known limits, user limits, Grenzen 0.3.0
 
 ### Steam Versions Only
 
@@ -20,25 +20,25 @@ Keywords: Steam only, Steam version, Microsoft Store, GOG, Epic, Windows only, S
 
 ### Custom Maps Need The Freedom Chronicles, Episode 2
 
-A custom map for *The New Colossus* takes the place of the map c2v1 and is loaded in the game through *The Freedom Chronicles*, episode 2, so it needs that DLC episode. The loader installs a finished map file with *Install map…* (**Confirmed in game**) but cannot build one. Ways to load a map without the DLC exist only as research ([Research-Report-R3-Mapselfcontained](Research-Report-R3-Mapselfcontained)). The *WolfSDK: Mod test map* entry of the developer menu needs the test map installed in `dlc\dlc_0`; the map file is not in the 0.2.0 package.
+A custom map for *The New Colossus* takes the place of the map c2v1 and is loaded in the game through *The Freedom Chronicles*, episode 2, so it needs that DLC episode. The loader installs a finished map file with *Install map…* (**Confirmed in game**) but cannot build one. Ways to load a map without the DLC exist only as research ([Research-Report-R3-Mapselfcontained](Research-Report-R3-Mapselfcontained)). The *WolfSDK: Mod test map* entry of the developer menu needs the test map installed in `dlc\dlc_0`; the map file is not in the public packages.
 
 Keywords: custom map, Freedom Chronicles, episode 2, c2v1, dlc_0, Install map, mod test map, eigene Karte
 
-### Sound and Video Replacement Is Held Back
+### Sound and Video Replacement (New in 0.3.0, Not Yet Tried in Game)
 
-**Held back** in 0.2.0: the Studio refuses to replace sounds and videos, because *Revert* does not yet restore replaced sound packs and video files. The code exists (PCM sounds into the Wwise sound packs, Bink 2 videos for *The New Colossus*); it comes back in an update once *Revert* restores whole files. For *The New Order*, sounds are Ogg streams outside the archives the loader writes and there is no Vorbis encoder, and its videos are loose Bink files the loader does not write for that game.
+In 0.2.0 the Studio refused to replace sounds and videos, because *Revert* did not restore replaced sound packs and video files. Since 0.3.0 *Revert* restores them and the Studio replaces PCM sounds (Wwise sound packs) and Bink 2 videos for *The New Colossus*. **Not yet confirmed in game.** For *The New Order*, sounds are Ogg streams outside the archives the loader writes and there is no Vorbis encoder, and its videos are loose Bink files the loader does not write for that game.
 
-Keywords: replace sounds, replace videos, held back, audio mod, Wwise, Bink, Revert, Zurückgehalten, Sounds ersetzen
+Keywords: replace sounds, replace videos, audio mod, Wwise, Bink, Revert, held back in 0.2.0, Sounds ersetzen
 
 ### Tested on One PC So Far
 
-WolfSDK 0.2.0 has been tested on one PC only. Confirmed in game: applying and reverting mods with backups, installing a custom map, Sandbox Tools god mode and infinite ammo, the developer menu running `devmap`, and the mod test map loading. Most shipped mods are only checked structurally; unless a mod's description says otherwise, treat it as untested in game. The full list of what is **Not yet confirmed in game** is in the [FAQ](FAQ#which-wolfsdk-features-are-not-yet-confirmed-in-game). Reports from other PCs help: Discord via https://lopekinz.github.io/wolfenstein-modloader/#community.
+WolfSDK has been tested on one PC only. Confirmed in game: applying and reverting mods with backups, installing a custom map, Sandbox Tools god mode and infinite ammo, the developer menu running `devmap`, and the mod test map loading. Most shipped mods are only checked structurally; unless a mod's description says otherwise, treat it as untested in game. The full list of what is **Not yet confirmed in game** is in the [FAQ](FAQ#which-wolfsdk-features-are-not-yet-confirmed-in-game). Reports from other PCs help: Discord via https://lopekinz.github.io/wolfenstein-modloader/#community.
 
 Keywords: tested on one PC, untested, beta, not confirmed, structurally checked, getestet, ungetestet
 
 ### Four Mods Are Not in the Public Package
 
-Four mods carry whole modified retail files instead of patches, so they are left out of the public 0.2.0 packages:
+Four mods carry whole modified retail files instead of patches, so they are left out of the public packages:
 
 - *More Realistic Gore Textures* (`gore_texturen`): modified retail textures.
 - *Supersoldiers Instead of Fire Soldiers* (`supersoldaten_c15`): a whole retail map entities file.
@@ -281,7 +281,7 @@ Keywords: cannot be modded, new geometry, md6mesh, megatexture, new textures, sk
 **HUD and UI Textures** exist instead as `image` (2,566 pieces). Header Readers, Decoders (BIM → PNG), and Encoders (PNG → BIM) are present — `wolfsdk/image.py`, exported as `wolfsdk image-export` and `wolfsdk image-import`. Two limitations remain:
 
 * The Encoder writes exclusively **Format Code 3 (RGBA8)** and requires the replaced image as a template, because multiple header fields are not decrypted. There is no BC1/BC3 compressor — thus a replacement is usually larger than the original and forces an Archive rebuild.
-* **Whether a replaced image looks correct in-game is not verified.** It is only documented that the Engine loaded four self-built BIMs (Mod `wolfsdk.gore_texturen`, not in the public 0.2.0 package) without writing an error line — see Section 4. Looking at the screen does not confirm this.
+* **Whether a replaced image looks correct in-game is not verified.** It is only documented that the Engine loaded four self-built BIMs (Mod `wolfsdk.gore_texturen`, not in the public packages) without writing an error line — see Section 4. Looking at the screen does not confirm this.
 
 Keywords: HUD textures, UI textures, BIM, image-export, image-import, RGBA8, encoder
 
