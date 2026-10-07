@@ -14,11 +14,11 @@ Keywords: start here, home, wiki, getting started, first steps, WolfSDK, Loader,
 
 ## Download
 
-**Download:** the current app release, WolfSDK 0.3.0, is on the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0): a [Loader](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip) for players and a [Studio](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) for modders (the Studio download contains the Loader too). Windows only, Steam versions of both games. Unzip and run `WolfSDK.cmd`; Python is bundled.
+**Download:** the current app release, WolfSDK 0.3.0, is on the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.1): a [Loader](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Loader-0.3.1.zip) for players and a [Studio](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Studio-0.3.1.zip) for modders (the Studio download contains the Loader too). Windows only, Steam versions of both games. Unzip and run `WolfSDK.cmd`; Python is bundled.
 
 Community and Discord: https://lopekinz.github.io/wolfenstein-modloader/#community
 
-Keywords: download, release, WolfSDK 0.3.0, Loader ZIP, Studio ZIP, Discord, community, herunterladen
+Keywords: download, release, WolfSDK 0.3.1, WolfSDK 0.3.0, Loader ZIP, Studio ZIP, Discord, community, herunterladen
 
 ## Documentation — Getting Started
 

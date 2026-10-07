@@ -2,13 +2,13 @@
 
 # WolfSDK FAQ
 
-Short answers to the questions players and modders ask most about WolfSDK 0.3.0, the mod loader and modding studio for *Wolfenstein: The New Order* and *Wolfenstein II: The New Colossus*. Step by step: [WolfSDK Loader](WolfSDK-Loader), [WolfSDK Studio](WolfSDK-Studio), [Mod format](Mod-Format), [Modding Limits](Modding-Limits).
+Short answers to the questions players and modders ask most about WolfSDK 0.3.1, the mod loader and modding studio for *Wolfenstein: The New Order* and *Wolfenstein II: The New Colossus*. Step by step: [WolfSDK Loader](WolfSDK-Loader), [WolfSDK Studio](WolfSDK-Studio), [Mod format](Mod-Format), [Modding Limits](Modding-Limits).
 
 Keywords: FAQ, frequently asked questions, questions and answers, WolfSDK help, häufige Fragen, Fragen und Antworten
 
 ## What is WolfSDK?
 
-WolfSDK is a free mod loader and modding studio for *Wolfenstein: The New Order* (id Tech 5) and *Wolfenstein II: The New Colossus* (id Tech 6), for the Steam versions on Windows. Version 0.3.0 is the current release; 0.2.0 (2026-10-04) was the first public one.
+WolfSDK is a free mod loader and modding studio for *Wolfenstein: The New Order* (id Tech 5) and *Wolfenstein II: The New Colossus* (id Tech 6), for the Steam versions on Windows. Version 0.3.1 is the current release; 0.2.0 (2026-10-04) was the first public one.
 
 It writes mods into the games' archives, keeps bit-exact backups and reverts everything with one click. It has a catalogue of the engines' own cvars for cheats and quality-of-life settings and installs custom maps for *The New Colossus*. The Studio part browses and replaces the games' assets and saves changes as mods.
 
@@ -28,7 +28,7 @@ Keywords: Loader vs Studio, difference, which download, which ZIP, player, modde
 
 ## Where do I download WolfSDK and how do I install it?
 
-Download from the release page: https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0. Players take [`WolfSDK-Loader-0.3.0.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip), modders [`WolfSDK-Studio-0.3.0.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) (it contains the Loader).
+Download from the release page: https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.1. Players take [`WolfSDK-Loader-0.3.1.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Loader-0.3.1.zip), modders [`WolfSDK-Studio-0.3.1.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Studio-0.3.1.zip) (it contains the Loader).
 
 1. Right-click the ZIP → *Extract All…* into a normal folder, e.g. `Documents\WolfSDK`. Not inside the ZIP view, not under `C:\Program Files`: the loader saves its settings in its own folder.
 2. Double-click `WolfSDK.cmd`. The loader finds the games through Steam; if not, use *Choose folder…* in the game menu at the top left (or the folder icon at the top right). The loader opens in its own window: a local page in Edge, else Chrome, else your browser.
@@ -188,7 +188,7 @@ Keywords: cheats, god mode, godmode, infinite ammo, unlimited ammo, noclip, nota
 
 Two ways:
 
-- **With the Studio (no code):** download `WolfSDK-Studio-0.3.0.zip`, open the *Studio* page, click *Open Studio*, pick a texture, text, decl, sound or video and replace it. The Studio saves the change as a mod in the `mods` folder. Then switch it on on the *Mods* page, *Apply mods*, *Start game*. Guide: [WolfSDK Studio](WolfSDK-Studio).
+- **With the Studio (no code):** download `WolfSDK-Studio-0.3.1.zip`, open the *Studio* page, click *Open Studio*, pick a texture, text, decl, sound or video and replace it. The Studio saves the change as a mod in the `mods` folder. Then switch it on on the *Mods* page, *Apply mods*, *Start game*. Guide: [WolfSDK Studio](WolfSDK-Studio).
 - **By hand:** create a folder in `mods` with a `mod.json` that lists the changes, for example one value of a weapon decl. Every field with real examples: [Mod format](Mod-Format). Which decls and paths exist: [Modding Guide](Modding-Guide).
 
 Check a new mod with *Check mod set* before you apply it.
@@ -253,6 +253,7 @@ Keywords: confirmed in game, tested, what works, working features, status, verif
 - *The New Order*: the console with Ctrl+^, cheat cvars via `+toggle`, the F1–F4 binds.
 - Studio: replaced sounds and videos (new in 0.3.0), normal maps (BC5) and the Kiscule script and mission editor.
 - *The New Order*: cvars beyond the 31 measured tweaks.
+- The Cheat Menu (Example) mod (new in 0.3.1).
 - Most other shipped mods: they are only checked structurally. Unless a mod's description says otherwise, treat it as untested in game.
 
 Keywords: not confirmed, untested, not tested, unverified, experimental, status, im Spiel noch nicht bestätigt, ungetestet, unbestätigt

@@ -4,13 +4,13 @@
 
 ## Studio: what the WolfSDK Studio is (modder guide)
 
-The WolfSDK Studio is the modding tool of WolfSDK 0.3.0. The Studio browses the assets of *Wolfenstein II: The New Colossus* and *Wolfenstein: The New Order*: maps, videos, audio, textures, texts and 3D models. In the Studio you view and export them, replace textures, normal maps, texts, decls, sounds and videos, and edit Kiscule scripts and missions. The Studio never writes the game: each Studio change is saved as a mod that the [WolfSDK Loader](WolfSDK-Loader) applies.
+The WolfSDK Studio is the modding tool of WolfSDK 0.3.1. The Studio browses the assets of *Wolfenstein II: The New Colossus* and *Wolfenstein: The New Order*: maps, videos, audio, textures, texts and 3D models. In the Studio you view and export them, replace textures, normal maps, texts, decls, sounds and videos, and edit Kiscule scripts and missions. The Studio never writes the game: each Studio change is saved as a mod that the [WolfSDK Loader](WolfSDK-Loader) applies.
 
 Keywords: wolfsdk studio, studio, what is the studio, about the studio, studio explained, studio for modders, modding tool, asset browser, modder guide, was ist das studio, studio erklärt
 
-## Studio: download and requirements (WolfSDK-Studio-0.3.0.zip)
+## Studio: download and requirements (WolfSDK-Studio-0.3.1.zip)
 
-Download [**WolfSDK-Studio-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) from the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0). It contains the full Loader plus the Studio; the player package WolfSDK-Loader-0.3.0.zip has no Studio. Extract it into a normal folder and start `WolfSDK.cmd`, as for the Loader. Python is bundled.
+Download [**WolfSDK-Studio-0.3.1.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Studio-0.3.1.zip) from the [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.1). It contains the full Loader plus the Studio; the player package WolfSDK-Loader-0.3.1.zip has no Studio. Extract it into a normal folder and start `WolfSDK.cmd`, as for the Loader. Python is bundled.
 
 The Studio needs *Wolfenstein II: The New Colossus* (Steam version, Windows). It finds *The New Order* by itself if that is installed too.
 
@@ -210,7 +210,7 @@ Keywords: studio limits, limitations, cannot, not supported, planned, roadmap, m
 
 ## Studio troubleshooting: the Studio does not open or refuses a replacement
 
-- The Studio tab says "The Studio is part of WolfSDK Studio…": you have the Loader ZIP. Download WolfSDK-Studio-0.3.0.zip.
+- The Studio tab says "The Studio is part of WolfSDK Studio…": you have the Loader ZIP. Download WolfSDK-Studio-0.3.1.zip.
 - "Wolfenstein II: The New Colossus was not found": the Studio needs that game; choose its folder in the loader.
 - The Studio closed after Apply mods, Revert or Install map…: open it again.
 - "An applied mod changes this … right now": click **Revert** in the loader, then replace or edit.

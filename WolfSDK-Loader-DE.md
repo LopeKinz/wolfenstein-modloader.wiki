@@ -4,22 +4,22 @@
 
 ## Loader: was der WolfSDK Loader ist (Anleitung für Spieler)
 
-Der WolfSDK Loader ist der Mod-Manager für Spieler von *Wolfenstein: The New Order* und *Wolfenstein II: The New Colossus*. Du hakst Mods an, wendest sie auf das Spiel an, startest das Spiel und setzt alles auf das Original zurück. Er setzt auch Cheat- und Komfort-Cvars und installiert eigene Karten für The New Colossus. Version 0.3.0, kostenlos, MIT-Lizenz, nur Windows und Steam-Versionen. Diese Seite ist die Anleitung für Spieler; Modder lesen [WolfSDK Studio](WolfSDK-Studio-DE).
+Der WolfSDK Loader ist der Mod-Manager für Spieler von *Wolfenstein: The New Order* und *Wolfenstein II: The New Colossus*. Du hakst Mods an, wendest sie auf das Spiel an, startest das Spiel und setzt alles auf das Original zurück. Er setzt auch Cheat- und Komfort-Cvars und installiert eigene Karten für The New Colossus. Version 0.3.1, kostenlos, MIT-Lizenz, nur Windows und Steam-Versionen. Diese Seite ist die Anleitung für Spieler; Modder lesen [WolfSDK Studio](WolfSDK-Studio-DE).
 
 Status-Angaben auf dieser Seite: **Im Spiel bestätigt** (im laufenden Spiel funktionierend gesehen), **Im Spiel noch nicht bestätigt** (gebaut und geprüft, im Spiel noch nicht so gesehen), **Zurückgehalten** (gebaut, in einem Release aber abgeschaltet).
 
 Keywords: wolfsdk loader, modloader, mod manager, was ist der loader, anleitung für spieler, wolfenstein mods, tno, tnc, what is the loader, player guide
 
-## Loader: WolfSDK 0.3.0 herunterladen (Loader-ZIP oder Studio-ZIP)
+## Loader: WolfSDK 0.3.1 herunterladen (Loader-ZIP oder Studio-ZIP)
 
-WolfSDK 0.3.0 ist das aktuelle Release: [Release-Seite](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0).
+WolfSDK 0.3.1 ist das aktuelle Release: [Release-Seite](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.1).
 
-- [**WolfSDK-Loader-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip) ist für Spieler: Mods, Cheats & QoL, Presets, Karte installieren.
-- [**WolfSDK-Studio-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) ist für Modder: derselbe Loader plus das Studio.
+- [**WolfSDK-Loader-0.3.1.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Loader-0.3.1.zip) ist für Spieler: Mods, Cheats & QoL, Presets, Karte installieren.
+- [**WolfSDK-Studio-0.3.1.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Studio-0.3.1.zip) ist für Modder: derselbe Loader plus das Studio.
 
 Beide brauchen Windows und die Steam-Version des Spiels. Python ist dabei, du installierst also nichts weiter. Der Quellcode liegt im Repository-Ordner `modloader/`.
 
-Keywords: herunterladen, download, release, wolfsdk 0.3.0, zip, welche datei, loader zip, studio zip, wo bekomme ich es, neueste version, which zip, latest version
+Keywords: herunterladen, download, release, wolfsdk 0.3.1, zip, welche datei, loader zip, studio zip, wo bekomme ich es, neueste version, which zip, latest version
 
 ## Loader: WolfSDK installieren und starten (entpacken, WolfSDK.cmd)
 
@@ -179,9 +179,9 @@ Keywords: tnc tasten, f tasten, hotkeys, tasten belegen, tastenbelegung, bind, r
 
 ## Mitgelieferte Mods: welche Mods mit WolfSDK kommen
 
-Beide ZIPs enthalten 24 Mods im Ordner `mods`: 8 für The New Colossus und 16 für The New Order. Alle sind aus, bis du sie anhakst.
+Beide ZIPs enthalten 25 Mods im Ordner `mods`: 9 für The New Colossus und 16 für The New Order. Alle sind aus, bis du sie anhakst.
 
-- The New Colossus: Sandbox Tools, Dev Menu Map Loading, Hidden Menu Options, Photo Mode, Explosive Pistol, Golden Pistol (Simple), Invulnerable (TNC), Gore Enhanced (TNC).
+- The New Colossus: Sandbox Tools, Dev Menu Map Loading, Hidden Menu Options, Cheat Menu (Example), Photo Mode, Explosive Pistol, Golden Pistol (Simple), Invulnerable (TNC), Gore Enhanced (TNC).
 - The New Order: fünf Beispiel-Mods, vier Gore-Mods, fünf Gameplay-Mods und zwei Sound-Mods.
 
 Die meisten mitgelieferten Mods sind nur strukturell geprüft. Sofern die Beschreibung einer Mod im Loader nichts anderes sagt, gilt sie als im Spiel noch nicht bestätigt. Vier Mods, die ganze veränderte Retail-Dateien tragen, fehlen im Paket: Gore-Texturen, die Supersoldaten-Karte, die goldene Pistole mit Texturen und das Menü-Branding.
@@ -225,6 +225,21 @@ Die Konsole lehnt diese Entwickler-Cvars ab, darum schreibt der Loader sie beim 
 Status: Im Spiel noch nicht bestätigt.
 
 Keywords: hidden menu options, versteckte optionen, eintrag entwicklermenü, sas menü, mein leben, höchster schwierigkeitsgrad, schwierigkeitsgrad freischalten, hidden options, unlock difficulty
+
+## Mod: Cheat Menu (Example) (ein Cheat-Untermenü im Entwicklermenü)
+
+Neu in 0.3.1, für The New Colossus. Fügt dem Entwicklermenü den Eintrag **Cheats** hinzu, direkt nach *Levels* und *Freedom Chronicles*. Jeder Eintrag schaltet ein oder aus:
+
+- Gottmodus, unendliche Gesundheit, nicht sterben können, Gegner ignorieren dich,
+- unendliche Munition, unendliche Granaten, volle Munition bei jeder Aufnahme, ein Viertel Schaden,
+- Zeitlupe, hoher Sprung, schnelles Laufen, niedrige Schwerkraft,
+- alle Gegner entfernen, eine Lampe an deiner Position und **All values back to normal** (Munition, Schaden, Zeit, Sprung, Laufen und Schwerkraft; Gottmodus, „Gegner ignorieren dich“, unendliche Gesundheit und „nicht sterben“ schaltest du mit ihrem eigenen Eintrag aus).
+
+Die Einträge führen Konsolenzeilen auf der uneingeschränkten Ebene des Entwicklermenüs aus, du brauchst also keine Tastenbelegung. Zum Entwicklermenü kommst du mit der Mod **Hidden Menu Options**. Hake sie zusammen mit **Dev Menu Map Loading** an: Beide ersetzen die Hauptliste des Entwicklermenüs; diese behält alle Einträge der anderen Mod und gewinnt über die Priorität (der Loader zeigt das absichtlich als Konflikt). Sie ist auch ein Beispiel für eine Menü-Mod aus zwei einfachen Decl-Dateien.
+
+Status: Im Spiel noch nicht bestätigt.
+
+Keywords: cheat menü, cheats, entwicklermenü cheats, gottmodus, unendliche munition, zeitlupe, hoher sprung, schwerkraft, notarget, gegner entfernen, beispiel mod, cheat menu, dev menu cheats
 
 ## Mod: Photo Mode (F8 friert die Zeit ein, mit freier Kamera)
 
@@ -359,6 +374,7 @@ Im Spiel bestätigt:
 
 Im Spiel noch nicht bestätigt:
 - ersetzte Sounds und Videos (neu in 0.3.0, im Studio gemacht);
+- die Mod Cheat Menu (Example) (neu in 0.3.1);
 - Cvars von The New Order jenseits der 31 gemessenen Tweaks;
 - die 126 Entwickler-Startpunkte; Sandbox Tools Notarget und F7;
 - Hidden Menu Options, die Presets und die Mod Photo Mode (F8);

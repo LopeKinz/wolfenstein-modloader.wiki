@@ -4,22 +4,22 @@
 
 ## Loader: what the WolfSDK Loader is (player guide)
 
-The WolfSDK Loader is the mod manager for players of *Wolfenstein: The New Order* and *Wolfenstein II: The New Colossus*. You tick mods, apply them to the game, start the game and revert everything to the original. It also sets cheat and quality-of-life cvars and installs custom maps for The New Colossus. Version 0.3.0, free, MIT license, Windows and Steam versions only. This page is the player guide; modders read [WolfSDK Studio](WolfSDK-Studio).
+The WolfSDK Loader is the mod manager for players of *Wolfenstein: The New Order* and *Wolfenstein II: The New Colossus*. You tick mods, apply them to the game, start the game and revert everything to the original. It also sets cheat and quality-of-life cvars and installs custom maps for The New Colossus. Version 0.3.1, free, MIT license, Windows and Steam versions only. This page is the player guide; modders read [WolfSDK Studio](WolfSDK-Studio).
 
 Status labels on this page: **Confirmed in game** (seen working in the running game), **Not yet confirmed in game** (built and checked, not yet seen working in the game), **Held back** (built, but switched off in a release).
 
 Keywords: wolfsdk loader, mod loader, mod manager, what is the loader, player guide, wolfenstein mods, new order, new colossus, tno, tnc, was ist der loader, anleitung für spieler
 
-## Loader: download WolfSDK 0.3.0 (Loader ZIP or Studio ZIP)
+## Loader: download WolfSDK 0.3.1 (Loader ZIP or Studio ZIP)
 
-WolfSDK 0.3.0 is the current release: [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0).
+WolfSDK 0.3.1 is the current release: [release page](https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.1).
 
-- [**WolfSDK-Loader-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip) is for players: mods, Cheats & QoL, presets, custom map install.
-- [**WolfSDK-Studio-0.3.0.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) is for modders: the same Loader plus the Studio.
+- [**WolfSDK-Loader-0.3.1.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Loader-0.3.1.zip) is for players: mods, Cheats & QoL, presets, custom map install.
+- [**WolfSDK-Studio-0.3.1.zip**](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Studio-0.3.1.zip) is for modders: the same Loader plus the Studio.
 
 Both need Windows and the Steam version of the game. Python is bundled, so you install nothing else. The source code is in the repository folder `modloader/`.
 
-Keywords: download, release, wolfsdk 0.3.0, zip, which zip, loader zip, studio zip, where to get it, latest version, herunterladen, welche datei, neueste version
+Keywords: download, release, wolfsdk 0.3.1, zip, which zip, loader zip, studio zip, where to get it, latest version, herunterladen, welche datei, neueste version
 
 ## Loader: install and start WolfSDK (unzip, WolfSDK.cmd)
 
@@ -179,9 +179,9 @@ Keywords: tnc keys, f keys, hotkeys, key bind, bind, resourceExec, restricted co
 
 ## Shipped mods: which mods come with WolfSDK
 
-Both ZIPs contain 24 mods in the `mods` folder: 8 for The New Colossus and 16 for The New Order. All are off until you tick them.
+Both ZIPs contain 25 mods in the `mods` folder: 9 for The New Colossus and 16 for The New Order. All are off until you tick them.
 
-- The New Colossus: Sandbox Tools, Dev Menu Map Loading, Hidden Menu Options, Photo Mode, Explosive Pistol, Golden Pistol (Simple), Invulnerable (TNC), Gore Enhanced (TNC).
+- The New Colossus: Sandbox Tools, Dev Menu Map Loading, Hidden Menu Options, Cheat Menu (Example), Photo Mode, Explosive Pistol, Golden Pistol (Simple), Invulnerable (TNC), Gore Enhanced (TNC).
 - The New Order: five example mods, four gore mods, five gameplay mods and two sound mods.
 
 Most shipped mods are only checked structurally. Unless a mod's description in the loader says otherwise, treat it as not yet confirmed in game. Four mods that carry whole modified retail files are left out of the package: gore textures, the supersoldiers map, the golden pistol with textures and the menu branding.
@@ -225,6 +225,21 @@ The console refuses these developer cvars, so the loader writes them into the ga
 Status: Not yet confirmed in game.
 
 Keywords: hidden menu options, hidden options, developer menu entry, sas menu, mein leben, hardest difficulty, unlock difficulty, versteckte optionen, schwierigkeitsgrad freischalten
+
+## Mod: Cheat Menu (Example) (a Cheats sub menu in the developer menu)
+
+New in 0.3.1, for The New Colossus. Adds **Cheats** to the developer menu, right after *Levels* and *Freedom Chronicles*. Each entry switches on or off:
+
+- god mode, infinite health, cannot die, enemies ignore you,
+- infinite ammo, infinite grenades, full ammo on every pickup, quarter damage,
+- slow motion, high jump, fast run, low gravity,
+- remove all enemies, a lamp at your position, and **All values back to normal** (ammo, damage, time, jump, running and gravity; god mode, enemies ignore you, infinite health and cannot die are switched off with their own entry).
+
+The entries run console lines at the developer menu's unrestricted level, so no key bind is needed. You reach the developer menu with the **Hidden Menu Options** mod. Tick it together with **Dev Menu Map Loading**: both replace the developer menu's main list; this one keeps every entry of that mod and wins by priority (the loader lists that as a conflict, on purpose). It is also an example of a menu mod made of two plain decl files.
+
+Status: Not yet confirmed in game.
+
+Keywords: cheat menu, cheats, dev menu cheats, god mode, infinite ammo, slow motion, high jump, low gravity, notarget, remove enemies, example mod, cheat menü, entwicklermenü cheats
 
 ## Mod: Photo Mode (F8 freezes time with a free camera)
 
@@ -359,6 +374,7 @@ Confirmed in game:
 
 Not yet confirmed in game:
 - replaced sounds and videos (new in 0.3.0, made in the Studio);
+- the Cheat Menu (Example) mod (new in 0.3.1);
 - The New Order cvars beyond the 31 measured tweaks;
 - the 126 developer start points; Sandbox Tools Notarget and F7;
 - Hidden Menu Options, the presets and the Photo Mode mod (F8);

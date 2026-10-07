@@ -2,13 +2,13 @@
 
 # WolfSDK FAQ (Deutsch)
 
-Kurze Antworten auf die häufigsten Fragen von Spielern und Moddern zu WolfSDK 0.3.0, dem Modloader und Modding-Studio für *Wolfenstein: The New Order* und *Wolfenstein II: The New Colossus*. Schritt für Schritt: [WolfSDK Loader](WolfSDK-Loader-DE), [WolfSDK Studio](WolfSDK-Studio-DE), [Mod-Format](Mod-Format-DE), [Modding Limits](Modding-Limits) (Englisch).
+Kurze Antworten auf die häufigsten Fragen von Spielern und Moddern zu WolfSDK 0.3.1, dem Modloader und Modding-Studio für *Wolfenstein: The New Order* und *Wolfenstein II: The New Colossus*. Schritt für Schritt: [WolfSDK Loader](WolfSDK-Loader-DE), [WolfSDK Studio](WolfSDK-Studio-DE), [Mod-Format](Mod-Format-DE), [Modding Limits](Modding-Limits) (Englisch).
 
 Keywords: FAQ, häufige Fragen, Fragen und Antworten, Hilfe, WolfSDK Hilfe, frequently asked questions, help
 
 ## Was ist WolfSDK?
 
-WolfSDK ist ein kostenloser Modloader und ein Modding-Studio für *Wolfenstein: The New Order* (id Tech 5) und *Wolfenstein II: The New Colossus* (id Tech 6), für die Steam-Versionen unter Windows. Version 0.3.0 ist das aktuelle Release; 0.2.0 (04.10.2026) war das erste öffentliche.
+WolfSDK ist ein kostenloser Modloader und ein Modding-Studio für *Wolfenstein: The New Order* (id Tech 5) und *Wolfenstein II: The New Colossus* (id Tech 6), für die Steam-Versionen unter Windows. Version 0.3.1 ist das aktuelle Release; 0.2.0 (04.10.2026) war das erste öffentliche.
 
 Es schreibt Mods in die Archive der Spiele, legt bitgenaue Backups an und setzt alles mit einem Klick zurück. Es hat einen Katalog der Engine-eigenen Cvars für Cheats und Komfort-Einstellungen und installiert eigene Karten für *The New Colossus*. Der Studio-Teil durchsucht und ersetzt die Assets der Spiele und speichert Änderungen als Mods.
 
@@ -28,7 +28,7 @@ Keywords: Loader oder Studio, Unterschied, welcher Download, welches ZIP, Spiele
 
 ## Wo lade ich WolfSDK herunter und wie installiere ich es?
 
-Download auf der Release-Seite: https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.0. Spieler nehmen [`WolfSDK-Loader-0.3.0.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Loader-0.3.0.zip), Modder [`WolfSDK-Studio-0.3.0.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.0/WolfSDK-Studio-0.3.0.zip) (enthält den Loader).
+Download auf der Release-Seite: https://github.com/LopeKinz/wolfenstein-modloader/releases/tag/wolfsdk-0.3.1. Spieler nehmen [`WolfSDK-Loader-0.3.1.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Loader-0.3.1.zip), Modder [`WolfSDK-Studio-0.3.1.zip`](https://github.com/LopeKinz/wolfenstein-modloader/releases/download/wolfsdk-0.3.1/WolfSDK-Studio-0.3.1.zip) (enthält den Loader).
 
 1. Rechtsklick auf das ZIP → *Alle extrahieren…* in einen normalen Ordner, z. B. `Dokumente\WolfSDK`. Nicht in der ZIP-Ansicht starten, nicht nach `C:\Program Files`: Der Loader speichert seine Einstellungen im eigenen Ordner.
 2. Doppelklick auf `WolfSDK.cmd`. Der Loader findet die Spiele über Steam; sonst *Choose folder…* im Spielmenü oben links (oder das Ordner-Symbol oben rechts). Der Loader öffnet sich in einem eigenen Fenster: eine lokale Seite in Edge, sonst Chrome, sonst deinem Browser.
@@ -188,7 +188,7 @@ Keywords: Cheats, Gottmodus, unverwundbar, unendlich Munition, noclip, notarget,
 
 Zwei Wege:
 
-- **Mit dem Studio (ohne Code):** `WolfSDK-Studio-0.3.0.zip` herunterladen, Seite *Studio* öffnen, *Open Studio* klicken, eine Textur, einen Text, eine Decl, einen Sound oder ein Video wählen und ersetzen. Das Studio speichert die Änderung als Mod im Ordner `mods`. Dann auf der Seite *Mods* einschalten, *Apply mods*, *Start game*. Anleitung: [WolfSDK Studio](WolfSDK-Studio-DE).
+- **Mit dem Studio (ohne Code):** `WolfSDK-Studio-0.3.1.zip` herunterladen, Seite *Studio* öffnen, *Open Studio* klicken, eine Textur, einen Text, eine Decl, einen Sound oder ein Video wählen und ersetzen. Das Studio speichert die Änderung als Mod im Ordner `mods`. Dann auf der Seite *Mods* einschalten, *Apply mods*, *Start game*. Anleitung: [WolfSDK Studio](WolfSDK-Studio-DE).
 - **Von Hand:** einen Ordner in `mods` mit einer `mod.json` anlegen, die die Änderungen auflistet, zum Beispiel einen Wert einer Waffen-Decl. Jedes Feld mit echten Beispielen: [Mod-Format](Mod-Format-DE). Welche Decls und Pfade es gibt: [Modding Guide](Modding-Guide) (Englisch).
 
 Prüf eine neue Mod mit *Check mod set*, bevor du sie anwendest.
@@ -253,6 +253,7 @@ Keywords: im Spiel bestätigt, getestet, was funktioniert, funktionierende Funkt
 - *The New Order*: die Konsole mit Strg+^, Cheat-Cvars über `+toggle`, die Binds F1–F4.
 - Studio: ersetzte Sounds und Videos (neu in 0.3.0), Normal-Maps (BC5) und der Kiscule-Skript- und Missionseditor.
 - *The New Order*: Cvars jenseits der 31 gemessenen Tweaks.
+- Die Mod Cheat Menu (Example) (neu in 0.3.1).
 - Die meisten anderen mitgelieferten Mods: nur strukturell geprüft. Sofern die Beschreibung einer Mod nichts anderes sagt, gilt sie als im Spiel ungetestet.
 
 Keywords: im Spiel noch nicht bestätigt, ungetestet, unbestätigt, nicht getestet, experimentell, Status, not confirmed, untested
