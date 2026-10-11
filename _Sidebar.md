@@ -41,6 +41,7 @@
 - [Ghidra Analysis](Ghidra-Analysis)
 - [Kiscule Scripting](Kiscule-Scripting)
 - [Patch Precedence](Patch-Precedence)
+- [Runtime Modding](Runtime-Modding)
 - [Save Games and Profiles](Save-Games-and-Profiles)
 - [Streamed Audio Containers](Streamed-Audio-Containers)
 - [UI Assets](UI-Assets)
